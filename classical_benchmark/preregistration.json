@@ -1,0 +1,26 @@
+{
+ "track": "TA4_classical_network_metrics (T05 + T08)",
+ "frozen_utc": "2026-12-14T01:33:00.160821+00:00",
+ "written_by": "lead researcher session (the implementing agent stopped at the usage limit before writing it)",
+ "disclosure": "A --mode smoke run was observed before freezing (results/smoke/*).",
+ "hypotheses": {
+  "H1": "[HIP] Offloading: full-model classical methods (MILP HiGHS, CP-SAT 1 worker, best SA configuration, GRASP) reach the certified full optimum or gap <= 1% on every instance, while every restricted two-alternative pipeline (uniform/warm/QAOA + local, exact block) is bounded below by the restricted oracle gap.",
+  "H2": "[HIP] SA quality on the full offloading model depends on the initialization (greedy_arrival / priority_aware / best_greedy / random); reported per initialization, not as a single number.",
+  "H3": "[HIP] Channels: multistart, GW-SDP with rounding and CP-SAT reach the certified (MILP/enumeration) proxy optimum in >= 95% of windows; incremental reconfiguration from the previous assignment reduces channel switches at a small proxy-cost increase.",
+  "H4": "[HIP] The proxy (interference) optimum misses reachable deadlines in a substantial fraction of windows (audit: 59/108); a service-aware variant reduces the misses."
+ },
+ "primary_endpoints": {
+  "offloading": "gap_full_pct per instance and wall time",
+  "channels": "proxy gap to certified optimum, deadline success (overall/critical), switches, wall time"
+ },
+ "units": "instance or window (as stated per test); paired Wilcoxon + Holm; bootstrap 95% CIs",
+ "budgets": "as implemented: CP-SAT 1 worker with fixed time limit; SA 5 seeds per config; GRASP 3 replicates; MILP time limit (see manifest)",
+ "code_sha256": {
+  "offloading_benchmark.py": "d91e7aaa3e8ef27eb536690d1d90c5b03b178ef46c5f085a08e0d5c1dfc7fa8c",
+  "channel_benchmark.py": "51026617213267a32835d10c154e2780295fe18f08a10033afc90eb3142a8e4e",
+  "analyze.py": "386367d45b66b7cabdeabac0359418576e42e7e7f9ab0ee970dca1c231ce27ef",
+  "cb_common.py": "1bc9dac0a78d33cb4f993c1af1a035346fb71af4fbd8cae20287bc15d74762c6",
+  "run_all.py": "1007aefe79c3a35459036baa962cb00d80802c399a2c537e09ecda19688be845",
+  "stats_utils.py": "bdec01b7b7fdb81eac401a4cf443ab448388ec26e7f9e8e483a2e94d310d4f17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-08T22:10:48.214323+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "pandas": "3.1.1",
+    "qiskit": "2.4.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-ibm-runtime": "0.47.0",
+    "ortools": "9.15.6755",
+    "cvxpy": "1.9.3"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "timing_note": "Multiple local experiment processes may overlap; timing is not an isolated speed benchmark."
+}

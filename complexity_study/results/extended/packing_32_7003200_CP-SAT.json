@@ -1,0 +1,351 @@
+{
+  "case": {
+    "id": "packing_32_7003200",
+    "family": "packing",
+    "n": 32,
+    "seed": 7003200,
+    "ratio": 0.65
+  },
+  "solver": "CP-SAT",
+  "metadata": {
+    "status": "OPTIMAL",
+    "nodes": 6250,
+    "runtime_s": 2.5521110999397933
+  },
+  "events": [
+    {
+      "time_s": 0.0006219999631866813,
+      "cost": null,
+      "bound": 4089.4,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.002145899925380945,
+      "cost": 4823.2,
+      "bound": 4089.4,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.23504039994440973,
+      "cost": 4823.2,
+      "bound": 4725.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.250295199919492,
+      "cost": 4818.6,
+      "bound": 4725.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.2587363999336958,
+      "cost": 4818.6,
+      "bound": 4728.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.29939369997009635,
+      "cost": 4818.6,
+      "bound": 4730.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.3220215999754146,
+      "cost": 4803.8,
+      "bound": 4730.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.3322736999252811,
+      "cost": 4803.8,
+      "bound": 4732.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.33495499996934086,
+      "cost": 4803.8,
+      "bound": 4732.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.370094999903813,
+      "cost": 4780.2,
+      "bound": 4732.8,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.3736493999604136,
+      "cost": 4780.2,
+      "bound": 4733.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.384825799963437,
+      "cost": 4780.2,
+      "bound": 4735.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.1393448999151587,
+      "cost": 4780.2,
+      "bound": 4735.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.20947989996057,
+      "cost": 4772.6,
+      "bound": 4735.6,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.2250676999101415,
+      "cost": 4772.6,
+      "bound": 4736.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.287579600000754,
+      "cost": 4772.6,
+      "bound": 4736.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.302937199943699,
+      "cost": 4772.6,
+      "bound": 4737.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.3166695999680087,
+      "cost": 4772.6,
+      "bound": 4738.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.3881925999885425,
+      "cost": 4772.6,
+      "bound": 4738.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.4736327999271452,
+      "cost": 4772.6,
+      "bound": 4739.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.5181266999570653,
+      "cost": 4771.4,
+      "bound": 4739.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.5335238999687135,
+      "cost": 4771.4,
+      "bound": 4739.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.5639705999055877,
+      "cost": 4757.4,
+      "bound": 4739.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.6117505999282002,
+      "cost": 4755.0,
+      "bound": 4739.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.629133699927479,
+      "cost": 4755.0,
+      "bound": 4740.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.8525848999852315,
+      "cost": 4755.0,
+      "bound": 4740.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.3799216999905184,
+      "cost": 4751.8,
+      "bound": 4740.2,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 2.4718366999877617,
+      "cost": 4748.0,
+      "bound": 4740.2,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 2.481740399962291,
+      "cost": 4748.0,
+      "bound": 4740.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.520992299891077,
+      "cost": 4748.0,
+      "bound": 4742.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.5259081999538466,
+      "cost": 4748.0,
+      "bound": 4743.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.545422700000927,
+      "cost": 4748.0,
+      "bound": 4747.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.545663599972613,
+      "cost": 4748.0,
+      "bound": 4747.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.5520777999190614,
+      "cost": 4748.0,
+      "bound": 4748.0,
+      "label": "cp_final"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_2",
+      0
+    ],
+    "1": [
+      "cloud",
+      0
+    ],
+    "2": [
+      "edge_2",
+      0
+    ],
+    "3": [
+      "edge_3",
+      0
+    ],
+    "4": [
+      "edge_1",
+      0
+    ],
+    "5": [
+      "cloud",
+      0
+    ],
+    "6": [
+      "edge_2",
+      0
+    ],
+    "7": [
+      "cloud",
+      0
+    ],
+    "8": [
+      "edge_0",
+      0
+    ],
+    "9": [
+      "edge_1",
+      0
+    ],
+    "10": [
+      "edge_3",
+      0
+    ],
+    "11": [
+      "edge_0",
+      0
+    ],
+    "12": [
+      "edge_1",
+      0
+    ],
+    "13": [
+      "cloud",
+      0
+    ],
+    "14": [
+      "edge_0",
+      0
+    ],
+    "15": [
+      "edge_2",
+      0
+    ],
+    "16": [
+      "edge_3",
+      0
+    ],
+    "17": [
+      "edge_3",
+      0
+    ],
+    "18": [
+      "edge_2",
+      0
+    ],
+    "19": [
+      "cloud",
+      0
+    ],
+    "20": [
+      "edge_1",
+      0
+    ],
+    "21": [
+      "cloud",
+      0
+    ],
+    "22": [
+      "edge_2",
+      0
+    ],
+    "23": [
+      "cloud",
+      0
+    ],
+    "24": [
+      "edge_3",
+      0
+    ],
+    "25": [
+      "edge_1",
+      0
+    ],
+    "26": [
+      "edge_1",
+      0
+    ],
+    "27": [
+      "edge_0",
+      0
+    ],
+    "28": [
+      "cloud",
+      0
+    ],
+    "29": [
+      "edge_0",
+      0
+    ],
+    "30": [
+      "edge_0",
+      0
+    ],
+    "31": [
+      "edge_3",
+      0
+    ]
+  }
+}

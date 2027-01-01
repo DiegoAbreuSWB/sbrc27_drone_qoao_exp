@@ -1,0 +1,17 @@
+candidate lines: {6: 518, 8: 908}
+1/120 offloading_8_9600802_standard_p0 2q: {'S0': 0, 'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'S5': 0, 'S6': 0} 58s
+2/120 channels_clustered_6_9601602_warm_p0 2q: {'S0': 0, 'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'S5': 0, 'S6': 0} 90s
+3/120 channels_clustered_6_9601600_warm_p1 2q: {'S0': 78, 'S1': 50, 'S2': 46, 'S3': 64, 'S4': 64, 'S5': 50, 'S6': 38} 124s
+4/120 channels_spread_6_9600601_standard_p0 2q: {'S0': 0, 'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'S5': 0, 'S6': 0} 156s
+5/120 channels_spread_6_9600601_warm_p0 2q: {'S0': 0, 'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'S5': 0, 'S6': 0} 181s
+6/120 channels_spread_6_9600602_standard_p1 2q: {'S0': 78, 'S1': 50, 'S2': 46, 'S3': 64, 'S4': 64, 'S5': 51, 'S6': 38} 200s
+7/120 channels_clustered_6_9601603_standard_p1 2q: {'S0': 78, 'S1': 50, 'S2': 46, 'S3': 64, 'S4': 64, 'S5': 51, 'S6': 38} 217s
+8/120 offloading_8_9600803_warm_p0 2q: {'S0': 0, 'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'S5': 0, 'S6': 0} 233s
+9/120 offloading_8_9600803_warm_p2 2q: {'S0': 93, 'S1': 75, 'S2': 75, 'S3': 88, 'S4': 88, 'S5': 71, 'S6': 54} 266s
+Traceback (most recent call last):
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\nisq_analysis\transpilation_study.py", line 327, in <module>
+    main()
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\nisq_analysis\transpilation_study.py", line 300, in main
+    assert tv_ideal_noiseless < 1e-6, f'{name} not equivalent for {r["id"]}: TV {tv_ideal_noiseless}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: S3_swapnet_best_line not equivalent for channels_spread_6_9600601_warm_p2: TV 1.4367810279758498e-06

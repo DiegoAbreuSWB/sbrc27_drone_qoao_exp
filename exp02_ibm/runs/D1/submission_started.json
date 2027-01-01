@@ -1,0 +1,14 @@
+{
+ "utc": "2026-12-14T12:57:23Z",
+ "usage_before": {
+  "consumed_s": 0,
+  "limit_s": 600,
+  "remaining_s": 600,
+  "limit_reached": false,
+  "period": {
+   "start_time": "2026-11-16T12:57:19.463Z",
+   "end_time": "2026-12-14T12:57:19.463Z"
+  },
+  "instance": "sha256:5d04aba25b331d06"
+ }
+}

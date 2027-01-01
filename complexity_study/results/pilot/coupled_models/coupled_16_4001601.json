@@ -1,0 +1,302 @@
+{
+  "name": "coupled_16_4001601",
+  "model_version": 2,
+  "qubits": 16,
+  "seed": 4001601,
+  "constant": 940.5,
+  "linear": [
+    718.5,
+    37.0,
+    35.0,
+    149.0,
+    1686.0,
+    1759.0,
+    848.5,
+    825.5,
+    132.0,
+    898.5,
+    32.0,
+    818.5,
+    1720.0,
+    49.0,
+    1693.0,
+    12.5
+  ],
+  "quadratic": [
+    [
+      0,
+      9,
+      867.5
+    ],
+    [
+      0,
+      13,
+      -867.5
+    ],
+    [
+      3,
+      4,
+      -867.5
+    ],
+    [
+      4,
+      5,
+      -867.5
+    ],
+    [
+      5,
+      15,
+      -1735.0
+    ],
+    [
+      6,
+      11,
+      867.5
+    ],
+    [
+      6,
+      13,
+      -867.5
+    ],
+    [
+      6,
+      14,
+      867.5
+    ],
+    [
+      7,
+      9,
+      -867.5
+    ],
+    [
+      8,
+      12,
+      -867.5
+    ],
+    [
+      9,
+      13,
+      -867.5
+    ],
+    [
+      10,
+      12,
+      -867.5
+    ],
+    [
+      11,
+      13,
+      -867.5
+    ],
+    [
+      11,
+      14,
+      867.5
+    ],
+    [
+      13,
+      14,
+      -867.5
+    ]
+  ],
+  "penalty": 867.5,
+  "options": [
+    [
+      [
+        "cloud",
+        1
+      ],
+      [
+        "edge_0",
+        1
+      ]
+    ],
+    [
+      [
+        "local",
+        0
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        5
+      ],
+      [
+        "cloud",
+        2
+      ]
+    ],
+    [
+      [
+        "edge_1",
+        4
+      ],
+      [
+        "cloud",
+        2
+      ]
+    ],
+    [
+      [
+        "cloud",
+        2
+      ],
+      [
+        "edge_1",
+        3
+      ]
+    ],
+    [
+      [
+        "edge_1",
+        2
+      ],
+      [
+        "local",
+        1
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        3
+      ],
+      [
+        "edge_0",
+        2
+      ]
+    ],
+    [
+      [
+        "cloud",
+        1
+      ],
+      [
+        "edge_1",
+        1
+      ]
+    ],
+    [
+      [
+        "local",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    [
+      [
+        "edge_1",
+        1
+      ],
+      [
+        "edge_0",
+        0
+      ]
+    ],
+    [
+      [
+        "local",
+        3
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    [
+      [
+        "cloud",
+        1
+      ],
+      [
+        "edge_0",
+        2
+      ]
+    ],
+    [
+      [
+        "cloud",
+        2
+      ],
+      [
+        "local",
+        2
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        1
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ],
+    [
+      [
+        "cloud",
+        2
+      ],
+      [
+        "edge_0",
+        2
+      ]
+    ],
+    [
+      [
+        "local",
+        1
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ]
+  ],
+  "config": {
+    "name": "duration_high_16",
+    "tasks": 16,
+    "slots": 8,
+    "edge_count": 2,
+    "edge_capacity": 1,
+    "local_capacity": 1,
+    "pressure": "high",
+    "iterations": 250,
+    "restarts": 2,
+    "capacity_penalty_scale": 8.0
+  },
+  "component_sizes": [
+    7,
+    4,
+    3,
+    1,
+    1
+  ],
+  "largest_component": 7,
+  "interaction_edges": 15,
+  "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+  "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+  "exact": {
+    "status": "OPTIMAL",
+    "cost": 791.5,
+    "runtime_s": 0.0022473999997600913,
+    "build_s": 0.00033409998286515474,
+    "solve_s": 0.0019133000168949366,
+    "bound": 791.5,
+    "gap": 0.0,
+    "nodes": 0,
+    "integrality_error": 0.0,
+    "variables": 32,
+    "resource_rows": 18,
+    "nonzeros": 64
+  }
+}

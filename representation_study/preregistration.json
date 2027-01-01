@@ -1,0 +1,33 @@
+{
+ "track": "TA3_offloading_representation (T04)",
+ "frozen_utc": "2026-12-14T01:33:00.160821+00:00",
+ "written_by": "lead researcher session (the implementing agent stopped at the usage limit before writing it)",
+ "disclosure": "Before this file was frozen, a --smoke run on DEV seeds only was observed: results/smoke/selection.json (mean joint-oracle gap at k=3: lp_pa 0.73%, lp_ga 0.73%, cost_pa 17.18%, cost_ga 34.69%) and results/smoke/calibration.json (LR-QAOA delta per encoding). No TEST-seed result had been computed.",
+ "hypotheses": {
+  "H1_primary": "[HIP] With k=3 alternatives per task and a heuristic/LP candidate generator, the mean gap of the joint restricted oracle to the full MILP optimum on TEST instances is below 34.38% (the priority_aware greedy on the full model). Test: one-sided Wilcoxon per instance vs priority_aware gap; bootstrap 95% CI of the mean gap.",
+  "H2": "[HIP] LP-relaxation-guided candidates reach a lower restricted-oracle gap than cost-ranked candidates at equal k (paired per instance, Holm across k).",
+  "H3": "[HIP] The selection error (restricted optimum vs full optimum) dominates the QAOA optimization error and the noise error in the error decomposition at Q=8 (reported descriptively with CIs).",
+  "H4_control": "Because the unit-capacity offloading model is a min-cost-flow (audit A1/A4), we additionally report whether the LP relaxation of the full model is integral per instance; if it is, the problem is solved exactly by the LP alone and any QAOA stage adds no solution quality, and this must be stated in the article."
+ },
+ "primary_endpoint": "gap_full_pct of the joint restricted oracle per TEST instance (k=3, generator selected by the pre-registered DEV rule in results/<run>/selection.json)",
+ "secondary": [
+  "gap vs qubits per block Q in {8,12,16,20}",
+  "LNS gap after 2-4 passes",
+  "QAOA (ideal, sampled, LR-QAOA angles calibrated on DEV) vs uniform/warm controls at equal shots",
+  "noise error at Q=8 with S5 noise model",
+  "network metrics (served, deadline violations, latency mean/p95, utilization)"
+ ],
+ "units": "instance (TEST seeds); shots never treated as independent instances",
+ "multiple_comparisons": "Holm within each family of tests",
+ "code_sha256": {
+  "run_representation.py": "40431cd92ae2bdbcff4efa0d8d9f2e2fd656a537dace81bb02e0d847a6169392",
+  "candidates.py": "3ff07fbd928a95a37f639bfe391da395c7e8f58d53050b22c50b36a2a33b4fca",
+  "qubo_encodings.py": "37b2c7b43f8ec7fca5ad05e9312663031ebc7f25b0b2e8bafc0998794fd749cb",
+  "lns.py": "2b3fb7fd5f69b2915d7bb4134efdce1637d38777f25655c0288514cb63bd55f1",
+  "qaoa_sim.py": "5bbcf106d2f67c4629b53d4e54dc0bdf8388bbcd57a0b671026b731cb4e8c827",
+  "instances.py": "1448ab95ac9495b07282226d38bf943ca1779426be209a2db57c1d8fcbfd0de5",
+  "metrics.py": "ec46ca389a9cfe61ecd382bb3badc008380a342c9120210a146d547acae60a5f",
+  "circuits.py": "999585b3419825632ea66e38f6dfdbaa5972d04a2c8d1bcf43c3a60b67e1bf19",
+  "stats_utils.py": "9a58b1c8d63857a1705b2b277877d2ebebeacdd074276a05452698a3a0f46ecc"
+ }
+}

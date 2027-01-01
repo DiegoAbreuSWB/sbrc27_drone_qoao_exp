@@ -1,0 +1,186 @@
+{
+  "name": "coupled_8_4000800",
+  "model_version": 2,
+  "qubits": 8,
+  "seed": 4000800,
+  "constant": 258.0,
+  "linear": [
+    409.0,
+    768.0,
+    792.0,
+    390.0,
+    132.0,
+    436.0,
+    914.0,
+    814.0
+  ],
+  "quadratic": [
+    [
+      0,
+      1,
+      390.0
+    ],
+    [
+      0,
+      3,
+      -780.0
+    ],
+    [
+      0,
+      5,
+      390.0
+    ],
+    [
+      1,
+      3,
+      -390.0
+    ],
+    [
+      1,
+      5,
+      780.0
+    ],
+    [
+      2,
+      4,
+      -780.0
+    ],
+    [
+      2,
+      6,
+      780.0
+    ],
+    [
+      2,
+      7,
+      -780.0
+    ],
+    [
+      3,
+      5,
+      -390.0
+    ],
+    [
+      4,
+      6,
+      -780.0
+    ]
+  ],
+  "penalty": 390.0,
+  "options": [
+    [
+      [
+        "edge_0",
+        1
+      ],
+      [
+        "edge_0",
+        2
+      ]
+    ],
+    [
+      [
+        "local",
+        1
+      ],
+      [
+        "edge_0",
+        2
+      ]
+    ],
+    [
+      [
+        "edge_1",
+        1
+      ],
+      [
+        "local",
+        0
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        3
+      ],
+      [
+        "edge_0",
+        1
+      ]
+    ],
+    [
+      [
+        "local",
+        0
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ],
+    [
+      [
+        "cloud",
+        2
+      ],
+      [
+        "edge_0",
+        3
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        0
+      ],
+      [
+        "local",
+        0
+      ]
+    ],
+    [
+      [
+        "cloud",
+        0
+      ],
+      [
+        "edge_1",
+        1
+      ]
+    ]
+  ],
+  "config": {
+    "name": "duration_high_8",
+    "tasks": 8,
+    "slots": 8,
+    "edge_count": 2,
+    "edge_capacity": 1,
+    "local_capacity": 1,
+    "pressure": "high",
+    "iterations": 250,
+    "restarts": 2,
+    "capacity_penalty_scale": 8.0
+  },
+  "component_sizes": [
+    4,
+    4
+  ],
+  "largest_component": 4,
+  "interaction_edges": 10,
+  "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+  "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+  "exact": {
+    "status": "OPTIMAL",
+    "cost": 258.0,
+    "runtime_s": 0.027659399900585413,
+    "build_s": 0.0025200999807566404,
+    "solve_s": 0.025139299919828773,
+    "bound": 258.0,
+    "gap": 0.0,
+    "nodes": 0,
+    "integrality_error": 0.0,
+    "variables": 16,
+    "resource_rows": 13,
+    "nonzeros": 42
+  }
+}

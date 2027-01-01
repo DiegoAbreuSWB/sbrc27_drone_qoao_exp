@@ -1,0 +1,680 @@
+[
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 1,
+    "gammas": [
+      2.9845084864876097
+    ],
+    "betas": [
+      1.286838340494395
+    ],
+    "optimizer_evaluations": 828,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 11.017870744285531,
+      "p_optimal": 0.3413856129070942,
+      "normalized_gap": 0.31889237896894357,
+      "compact_feasible_probability": 0.8313169790914654,
+      "full_schedule_feasible_probability": 0.8313169790914654,
+      "expected_full_penalized_cost": 233.58855484671693,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 2,
+    "gammas": [
+      5.152491420340554,
+      6.148290588153729
+    ],
+    "betas": [
+      0.07978288399686867,
+      0.772835609479414
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -84.3538218224713,
+      "p_optimal": 0.8725886723920064,
+      "normalized_gap": 0.042452690369648396,
+      "compact_feasible_probability": 0.9936008294549402,
+      "full_schedule_feasible_probability": 0.9936008294549402,
+      "expected_full_penalized_cost": 52.04413773695523,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 3,
+    "gammas": [
+      5.2216752506030915,
+      2.4481582502632175,
+      5.158123395407767
+    ],
+    "betas": [
+      0.3985776146659802,
+      -0.5432717549196844,
+      0.7382260644360877
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -98.39740980972047,
+      "p_optimal": 0.9949285232762498,
+      "normalized_gap": 0.001746638232694285,
+      "compact_feasible_probability": 0.999669310936635,
+      "full_schedule_feasible_probability": 0.999669310936635,
+      "expected_full_penalized_cost": 34.77818608292613,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 1,
+    "gammas": [
+      3.0063834607947744
+    ],
+    "betas": [
+      1.2896730805733356
+    ],
+    "optimizer_evaluations": 818,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 21.301690022436453,
+      "p_optimal": 0.1140164109464887,
+      "normalized_gap": 0.32370932474487996,
+      "compact_feasible_probability": 0.6872984717631959,
+      "full_schedule_feasible_probability": 0.6872984717631959,
+      "expected_full_penalized_cost": 488.85170656499804,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 2,
+    "gammas": [
+      3.6210302681225284,
+      3.3158422087985877
+    ],
+    "betas": [
+      2.403904142986596,
+      2.304545022915325
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -168.97083958184362,
+      "p_optimal": 0.7211142488548661,
+      "normalized_gap": 0.050329253474362616,
+      "compact_feasible_probability": 0.9952483837075865,
+      "full_schedule_feasible_probability": 0.9952483837075865,
+      "expected_full_penalized_cost": 119.5546475779779,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 3,
+    "gammas": [
+      5.316835854266576,
+      2.3816788918631118,
+      5.089545974279908
+    ],
+    "betas": [
+      0.4599540365174086,
+      -0.6185522695699749,
+      0.7504455092971456
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -198.04647662785797,
+      "p_optimal": 0.9651213785679512,
+      "normalized_gap": 0.008553912891008663,
+      "compact_feasible_probability": 0.9907467721606452,
+      "full_schedule_feasible_probability": 0.9907467721606452,
+      "expected_full_penalized_cost": 92.87747797634611,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 1,
+    "gammas": [
+      5.708753916932325
+    ],
+    "betas": [
+      0.4586974336934832
+    ],
+    "optimizer_evaluations": 651,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 32.647603900529155,
+      "p_optimal": 0.0025738940345315943,
+      "normalized_gap": 0.32441633262154074,
+      "compact_feasible_probability": 0.8495088047827356,
+      "full_schedule_feasible_probability": 0.8495088047827356,
+      "expected_full_penalized_cost": 638.6504997945299,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 2,
+    "gammas": [
+      3.7204575288567723,
+      3.215576428713456
+    ],
+    "betas": [
+      2.4133503240971486,
+      2.2934584007787584
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -332.7035383379833,
+      "p_optimal": 0.648282810056715,
+      "normalized_gap": 0.0456287383914664,
+      "compact_feasible_probability": 0.9900867758276335,
+      "full_schedule_feasible_probability": 0.9900867758276335,
+      "expected_full_penalized_cost": 207.68222903852745,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 3,
+    "gammas": [
+      5.19787876899617,
+      2.475468881767313,
+      4.982422793544362
+    ],
+    "betas": [
+      0.4141114687925309,
+      -0.6222936278676815,
+      0.7257705840404423
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -382.570349146006,
+      "p_optimal": 0.9478789428939732,
+      "normalized_gap": 0.007576994165581091,
+      "compact_feasible_probability": 0.9908654437534531,
+      "full_schedule_feasible_probability": 0.9908654437534531,
+      "expected_full_penalized_cost": 157.4682141502014,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 1,
+    "gammas": [
+      5.695603535747097
+    ],
+    "betas": [
+      0.4620620377618227
+    ],
+    "optimizer_evaluations": 654,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 39.97496643218803,
+      "p_optimal": 0.00034494361911971194,
+      "normalized_gap": 0.32457214285920594,
+      "compact_feasible_probability": 0.8036156834637146,
+      "full_schedule_feasible_probability": 0.8575252359013514,
+      "expected_full_penalized_cost": 736.8714552965707,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 2,
+    "gammas": [
+      3.6784244732371416,
+      3.192159152934441
+    ],
+    "betas": [
+      2.4083280442293775,
+      2.2906174993049064
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -451.8136594151779,
+      "p_optimal": 0.5681522217731612,
+      "normalized_gap": 0.044030998622260197,
+      "compact_feasible_probability": 0.9916063361047396,
+      "full_schedule_feasible_probability": 0.9918386459939396,
+      "expected_full_penalized_cost": 203.6958980725388,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 3,
+    "gammas": [
+      5.226013982977299,
+      2.3778232102076404,
+      4.901799971089628
+    ],
+    "betas": [
+      0.3903335384607195,
+      -0.5704536303861014,
+      0.720979153267783
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -513.61129291001,
+      "p_optimal": 0.9093731098719499,
+      "normalized_gap": 0.008778498054757571,
+      "compact_feasible_probability": 0.9910098740221539,
+      "full_schedule_feasible_probability": 0.9910192381433836,
+      "expected_full_penalized_cost": 142.36276782837007,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0
+  }
+]

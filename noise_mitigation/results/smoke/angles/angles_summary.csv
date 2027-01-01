@@ -1,0 +1,9 @@
+instance,problem,family,scheme,depth,evaluations,training_s,ideal_energy_quality,label
+offloading_8_9600800,offloading,offloading,lr,1,0,0.0,0.4529652402777189,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,1,277,1.7928062999999383,0.5136898854670794,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600800,offloading,offloading,lr,2,0,0.0,0.5145941653826347,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,2,339,2.3110778000118444,0.5411705697626753,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,1,0,0.0,0.5661821439845657,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,1,454,2.823779400001513,0.6311299670199901,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,2,0,0.0,0.6024475272586104,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,2,454,2.9913625000044703,0.647882058719285,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)

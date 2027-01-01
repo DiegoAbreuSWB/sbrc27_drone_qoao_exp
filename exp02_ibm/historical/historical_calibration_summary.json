@@ -1,0 +1,78 @@
+{
+ "fetched_utc": "2026-12-14T12:45:37.782895+00:00",
+ "backend": "ibm_fez",
+ "submitted_jobs": 0,
+ "entries": [
+  {
+   "campaign": "ibm_quantum/pilot",
+   "job_id": "dbnsec5t7fqc73ak5a4g",
+   "running_utc": "2026-11-08T01:25:37.462119Z",
+   "archived_snapshot_last_update": "2026-11-07 21:29:42-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbnsec5t7fqc73ak5a4g.json",
+   "execution_calibration_last_update": "2026-11-07T21:49:47-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round1 basic",
+   "job_id": "dbntbaoou4as73b550n0",
+   "running_utc": "2026-11-08T07:32:33.518911Z",
+   "archived_snapshot_last_update": "2026-11-07 22:05:14-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbntbaoou4as73b550n0.json",
+   "execution_calibration_last_update": "2026-11-08T03:41:37-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round1 suppressed",
+   "job_id": "dbntbbc4148s7391jddg",
+   "running_utc": "2026-11-08T07:32:38.924954Z",
+   "archived_snapshot_last_update": "2026-11-07 22:05:14-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbntbbc4148s7391jddg.json",
+   "execution_calibration_last_update": "2026-11-08T03:41:37-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round2 suppressed",
+   "job_id": "dbo2gak4148s7391rsg0",
+   "running_utc": "2026-11-08T07:49:47.722174Z",
+   "archived_snapshot_last_update": "2026-11-08 03:41:37-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbo2gak4148s7391rsg0.json",
+   "execution_calibration_last_update": "2026-11-08T04:41:25-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round2 basic",
+   "job_id": "dbo2gb0ou4as73b5djcg",
+   "running_utc": "2026-11-08T07:49:50.276704Z",
+   "archived_snapshot_last_update": "2026-11-08 03:41:37-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbo2gb0ou4as73b5djcg.json",
+   "execution_calibration_last_update": "2026-11-08T04:41:25-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "uav_channel_reconfiguration/ibm_pilot4",
+   "job_id": "dbo80n0qtr0c73ae50ig",
+   "running_utc": "2026-11-09T10:36:41.589759Z",
+   "archived_snapshot_last_update": "2026-11-08 10:18:23-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbo80n0qtr0c73ae50ig.json",
+   "execution_calibration_last_update": "2026-11-09T07:19:13-03:00",
+   "same_as_current": false
+  },
+  {
+   "campaign": "effectiveness_study/hardware round1 (expanded campaign)",
+   "job_id": "dbof02lt7fqc7387p6ag",
+   "running_utc": "2026-11-09T10:36:56.057456Z",
+   "archived_snapshot_last_update": "2026-11-08 18:15:03-03:00",
+   "result": "ok",
+   "file": "exp02_ibm/historical/ibm_fez_properties_at_execution_dbof02lt7fqc7387p6ag.json",
+   "execution_calibration_last_update": "2026-11-09T07:19:13-03:00",
+   "same_as_current": false
+  }
+ ],
+ "current_last_update": "2026-12-14T09:19:49-03:00"
+}

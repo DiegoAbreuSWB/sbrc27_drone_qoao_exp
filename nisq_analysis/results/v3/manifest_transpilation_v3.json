@@ -1,0 +1,34 @@
+{
+ "script": "transpilation_study_v3.py",
+ "args": {
+  "smoke": false,
+  "workers": 3
+ },
+ "started_utc": "2026-12-14T02:22:10.127579+00:00",
+ "finished_utc": "2026-12-14T03:40:51.571614+00:00",
+ "source_sha256": {
+  "transpilation_study_v3.py": "90cd11afe15b8d5fcf9f8dd9e8cdd900d344a27f9e873bd8d07137b8843bc183",
+  "swapnet.py": "a5b2ea283c6a054c57814f95627b6449e1b9981bb055592800098bc1904be488",
+  "transpilation_study.py": "a27336a79a7e5942c3209ff3a724d2ea5703eedd68bc5baab243dde5c23abb29",
+  "common.py": "93e9f36565dd803e10dc7e446541894e3d918cae9df436e7d6326c9231467c77"
+ },
+ "snapshots": [
+  "S5",
+  "S3",
+  "S1"
+ ],
+ "circuits": 80,
+ "candidates_rows": 11520,
+ "seeds": {
+  "transpiler": 9600000,
+  "random_sample": "9600000+1000*pub+snap"
+ },
+ "versions": {
+  "qiskit": "2.4.2",
+  "qiskit_aer": "0.17.2",
+  "python": "3.12.14"
+ },
+ "cpu_count": 16,
+ "workers": 3,
+ "note": "[COMP] metrics + [SIM-R] density-matrix simulation without idle decoherence; no hardware"
+}

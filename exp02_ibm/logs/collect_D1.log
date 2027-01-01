@@ -1,0 +1,4 @@
+D1 {"status": "RUNNING", "pubs_returned": null, "usage_quantum_seconds": null}
+12:57 "status": "RUNNING"
+D1 {"status": "DONE", "pubs_returned": 401, "usage_quantum_seconds": 118}
+13:00 "status": "DONE"

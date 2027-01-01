@@ -1,0 +1,3743 @@
+{
+ "experiment": "EXP-01 (HPC-01): temporal adaptation of QAOA parameters in dynamic UAV networks (SBRC 2027, C2)",
+ "frozen_utc": "2026-12-14T13:16:26.054237+00:00",
+ "labels": "[SIM-ID] ideal statevector simulation (QAOA policies, shot-based non-circular training); [CL\u00c1SS] classical references. No noisy simulation [SIM-R] and no hardware in this experiment.",
+ "problems": {
+  "channels": "8-link two-channel reconfiguration QUBO (uav_channel_reconfiguration/model.py), 4 geometry families; 8 qubits (6-8 in S7)",
+  "offloading": "8-task temporal offloading QUBO built on complexity_study/models.coupled_instance(8, seed) with time-varying option costs/durations (exp01_scenarios.py); 8 qubits (6-8 in S7)"
+ },
+ "windows": {
+  "count": 20,
+  "seconds": 2.0,
+  "event_windows": [
+   7,
+   14
+  ]
+ },
+ "scenarios": {
+  "S0": {
+   "label": "original, smooth mobility",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "justification": "Original temporal study (effectiveness_study/channels.long_trajectory): bounded random acceleration (per-axis sigma 0.2 m/s^2, |a| <= 0.5 m/s^2), |v| <= 10 m/s, 2 s windows; shadowing re-draws of sigma 3 dB at windows 7 and 14. Kept bit-identical as the reference."
+  },
+  "S1": {
+   "label": "moderate mobility",
+   "kinematics": {
+    "sigma_a_mps2": 0.8,
+    "a_max_mps2": 2.0,
+    "v_max_mps": 20.0
+   },
+   "shadow_event_db": 3.0,
+   "justification": "Typical multirotor survey/cruise flight: |v| <= 20 m/s (commercial multirotors reach ~17-23 m/s), |a| <= 2 m/s^2 (gentle manoeuvres). Same kinematic model and events as S0; only the bounds change."
+  },
+  "S2": {
+   "label": "intense mobility",
+   "kinematics": {
+    "sigma_a_mps2": 2.0,
+    "a_max_mps2": 5.0,
+    "v_max_mps": 30.0
+   },
+   "shadow_event_db": 3.0,
+   "justification": "Fast fixed-wing-class or aggressive multirotor flight: |v| <= 30 m/s, |a| <= 5 m/s^2 (~0.5 g). Up to 60 m of displacement per 2 s window, i.e. large changes of path loss relative to 50-300 m link distances."
+  },
+  "S3": {
+   "label": "abrupt interference change",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 8.0,
+   "interference_rise_db": 15.0,
+   "interference_schedule": [
+    [
+     7,
+     14,
+     "A"
+    ],
+    [
+     14,
+     20,
+     "B"
+    ]
+   ],
+   "justification": "Channels: the S0 propagation events re-drawn with sigma 8 dB (3GPP TR 38.901 NLOS shadow-fading std 6-8 dB; an abrupt LOS->NLOS/urban-canyon transition) instead of 3 dB. Offloading: a co-channel interferer raises the noise-plus-interference floor of one edge base station by 15 dB during windows 7-13, then of the other one from window 14 (an inter-cell interference rise of this order is common in loaded cells)."
+  },
+  "S4": {
+   "label": "temporary link unavailability",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "outages": [
+    [
+     7,
+     3
+    ],
+    [
+     14,
+     3
+    ]
+   ],
+   "justification": "Two blockage/handover outages of 3 windows (6 s ~ a 60 m obstacle crossed at 10 m/s), starting at windows 7 and 14, on different links. Channels: the link is not scheduled (no transmission, no interference, no QoS requirement). Offloading: one drone->edge uplink is down; edge options over it fall back to the cloud (via the other base station)."
+  },
+  "S5": {
+   "label": "significant change in demand",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "demand": {
+    "factor": 2.0,
+    "count": 3,
+    "start": 7,
+    "end": 14
+   },
+   "justification": "Offloading: computational demand x2 for 3 tasks during windows 7-13 (e.g. 720p->1080p analytics = 2.25x pixels, or 15->30 fps); processing time and execution cost double. Channels (traffic analogue): 3 normal links become mission-critical (priority 1->8, deadline 150->60 ms) with payload x2 during windows 7-13 (incident-triggered video uplink)."
+  },
+  "S6": {
+   "label": "processing-capacity reduction then increase",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "capacity": {
+    "schedule": [
+     [
+      7,
+      0.5
+     ],
+     [
+      14,
+      2.0
+     ]
+    ],
+    "count_drones": 3
+   },
+   "justification": "Offloading: one edge server runs at 0.5x its nominal processing rate during windows 7-13 (co-located tenant / thermal throttling) and at 2x from window 14 (autoscaling); processing times scale by 1/factor. Channels (radio-capacity analogue): the transmit-power budget of 3 drones is x0.5 (-3 dB, battery saving) in windows 7-13 and x2 (+3 dB) from window 14."
+  },
+  "S7": {
+   "label": "EXPLORATORY: links/tasks entering and leaving (dimension change)",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "exploratory": true,
+   "membership": {
+    "initial_inactive": [
+     6,
+     7
+    ],
+    "events": [
+     [
+      7,
+      "join",
+      6
+     ],
+     [
+      10,
+      "join",
+      7
+     ],
+     [
+      14,
+      "leave",
+      0
+     ]
+    ]
+   },
+   "justification": "Two links/tasks absent at start join at windows 7 and 10, one leaves at window 14 (6 -> 7 -> 8 -> 7 variables). The QUBO dimension changes, so this scenario is analysed separately and never used for calibration."
+  }
+ },
+ "extended_intensity_variants": {
+  "S1h": {
+   "label": "moderate-high mobility",
+   "kinematics": {
+    "sigma_a_mps2": 1.4,
+    "a_max_mps2": 3.5,
+    "v_max_mps": 25.0
+   },
+   "shadow_event_db": 3.0,
+   "justification": "Typical multirotor survey/cruise flight: |v| <= 20 m/s (commercial multirotors reach ~17-23 m/s), |a| <= 2 m/s^2 (gentle manoeuvres). Same kinematic model and events as S0; only the bounds change. [intensity variant of S1 for the extended profile]",
+   "parent": "S1"
+  },
+  "S2x": {
+   "label": "extreme mobility",
+   "kinematics": {
+    "sigma_a_mps2": 4.0,
+    "a_max_mps2": 8.0,
+    "v_max_mps": 40.0
+   },
+   "shadow_event_db": 3.0,
+   "justification": "Fast fixed-wing-class or aggressive multirotor flight: |v| <= 30 m/s, |a| <= 5 m/s^2 (~0.5 g). Up to 60 m of displacement per 2 s window, i.e. large changes of path loss relative to 50-300 m link distances. [intensity variant of S2 for the extended profile]",
+   "parent": "S2"
+  },
+  "S3x": {
+   "label": "strong abrupt interference",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 12.0,
+   "interference_rise_db": 25.0,
+   "interference_schedule": [
+    [
+     7,
+     14,
+     "A"
+    ],
+    [
+     14,
+     20,
+     "B"
+    ]
+   ],
+   "justification": "Channels: the S0 propagation events re-drawn with sigma 8 dB (3GPP TR 38.901 NLOS shadow-fading std 6-8 dB; an abrupt LOS->NLOS/urban-canyon transition) instead of 3 dB. Offloading: a co-channel interferer raises the noise-plus-interference floor of one edge base station by 15 dB during windows 7-13, then of the other one from window 14 (an inter-cell interference rise of this order is common in loaded cells). [intensity variant of S3 for the extended profile]",
+   "parent": "S3"
+  },
+  "S4x": {
+   "label": "long outages",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "outages": [
+    [
+     7,
+     5
+    ],
+    [
+     14,
+     5
+    ]
+   ],
+   "justification": "Two blockage/handover outages of 3 windows (6 s ~ a 60 m obstacle crossed at 10 m/s), starting at windows 7 and 14, on different links. Channels: the link is not scheduled (no transmission, no interference, no QoS requirement). Offloading: one drone->edge uplink is down; edge options over it fall back to the cloud (via the other base station). [intensity variant of S4 for the extended profile]",
+   "parent": "S4"
+  },
+  "S5x": {
+   "label": "strong demand change",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "demand": {
+    "factor": 3.0,
+    "count": 5,
+    "start": 7,
+    "end": 14
+   },
+   "justification": "Offloading: computational demand x2 for 3 tasks during windows 7-13 (e.g. 720p->1080p analytics = 2.25x pixels, or 15->30 fps); processing time and execution cost double. Channels (traffic analogue): 3 normal links become mission-critical (priority 1->8, deadline 150->60 ms) with payload x2 during windows 7-13 (incident-triggered video uplink). [intensity variant of S5 for the extended profile]",
+   "parent": "S5"
+  },
+  "S6x": {
+   "label": "strong capacity change",
+   "kinematics": {
+    "sigma_a_mps2": 0.2,
+    "a_max_mps2": 0.5,
+    "v_max_mps": 10.0
+   },
+   "shadow_event_db": 3.0,
+   "capacity": {
+    "schedule": [
+     [
+      7,
+      0.25
+     ],
+     [
+      14,
+      4.0
+     ]
+    ],
+    "count_drones": 5
+   },
+   "justification": "Offloading: one edge server runs at 0.5x its nominal processing rate during windows 7-13 (co-located tenant / thermal throttling) and at 2x from window 14 (autoscaling); processing times scale by 1/factor. Channels (radio-capacity analogue): the transmit-power budget of 3 drones is x0.5 (-3 dB, battery saving) in windows 7-13 and x2 (+3 dB) from window 14. [intensity variant of S6 for the extended profile]",
+   "parent": "S6"
+  }
+ },
+ "offloading_constants": {
+  "edge_xy": [
+   [
+    -250.0,
+    0.0
+   ],
+   [
+    250.0,
+    0.0
+   ]
+  ],
+  "edge_height_m": 25.0,
+  "drone_area_half_m": 400.0,
+  "drone_height_m": [
+   60.0,
+   100.0
+  ],
+  "ptx_dbm": [
+   18.0,
+   23.0
+  ],
+  "bandwidth_hz": 1000000.0,
+  "noise_figure_db": 7.0,
+  "carrier_hz": 2400000000.0,
+  "path_loss_exponent": 2.2,
+  "shadow_sigma_db": 2.0,
+  "payload_mbit": [
+   2.0,
+   8.0
+  ],
+  "slot_s": 0.25,
+  "comm_weight_per_slot": 5.0,
+  "migration_cost": 5.0,
+  "outage_db": 30.0,
+  "note": "2.4 GHz, 2.2 path-loss exponent, 7 dB NF, 18-23 dBm as the channel model; 1 MHz uplink share per drone; payloads 2-8 Mbit (image batch / 1-4 s of video); 8 slots of 0.25 s = one 2 s window; latency weight 5 cost units per slot of transmission time (= the cloud start-delay weight of assignment_cost); migration cost 5 units per changed placement (= one slot of start delay)."
+ },
+ "operating_state": "Paired open-loop design (as C2): the operating assignment of window t+1 is the classical incumbent + 1-flip local search of window t, identical for every policy, so all policies see the same QUBO sequence; switching (channels) / migration (offloading) costs are w.r.t. that assignment.",
+ "qaoa": {
+  "depth": 2,
+  "shots_per_evaluation": 256,
+  "full_training_evaluations": 120,
+  "partial_training_evaluations": 20,
+  "optimizer": "COBYLA with restarts (qaoa_core.train), objective = sample mean of the cost; FULL starts = {LR-QAOA schedule, ramp, random} with fresh re-evaluation for selection; PARTIAL = 20 evaluations from the current angles; FULL results cached per (window, ansatz) and shared by every policy that retrains fully",
+  "ansatze": [
+   "standard",
+   "warm"
+  ],
+  "lr_qaoa": "linear ramp, (Delta_gamma, Delta_beta) by qaoa_core.variants.select_lr_delta (shot-based grid search) on fixed DEV problems: windows {0, 10} of DEV trajectory k=0 of each scenario S0-S6 (deterministic, recomputed identically inside every task)"
+ },
+ "policies": {
+  "always": "full retrain every window",
+  "frozen": "train at window 0, reuse",
+  "periodic5": "full retrain every 5 windows",
+  "drift20pct": "full retrain when D_frob(Q_t, Q_ref) >= 0.20 (fixed, uncalibrated threshold)",
+  "partial": "partial update every window",
+  "ta_<indicator>": "TA-QAOA: reuse / partial / full by thresholds tau1 < tau2 on the indicator vs the QUBO at the last parameter update (all 7 indicators run in validation)",
+  "ta_qaoa": "PRIMARY = ta_<chosen indicator> of each problem",
+  "lr_qaoa": "training-free LR-QAOA",
+  "p0": "no evolution (initial state only: |+> or warm-start product state)",
+  "classical": "exact enumeration per window; incumbent (A0); incumbent + 1-flip local search"
+ },
+ "candidate_indicators": {
+  "frob": "||Q_t - Q_ref||_F / ||Q_ref||_F (C2 indicator; Q = diag(linear) + quadratic/2, symmetric, 8x8 embedding)",
+  "frob_scaled": "same on Q / max|coefficient| (the normalisation used by the QAOA phase separator)",
+  "linear": "relative L2 change of the linear terms",
+  "quadratic": "relative Frobenius change of the couplings",
+  "structural": "Jaccard distance of the signed supports {(i, j, sign q_ij)}",
+  "degradation": "relative 1-flip local-search improvement of the reference incumbent under Q_t",
+  "operational": "RMS change (dB) of the operational inputs: channels = received-power matrix (dB) + 10log10 priority + 10log10 payload factor (unavailable/inactive -30 dB); offloading = drone->edge SNR (dB, outage -30 dB) + 10log10 demand + 10log10 capacity factor"
+ },
+ "calibration_rule": "Per problem (channels / offloading), using DEV trajectories of S0-S6 only, pooled over scenarios (the policy never sees the scenario label). (1) Realised reuse loss of every pair s<t of windows of a trajectory: L = [p_quality5_t(angles fully trained at t) - p_quality5_t(angles fully trained at s)] / M_a, with M_a the mean over DEV trajectories of the always-retrain p_quality5 of ansatz a. (2) Indicator choice: the candidate indicator ['frob', 'frob_scaled', 'linear', 'quadratic', 'structural', 'degradation', 'operational'] with the largest Spearman correlation between I(Q_t, Q_s) and L, pooled over both ansatze; ties -> earlier in that list; if no correlation is > 0 -> frob (the C2 indicator). (3) Thresholds per ansatz and indicator: increasing isotonic regression of L on I (equal I values pooled); tau1 = smallest I whose fitted loss >= 0.05 (half the 10% non-inferiority margin) -> partial update; tau2 = smallest I whose fitted loss >= 0.1 (the margin) -> full retrain; a level never reached gives tau = infinity. Policy at window t: I(Q_t, Q_ref) with ref = window of the last parameter update; I >= tau2 -> full, tau1 <= I < tau2 -> partial (20 evaluations from the current angles), else reuse.",
+ "primary_metric": "per-shot P(within 5% of the window optimum), raw distribution (p_quality5), mean over the 20 windows of each VALIDATION trajectory; unit = trajectory; per problem and ansatz; confirmatory set = validation trajectories of S0-S6 pooled",
+ "secondary_metrics": [
+  "circuit evaluations, shots (training + 256 decision shots/window), training and decision wall time",
+  "counts of full / partial / reuse actions",
+  "p_quality5 after the common 1-flip refinement",
+  "p_opt (raw / refined)",
+  "feasibility probability (offloading)",
+  "normalised expected energy",
+  "expected best-of-256 gap (raw / refined)",
+  "realised 256-shot decision gap",
+  "operational: channels expected deadline / critical-deadline success and sum rate; offloading expected deadline-hit rate, edge fraction, schedule cost given feasibility",
+  "classical: gap, within-5%, feasibility, deadline of exact / incumbent / incumbent+LS"
+ ],
+ "hypotheses": {
+  "H1_primary_noninferiority": "ta_qaoa is non-inferior to always on the primary metric: lower bound of the percentile-bootstrap 95% CI (10000 resamples) of mean(ta - always) > -0.10 x mean(always); 4 tests (2 problems x 2 ansatze), confirmatory pooled S0-S6.",
+  "H2_efficiency": "ta_qaoa uses fewer circuit evaluations than always (paired Wilcoxon, Holm).",
+  "H3_vs_lr": "Q4: ta_qaoa vs lr_qaoa on the primary metric, two-sided paired Wilcoxon (Holm); no direction assumed.",
+  "H4_frozen_sufficiency": "Q1/Q6: the loss of frozen vs always grows with the change intensity (S0 < S1 < S2; event scenarios) - per-scenario paired tests (Holm across scenarios) and the binned relation between realised reuse loss and indicator / operational intensity (descriptive).",
+  "H5_indicator": "Q2: the chosen indicator has positive Spearman correlation with the realised reuse loss on VALIDATION pairs (trajectory-cluster bootstrap 95% CI > 0); comparison with frob reported; policy-level comparison of ta_<indicator> variants reported (secondary).",
+  "H6_quantum_value": "ta_qaoa vs p0 on the primary metric (Wilcoxon, Holm); after refinement reported descriptively.",
+  "H7_exercise": "Descriptive: counts of full / partial / reuse decisions of ta_qaoa (whether the adaptive mechanism is exercised); thresholds reported even if infinite."
+ },
+ "tests": "Paired by trajectory. Wilcoxon signed-rank two-sided (zero_method=wilcox) via qaoa_core.stats.paired_test; Holm within each (problem, ansatz, metric) family over the comparisons ta_qaoa vs {always, frozen, periodic5, drift20pct, partial, lr_qaoa, p0, ta_<other indicators>}; per-scenario tests are secondary (Holm within problem x ansatz x scenario x metric). Bootstrap: percentile, 10000 resamples, seed 20261214.",
+ "exploratory": "S7 (dimension change) analysed separately, never used for calibration or the confirmatory tests.",
+ "seeds": {
+  "rule": "channels: 70,000,000 + 1,000,000*split + 10,000*scenario + 1,000*family + k; offloading: 80,000,000 + 1,000,000*split + 10,000*scenario + k; split dev=1, val=2",
+  "standard_profile": {
+   "dev/calibration/channels": [
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 71000000,
+     "task_id": "dev__channels__S0__spread__dev000__71000000"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 71000001,
+     "task_id": "dev__channels__S0__spread__dev001__71000001"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 71000002,
+     "task_id": "dev__channels__S0__spread__dev002__71000002"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 71001000,
+     "task_id": "dev__channels__S0__clustered__dev000__71001000"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 71001001,
+     "task_id": "dev__channels__S0__clustered__dev001__71001001"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 71001002,
+     "task_id": "dev__channels__S0__clustered__dev002__71001002"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 71002000,
+     "task_id": "dev__channels__S0__corridor__dev000__71002000"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 71002001,
+     "task_id": "dev__channels__S0__corridor__dev001__71002001"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 71002002,
+     "task_id": "dev__channels__S0__corridor__dev002__71002002"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 71003000,
+     "task_id": "dev__channels__S0__crossing__dev000__71003000"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 71003001,
+     "task_id": "dev__channels__S0__crossing__dev001__71003001"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 71003002,
+     "task_id": "dev__channels__S0__crossing__dev002__71003002"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 71010000,
+     "task_id": "dev__channels__S1__spread__dev000__71010000"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 71010001,
+     "task_id": "dev__channels__S1__spread__dev001__71010001"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 71010002,
+     "task_id": "dev__channels__S1__spread__dev002__71010002"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 71011000,
+     "task_id": "dev__channels__S1__clustered__dev000__71011000"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 71011001,
+     "task_id": "dev__channels__S1__clustered__dev001__71011001"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 71011002,
+     "task_id": "dev__channels__S1__clustered__dev002__71011002"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 71012000,
+     "task_id": "dev__channels__S1__corridor__dev000__71012000"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 71012001,
+     "task_id": "dev__channels__S1__corridor__dev001__71012001"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 71012002,
+     "task_id": "dev__channels__S1__corridor__dev002__71012002"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 71013000,
+     "task_id": "dev__channels__S1__crossing__dev000__71013000"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 71013001,
+     "task_id": "dev__channels__S1__crossing__dev001__71013001"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 71013002,
+     "task_id": "dev__channels__S1__crossing__dev002__71013002"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 71020000,
+     "task_id": "dev__channels__S2__spread__dev000__71020000"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 71020001,
+     "task_id": "dev__channels__S2__spread__dev001__71020001"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 71020002,
+     "task_id": "dev__channels__S2__spread__dev002__71020002"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 71021000,
+     "task_id": "dev__channels__S2__clustered__dev000__71021000"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 71021001,
+     "task_id": "dev__channels__S2__clustered__dev001__71021001"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 71021002,
+     "task_id": "dev__channels__S2__clustered__dev002__71021002"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 71022000,
+     "task_id": "dev__channels__S2__corridor__dev000__71022000"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 71022001,
+     "task_id": "dev__channels__S2__corridor__dev001__71022001"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 71022002,
+     "task_id": "dev__channels__S2__corridor__dev002__71022002"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 71023000,
+     "task_id": "dev__channels__S2__crossing__dev000__71023000"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 71023001,
+     "task_id": "dev__channels__S2__crossing__dev001__71023001"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 71023002,
+     "task_id": "dev__channels__S2__crossing__dev002__71023002"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 71030000,
+     "task_id": "dev__channels__S3__spread__dev000__71030000"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 71030001,
+     "task_id": "dev__channels__S3__spread__dev001__71030001"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 71030002,
+     "task_id": "dev__channels__S3__spread__dev002__71030002"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 71031000,
+     "task_id": "dev__channels__S3__clustered__dev000__71031000"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 71031001,
+     "task_id": "dev__channels__S3__clustered__dev001__71031001"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 71031002,
+     "task_id": "dev__channels__S3__clustered__dev002__71031002"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 71032000,
+     "task_id": "dev__channels__S3__corridor__dev000__71032000"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 71032001,
+     "task_id": "dev__channels__S3__corridor__dev001__71032001"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 71032002,
+     "task_id": "dev__channels__S3__corridor__dev002__71032002"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 71033000,
+     "task_id": "dev__channels__S3__crossing__dev000__71033000"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 71033001,
+     "task_id": "dev__channels__S3__crossing__dev001__71033001"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 71033002,
+     "task_id": "dev__channels__S3__crossing__dev002__71033002"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 71040000,
+     "task_id": "dev__channels__S4__spread__dev000__71040000"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 71040001,
+     "task_id": "dev__channels__S4__spread__dev001__71040001"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 71040002,
+     "task_id": "dev__channels__S4__spread__dev002__71040002"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 71041000,
+     "task_id": "dev__channels__S4__clustered__dev000__71041000"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 71041001,
+     "task_id": "dev__channels__S4__clustered__dev001__71041001"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 71041002,
+     "task_id": "dev__channels__S4__clustered__dev002__71041002"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 71042000,
+     "task_id": "dev__channels__S4__corridor__dev000__71042000"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 71042001,
+     "task_id": "dev__channels__S4__corridor__dev001__71042001"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 71042002,
+     "task_id": "dev__channels__S4__corridor__dev002__71042002"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 71043000,
+     "task_id": "dev__channels__S4__crossing__dev000__71043000"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 71043001,
+     "task_id": "dev__channels__S4__crossing__dev001__71043001"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 71043002,
+     "task_id": "dev__channels__S4__crossing__dev002__71043002"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 71050000,
+     "task_id": "dev__channels__S5__spread__dev000__71050000"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 71050001,
+     "task_id": "dev__channels__S5__spread__dev001__71050001"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 71050002,
+     "task_id": "dev__channels__S5__spread__dev002__71050002"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 71051000,
+     "task_id": "dev__channels__S5__clustered__dev000__71051000"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 71051001,
+     "task_id": "dev__channels__S5__clustered__dev001__71051001"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 71051002,
+     "task_id": "dev__channels__S5__clustered__dev002__71051002"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 71052000,
+     "task_id": "dev__channels__S5__corridor__dev000__71052000"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 71052001,
+     "task_id": "dev__channels__S5__corridor__dev001__71052001"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 71052002,
+     "task_id": "dev__channels__S5__corridor__dev002__71052002"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 71053000,
+     "task_id": "dev__channels__S5__crossing__dev000__71053000"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 71053001,
+     "task_id": "dev__channels__S5__crossing__dev001__71053001"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 71053002,
+     "task_id": "dev__channels__S5__crossing__dev002__71053002"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 71060000,
+     "task_id": "dev__channels__S6__spread__dev000__71060000"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 71060001,
+     "task_id": "dev__channels__S6__spread__dev001__71060001"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 71060002,
+     "task_id": "dev__channels__S6__spread__dev002__71060002"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 71061000,
+     "task_id": "dev__channels__S6__clustered__dev000__71061000"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 71061001,
+     "task_id": "dev__channels__S6__clustered__dev001__71061001"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 71061002,
+     "task_id": "dev__channels__S6__clustered__dev002__71061002"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 71062000,
+     "task_id": "dev__channels__S6__corridor__dev000__71062000"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 71062001,
+     "task_id": "dev__channels__S6__corridor__dev001__71062001"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 71062002,
+     "task_id": "dev__channels__S6__corridor__dev002__71062002"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 71063000,
+     "task_id": "dev__channels__S6__crossing__dev000__71063000"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 71063001,
+     "task_id": "dev__channels__S6__crossing__dev001__71063001"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 71063002,
+     "task_id": "dev__channels__S6__crossing__dev002__71063002"
+    }
+   ],
+   "dev/calibration/offloading": [
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000000,
+     "task_id": "dev__offloading__S0__off__dev000__81000000"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000001,
+     "task_id": "dev__offloading__S0__off__dev001__81000001"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000002,
+     "task_id": "dev__offloading__S0__off__dev002__81000002"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000003,
+     "task_id": "dev__offloading__S0__off__dev003__81000003"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000004,
+     "task_id": "dev__offloading__S0__off__dev004__81000004"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000005,
+     "task_id": "dev__offloading__S0__off__dev005__81000005"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000006,
+     "task_id": "dev__offloading__S0__off__dev006__81000006"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000007,
+     "task_id": "dev__offloading__S0__off__dev007__81000007"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000008,
+     "task_id": "dev__offloading__S0__off__dev008__81000008"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000009,
+     "task_id": "dev__offloading__S0__off__dev009__81000009"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000010,
+     "task_id": "dev__offloading__S0__off__dev010__81000010"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 81000011,
+     "task_id": "dev__offloading__S0__off__dev011__81000011"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010000,
+     "task_id": "dev__offloading__S1__off__dev000__81010000"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010001,
+     "task_id": "dev__offloading__S1__off__dev001__81010001"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010002,
+     "task_id": "dev__offloading__S1__off__dev002__81010002"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010003,
+     "task_id": "dev__offloading__S1__off__dev003__81010003"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010004,
+     "task_id": "dev__offloading__S1__off__dev004__81010004"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010005,
+     "task_id": "dev__offloading__S1__off__dev005__81010005"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010006,
+     "task_id": "dev__offloading__S1__off__dev006__81010006"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010007,
+     "task_id": "dev__offloading__S1__off__dev007__81010007"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010008,
+     "task_id": "dev__offloading__S1__off__dev008__81010008"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010009,
+     "task_id": "dev__offloading__S1__off__dev009__81010009"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010010,
+     "task_id": "dev__offloading__S1__off__dev010__81010010"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 81010011,
+     "task_id": "dev__offloading__S1__off__dev011__81010011"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020000,
+     "task_id": "dev__offloading__S2__off__dev000__81020000"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020001,
+     "task_id": "dev__offloading__S2__off__dev001__81020001"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020002,
+     "task_id": "dev__offloading__S2__off__dev002__81020002"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020003,
+     "task_id": "dev__offloading__S2__off__dev003__81020003"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020004,
+     "task_id": "dev__offloading__S2__off__dev004__81020004"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020005,
+     "task_id": "dev__offloading__S2__off__dev005__81020005"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020006,
+     "task_id": "dev__offloading__S2__off__dev006__81020006"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020007,
+     "task_id": "dev__offloading__S2__off__dev007__81020007"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020008,
+     "task_id": "dev__offloading__S2__off__dev008__81020008"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020009,
+     "task_id": "dev__offloading__S2__off__dev009__81020009"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020010,
+     "task_id": "dev__offloading__S2__off__dev010__81020010"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 81020011,
+     "task_id": "dev__offloading__S2__off__dev011__81020011"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030000,
+     "task_id": "dev__offloading__S3__off__dev000__81030000"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030001,
+     "task_id": "dev__offloading__S3__off__dev001__81030001"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030002,
+     "task_id": "dev__offloading__S3__off__dev002__81030002"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030003,
+     "task_id": "dev__offloading__S3__off__dev003__81030003"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030004,
+     "task_id": "dev__offloading__S3__off__dev004__81030004"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030005,
+     "task_id": "dev__offloading__S3__off__dev005__81030005"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030006,
+     "task_id": "dev__offloading__S3__off__dev006__81030006"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030007,
+     "task_id": "dev__offloading__S3__off__dev007__81030007"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030008,
+     "task_id": "dev__offloading__S3__off__dev008__81030008"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030009,
+     "task_id": "dev__offloading__S3__off__dev009__81030009"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030010,
+     "task_id": "dev__offloading__S3__off__dev010__81030010"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 81030011,
+     "task_id": "dev__offloading__S3__off__dev011__81030011"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040000,
+     "task_id": "dev__offloading__S4__off__dev000__81040000"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040001,
+     "task_id": "dev__offloading__S4__off__dev001__81040001"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040002,
+     "task_id": "dev__offloading__S4__off__dev002__81040002"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040003,
+     "task_id": "dev__offloading__S4__off__dev003__81040003"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040004,
+     "task_id": "dev__offloading__S4__off__dev004__81040004"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040005,
+     "task_id": "dev__offloading__S4__off__dev005__81040005"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040006,
+     "task_id": "dev__offloading__S4__off__dev006__81040006"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040007,
+     "task_id": "dev__offloading__S4__off__dev007__81040007"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040008,
+     "task_id": "dev__offloading__S4__off__dev008__81040008"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040009,
+     "task_id": "dev__offloading__S4__off__dev009__81040009"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040010,
+     "task_id": "dev__offloading__S4__off__dev010__81040010"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 81040011,
+     "task_id": "dev__offloading__S4__off__dev011__81040011"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050000,
+     "task_id": "dev__offloading__S5__off__dev000__81050000"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050001,
+     "task_id": "dev__offloading__S5__off__dev001__81050001"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050002,
+     "task_id": "dev__offloading__S5__off__dev002__81050002"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050003,
+     "task_id": "dev__offloading__S5__off__dev003__81050003"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050004,
+     "task_id": "dev__offloading__S5__off__dev004__81050004"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050005,
+     "task_id": "dev__offloading__S5__off__dev005__81050005"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050006,
+     "task_id": "dev__offloading__S5__off__dev006__81050006"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050007,
+     "task_id": "dev__offloading__S5__off__dev007__81050007"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050008,
+     "task_id": "dev__offloading__S5__off__dev008__81050008"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050009,
+     "task_id": "dev__offloading__S5__off__dev009__81050009"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050010,
+     "task_id": "dev__offloading__S5__off__dev010__81050010"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 81050011,
+     "task_id": "dev__offloading__S5__off__dev011__81050011"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060000,
+     "task_id": "dev__offloading__S6__off__dev000__81060000"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060001,
+     "task_id": "dev__offloading__S6__off__dev001__81060001"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060002,
+     "task_id": "dev__offloading__S6__off__dev002__81060002"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060003,
+     "task_id": "dev__offloading__S6__off__dev003__81060003"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060004,
+     "task_id": "dev__offloading__S6__off__dev004__81060004"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060005,
+     "task_id": "dev__offloading__S6__off__dev005__81060005"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060006,
+     "task_id": "dev__offloading__S6__off__dev006__81060006"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060007,
+     "task_id": "dev__offloading__S6__off__dev007__81060007"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060008,
+     "task_id": "dev__offloading__S6__off__dev008__81060008"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060009,
+     "task_id": "dev__offloading__S6__off__dev009__81060009"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060010,
+     "task_id": "dev__offloading__S6__off__dev010__81060010"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 81060011,
+     "task_id": "dev__offloading__S6__off__dev011__81060011"
+    }
+   ],
+   "val/confirmatory/channels": [
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 72000000,
+     "task_id": "val__channels__S0__spread__val000__72000000"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 72000001,
+     "task_id": "val__channels__S0__spread__val001__72000001"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 72000002,
+     "task_id": "val__channels__S0__spread__val002__72000002"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 72000003,
+     "task_id": "val__channels__S0__spread__val003__72000003"
+    },
+    {
+     "scenario": "S0",
+     "family": "spread",
+     "seed": 72000004,
+     "task_id": "val__channels__S0__spread__val004__72000004"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 72001000,
+     "task_id": "val__channels__S0__clustered__val000__72001000"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 72001001,
+     "task_id": "val__channels__S0__clustered__val001__72001001"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 72001002,
+     "task_id": "val__channels__S0__clustered__val002__72001002"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 72001003,
+     "task_id": "val__channels__S0__clustered__val003__72001003"
+    },
+    {
+     "scenario": "S0",
+     "family": "clustered",
+     "seed": 72001004,
+     "task_id": "val__channels__S0__clustered__val004__72001004"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 72002000,
+     "task_id": "val__channels__S0__corridor__val000__72002000"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 72002001,
+     "task_id": "val__channels__S0__corridor__val001__72002001"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 72002002,
+     "task_id": "val__channels__S0__corridor__val002__72002002"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 72002003,
+     "task_id": "val__channels__S0__corridor__val003__72002003"
+    },
+    {
+     "scenario": "S0",
+     "family": "corridor",
+     "seed": 72002004,
+     "task_id": "val__channels__S0__corridor__val004__72002004"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 72003000,
+     "task_id": "val__channels__S0__crossing__val000__72003000"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 72003001,
+     "task_id": "val__channels__S0__crossing__val001__72003001"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 72003002,
+     "task_id": "val__channels__S0__crossing__val002__72003002"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 72003003,
+     "task_id": "val__channels__S0__crossing__val003__72003003"
+    },
+    {
+     "scenario": "S0",
+     "family": "crossing",
+     "seed": 72003004,
+     "task_id": "val__channels__S0__crossing__val004__72003004"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 72010000,
+     "task_id": "val__channels__S1__spread__val000__72010000"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 72010001,
+     "task_id": "val__channels__S1__spread__val001__72010001"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 72010002,
+     "task_id": "val__channels__S1__spread__val002__72010002"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 72010003,
+     "task_id": "val__channels__S1__spread__val003__72010003"
+    },
+    {
+     "scenario": "S1",
+     "family": "spread",
+     "seed": 72010004,
+     "task_id": "val__channels__S1__spread__val004__72010004"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 72011000,
+     "task_id": "val__channels__S1__clustered__val000__72011000"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 72011001,
+     "task_id": "val__channels__S1__clustered__val001__72011001"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 72011002,
+     "task_id": "val__channels__S1__clustered__val002__72011002"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 72011003,
+     "task_id": "val__channels__S1__clustered__val003__72011003"
+    },
+    {
+     "scenario": "S1",
+     "family": "clustered",
+     "seed": 72011004,
+     "task_id": "val__channels__S1__clustered__val004__72011004"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 72012000,
+     "task_id": "val__channels__S1__corridor__val000__72012000"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 72012001,
+     "task_id": "val__channels__S1__corridor__val001__72012001"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 72012002,
+     "task_id": "val__channels__S1__corridor__val002__72012002"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 72012003,
+     "task_id": "val__channels__S1__corridor__val003__72012003"
+    },
+    {
+     "scenario": "S1",
+     "family": "corridor",
+     "seed": 72012004,
+     "task_id": "val__channels__S1__corridor__val004__72012004"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 72013000,
+     "task_id": "val__channels__S1__crossing__val000__72013000"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 72013001,
+     "task_id": "val__channels__S1__crossing__val001__72013001"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 72013002,
+     "task_id": "val__channels__S1__crossing__val002__72013002"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 72013003,
+     "task_id": "val__channels__S1__crossing__val003__72013003"
+    },
+    {
+     "scenario": "S1",
+     "family": "crossing",
+     "seed": 72013004,
+     "task_id": "val__channels__S1__crossing__val004__72013004"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 72020000,
+     "task_id": "val__channels__S2__spread__val000__72020000"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 72020001,
+     "task_id": "val__channels__S2__spread__val001__72020001"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 72020002,
+     "task_id": "val__channels__S2__spread__val002__72020002"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 72020003,
+     "task_id": "val__channels__S2__spread__val003__72020003"
+    },
+    {
+     "scenario": "S2",
+     "family": "spread",
+     "seed": 72020004,
+     "task_id": "val__channels__S2__spread__val004__72020004"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 72021000,
+     "task_id": "val__channels__S2__clustered__val000__72021000"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 72021001,
+     "task_id": "val__channels__S2__clustered__val001__72021001"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 72021002,
+     "task_id": "val__channels__S2__clustered__val002__72021002"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 72021003,
+     "task_id": "val__channels__S2__clustered__val003__72021003"
+    },
+    {
+     "scenario": "S2",
+     "family": "clustered",
+     "seed": 72021004,
+     "task_id": "val__channels__S2__clustered__val004__72021004"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 72022000,
+     "task_id": "val__channels__S2__corridor__val000__72022000"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 72022001,
+     "task_id": "val__channels__S2__corridor__val001__72022001"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 72022002,
+     "task_id": "val__channels__S2__corridor__val002__72022002"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 72022003,
+     "task_id": "val__channels__S2__corridor__val003__72022003"
+    },
+    {
+     "scenario": "S2",
+     "family": "corridor",
+     "seed": 72022004,
+     "task_id": "val__channels__S2__corridor__val004__72022004"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 72023000,
+     "task_id": "val__channels__S2__crossing__val000__72023000"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 72023001,
+     "task_id": "val__channels__S2__crossing__val001__72023001"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 72023002,
+     "task_id": "val__channels__S2__crossing__val002__72023002"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 72023003,
+     "task_id": "val__channels__S2__crossing__val003__72023003"
+    },
+    {
+     "scenario": "S2",
+     "family": "crossing",
+     "seed": 72023004,
+     "task_id": "val__channels__S2__crossing__val004__72023004"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 72030000,
+     "task_id": "val__channels__S3__spread__val000__72030000"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 72030001,
+     "task_id": "val__channels__S3__spread__val001__72030001"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 72030002,
+     "task_id": "val__channels__S3__spread__val002__72030002"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 72030003,
+     "task_id": "val__channels__S3__spread__val003__72030003"
+    },
+    {
+     "scenario": "S3",
+     "family": "spread",
+     "seed": 72030004,
+     "task_id": "val__channels__S3__spread__val004__72030004"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 72031000,
+     "task_id": "val__channels__S3__clustered__val000__72031000"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 72031001,
+     "task_id": "val__channels__S3__clustered__val001__72031001"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 72031002,
+     "task_id": "val__channels__S3__clustered__val002__72031002"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 72031003,
+     "task_id": "val__channels__S3__clustered__val003__72031003"
+    },
+    {
+     "scenario": "S3",
+     "family": "clustered",
+     "seed": 72031004,
+     "task_id": "val__channels__S3__clustered__val004__72031004"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 72032000,
+     "task_id": "val__channels__S3__corridor__val000__72032000"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 72032001,
+     "task_id": "val__channels__S3__corridor__val001__72032001"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 72032002,
+     "task_id": "val__channels__S3__corridor__val002__72032002"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 72032003,
+     "task_id": "val__channels__S3__corridor__val003__72032003"
+    },
+    {
+     "scenario": "S3",
+     "family": "corridor",
+     "seed": 72032004,
+     "task_id": "val__channels__S3__corridor__val004__72032004"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 72033000,
+     "task_id": "val__channels__S3__crossing__val000__72033000"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 72033001,
+     "task_id": "val__channels__S3__crossing__val001__72033001"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 72033002,
+     "task_id": "val__channels__S3__crossing__val002__72033002"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 72033003,
+     "task_id": "val__channels__S3__crossing__val003__72033003"
+    },
+    {
+     "scenario": "S3",
+     "family": "crossing",
+     "seed": 72033004,
+     "task_id": "val__channels__S3__crossing__val004__72033004"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 72040000,
+     "task_id": "val__channels__S4__spread__val000__72040000"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 72040001,
+     "task_id": "val__channels__S4__spread__val001__72040001"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 72040002,
+     "task_id": "val__channels__S4__spread__val002__72040002"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 72040003,
+     "task_id": "val__channels__S4__spread__val003__72040003"
+    },
+    {
+     "scenario": "S4",
+     "family": "spread",
+     "seed": 72040004,
+     "task_id": "val__channels__S4__spread__val004__72040004"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 72041000,
+     "task_id": "val__channels__S4__clustered__val000__72041000"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 72041001,
+     "task_id": "val__channels__S4__clustered__val001__72041001"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 72041002,
+     "task_id": "val__channels__S4__clustered__val002__72041002"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 72041003,
+     "task_id": "val__channels__S4__clustered__val003__72041003"
+    },
+    {
+     "scenario": "S4",
+     "family": "clustered",
+     "seed": 72041004,
+     "task_id": "val__channels__S4__clustered__val004__72041004"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 72042000,
+     "task_id": "val__channels__S4__corridor__val000__72042000"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 72042001,
+     "task_id": "val__channels__S4__corridor__val001__72042001"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 72042002,
+     "task_id": "val__channels__S4__corridor__val002__72042002"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 72042003,
+     "task_id": "val__channels__S4__corridor__val003__72042003"
+    },
+    {
+     "scenario": "S4",
+     "family": "corridor",
+     "seed": 72042004,
+     "task_id": "val__channels__S4__corridor__val004__72042004"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 72043000,
+     "task_id": "val__channels__S4__crossing__val000__72043000"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 72043001,
+     "task_id": "val__channels__S4__crossing__val001__72043001"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 72043002,
+     "task_id": "val__channels__S4__crossing__val002__72043002"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 72043003,
+     "task_id": "val__channels__S4__crossing__val003__72043003"
+    },
+    {
+     "scenario": "S4",
+     "family": "crossing",
+     "seed": 72043004,
+     "task_id": "val__channels__S4__crossing__val004__72043004"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 72050000,
+     "task_id": "val__channels__S5__spread__val000__72050000"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 72050001,
+     "task_id": "val__channels__S5__spread__val001__72050001"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 72050002,
+     "task_id": "val__channels__S5__spread__val002__72050002"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 72050003,
+     "task_id": "val__channels__S5__spread__val003__72050003"
+    },
+    {
+     "scenario": "S5",
+     "family": "spread",
+     "seed": 72050004,
+     "task_id": "val__channels__S5__spread__val004__72050004"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 72051000,
+     "task_id": "val__channels__S5__clustered__val000__72051000"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 72051001,
+     "task_id": "val__channels__S5__clustered__val001__72051001"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 72051002,
+     "task_id": "val__channels__S5__clustered__val002__72051002"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 72051003,
+     "task_id": "val__channels__S5__clustered__val003__72051003"
+    },
+    {
+     "scenario": "S5",
+     "family": "clustered",
+     "seed": 72051004,
+     "task_id": "val__channels__S5__clustered__val004__72051004"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 72052000,
+     "task_id": "val__channels__S5__corridor__val000__72052000"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 72052001,
+     "task_id": "val__channels__S5__corridor__val001__72052001"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 72052002,
+     "task_id": "val__channels__S5__corridor__val002__72052002"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 72052003,
+     "task_id": "val__channels__S5__corridor__val003__72052003"
+    },
+    {
+     "scenario": "S5",
+     "family": "corridor",
+     "seed": 72052004,
+     "task_id": "val__channels__S5__corridor__val004__72052004"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 72053000,
+     "task_id": "val__channels__S5__crossing__val000__72053000"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 72053001,
+     "task_id": "val__channels__S5__crossing__val001__72053001"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 72053002,
+     "task_id": "val__channels__S5__crossing__val002__72053002"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 72053003,
+     "task_id": "val__channels__S5__crossing__val003__72053003"
+    },
+    {
+     "scenario": "S5",
+     "family": "crossing",
+     "seed": 72053004,
+     "task_id": "val__channels__S5__crossing__val004__72053004"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 72060000,
+     "task_id": "val__channels__S6__spread__val000__72060000"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 72060001,
+     "task_id": "val__channels__S6__spread__val001__72060001"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 72060002,
+     "task_id": "val__channels__S6__spread__val002__72060002"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 72060003,
+     "task_id": "val__channels__S6__spread__val003__72060003"
+    },
+    {
+     "scenario": "S6",
+     "family": "spread",
+     "seed": 72060004,
+     "task_id": "val__channels__S6__spread__val004__72060004"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 72061000,
+     "task_id": "val__channels__S6__clustered__val000__72061000"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 72061001,
+     "task_id": "val__channels__S6__clustered__val001__72061001"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 72061002,
+     "task_id": "val__channels__S6__clustered__val002__72061002"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 72061003,
+     "task_id": "val__channels__S6__clustered__val003__72061003"
+    },
+    {
+     "scenario": "S6",
+     "family": "clustered",
+     "seed": 72061004,
+     "task_id": "val__channels__S6__clustered__val004__72061004"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 72062000,
+     "task_id": "val__channels__S6__corridor__val000__72062000"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 72062001,
+     "task_id": "val__channels__S6__corridor__val001__72062001"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 72062002,
+     "task_id": "val__channels__S6__corridor__val002__72062002"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 72062003,
+     "task_id": "val__channels__S6__corridor__val003__72062003"
+    },
+    {
+     "scenario": "S6",
+     "family": "corridor",
+     "seed": 72062004,
+     "task_id": "val__channels__S6__corridor__val004__72062004"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 72063000,
+     "task_id": "val__channels__S6__crossing__val000__72063000"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 72063001,
+     "task_id": "val__channels__S6__crossing__val001__72063001"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 72063002,
+     "task_id": "val__channels__S6__crossing__val002__72063002"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 72063003,
+     "task_id": "val__channels__S6__crossing__val003__72063003"
+    },
+    {
+     "scenario": "S6",
+     "family": "crossing",
+     "seed": 72063004,
+     "task_id": "val__channels__S6__crossing__val004__72063004"
+    }
+   ],
+   "val/confirmatory/offloading": [
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000000,
+     "task_id": "val__offloading__S0__off__val000__82000000"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000001,
+     "task_id": "val__offloading__S0__off__val001__82000001"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000002,
+     "task_id": "val__offloading__S0__off__val002__82000002"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000003,
+     "task_id": "val__offloading__S0__off__val003__82000003"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000004,
+     "task_id": "val__offloading__S0__off__val004__82000004"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000005,
+     "task_id": "val__offloading__S0__off__val005__82000005"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000006,
+     "task_id": "val__offloading__S0__off__val006__82000006"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000007,
+     "task_id": "val__offloading__S0__off__val007__82000007"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000008,
+     "task_id": "val__offloading__S0__off__val008__82000008"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000009,
+     "task_id": "val__offloading__S0__off__val009__82000009"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000010,
+     "task_id": "val__offloading__S0__off__val010__82000010"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000011,
+     "task_id": "val__offloading__S0__off__val011__82000011"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000012,
+     "task_id": "val__offloading__S0__off__val012__82000012"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000013,
+     "task_id": "val__offloading__S0__off__val013__82000013"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000014,
+     "task_id": "val__offloading__S0__off__val014__82000014"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000015,
+     "task_id": "val__offloading__S0__off__val015__82000015"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000016,
+     "task_id": "val__offloading__S0__off__val016__82000016"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000017,
+     "task_id": "val__offloading__S0__off__val017__82000017"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000018,
+     "task_id": "val__offloading__S0__off__val018__82000018"
+    },
+    {
+     "scenario": "S0",
+     "family": null,
+     "seed": 82000019,
+     "task_id": "val__offloading__S0__off__val019__82000019"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010000,
+     "task_id": "val__offloading__S1__off__val000__82010000"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010001,
+     "task_id": "val__offloading__S1__off__val001__82010001"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010002,
+     "task_id": "val__offloading__S1__off__val002__82010002"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010003,
+     "task_id": "val__offloading__S1__off__val003__82010003"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010004,
+     "task_id": "val__offloading__S1__off__val004__82010004"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010005,
+     "task_id": "val__offloading__S1__off__val005__82010005"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010006,
+     "task_id": "val__offloading__S1__off__val006__82010006"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010007,
+     "task_id": "val__offloading__S1__off__val007__82010007"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010008,
+     "task_id": "val__offloading__S1__off__val008__82010008"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010009,
+     "task_id": "val__offloading__S1__off__val009__82010009"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010010,
+     "task_id": "val__offloading__S1__off__val010__82010010"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010011,
+     "task_id": "val__offloading__S1__off__val011__82010011"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010012,
+     "task_id": "val__offloading__S1__off__val012__82010012"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010013,
+     "task_id": "val__offloading__S1__off__val013__82010013"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010014,
+     "task_id": "val__offloading__S1__off__val014__82010014"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010015,
+     "task_id": "val__offloading__S1__off__val015__82010015"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010016,
+     "task_id": "val__offloading__S1__off__val016__82010016"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010017,
+     "task_id": "val__offloading__S1__off__val017__82010017"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010018,
+     "task_id": "val__offloading__S1__off__val018__82010018"
+    },
+    {
+     "scenario": "S1",
+     "family": null,
+     "seed": 82010019,
+     "task_id": "val__offloading__S1__off__val019__82010019"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020000,
+     "task_id": "val__offloading__S2__off__val000__82020000"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020001,
+     "task_id": "val__offloading__S2__off__val001__82020001"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020002,
+     "task_id": "val__offloading__S2__off__val002__82020002"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020003,
+     "task_id": "val__offloading__S2__off__val003__82020003"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020004,
+     "task_id": "val__offloading__S2__off__val004__82020004"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020005,
+     "task_id": "val__offloading__S2__off__val005__82020005"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020006,
+     "task_id": "val__offloading__S2__off__val006__82020006"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020007,
+     "task_id": "val__offloading__S2__off__val007__82020007"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020008,
+     "task_id": "val__offloading__S2__off__val008__82020008"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020009,
+     "task_id": "val__offloading__S2__off__val009__82020009"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020010,
+     "task_id": "val__offloading__S2__off__val010__82020010"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020011,
+     "task_id": "val__offloading__S2__off__val011__82020011"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020012,
+     "task_id": "val__offloading__S2__off__val012__82020012"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020013,
+     "task_id": "val__offloading__S2__off__val013__82020013"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020014,
+     "task_id": "val__offloading__S2__off__val014__82020014"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020015,
+     "task_id": "val__offloading__S2__off__val015__82020015"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020016,
+     "task_id": "val__offloading__S2__off__val016__82020016"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020017,
+     "task_id": "val__offloading__S2__off__val017__82020017"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020018,
+     "task_id": "val__offloading__S2__off__val018__82020018"
+    },
+    {
+     "scenario": "S2",
+     "family": null,
+     "seed": 82020019,
+     "task_id": "val__offloading__S2__off__val019__82020019"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030000,
+     "task_id": "val__offloading__S3__off__val000__82030000"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030001,
+     "task_id": "val__offloading__S3__off__val001__82030001"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030002,
+     "task_id": "val__offloading__S3__off__val002__82030002"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030003,
+     "task_id": "val__offloading__S3__off__val003__82030003"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030004,
+     "task_id": "val__offloading__S3__off__val004__82030004"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030005,
+     "task_id": "val__offloading__S3__off__val005__82030005"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030006,
+     "task_id": "val__offloading__S3__off__val006__82030006"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030007,
+     "task_id": "val__offloading__S3__off__val007__82030007"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030008,
+     "task_id": "val__offloading__S3__off__val008__82030008"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030009,
+     "task_id": "val__offloading__S3__off__val009__82030009"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030010,
+     "task_id": "val__offloading__S3__off__val010__82030010"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030011,
+     "task_id": "val__offloading__S3__off__val011__82030011"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030012,
+     "task_id": "val__offloading__S3__off__val012__82030012"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030013,
+     "task_id": "val__offloading__S3__off__val013__82030013"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030014,
+     "task_id": "val__offloading__S3__off__val014__82030014"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030015,
+     "task_id": "val__offloading__S3__off__val015__82030015"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030016,
+     "task_id": "val__offloading__S3__off__val016__82030016"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030017,
+     "task_id": "val__offloading__S3__off__val017__82030017"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030018,
+     "task_id": "val__offloading__S3__off__val018__82030018"
+    },
+    {
+     "scenario": "S3",
+     "family": null,
+     "seed": 82030019,
+     "task_id": "val__offloading__S3__off__val019__82030019"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040000,
+     "task_id": "val__offloading__S4__off__val000__82040000"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040001,
+     "task_id": "val__offloading__S4__off__val001__82040001"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040002,
+     "task_id": "val__offloading__S4__off__val002__82040002"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040003,
+     "task_id": "val__offloading__S4__off__val003__82040003"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040004,
+     "task_id": "val__offloading__S4__off__val004__82040004"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040005,
+     "task_id": "val__offloading__S4__off__val005__82040005"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040006,
+     "task_id": "val__offloading__S4__off__val006__82040006"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040007,
+     "task_id": "val__offloading__S4__off__val007__82040007"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040008,
+     "task_id": "val__offloading__S4__off__val008__82040008"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040009,
+     "task_id": "val__offloading__S4__off__val009__82040009"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040010,
+     "task_id": "val__offloading__S4__off__val010__82040010"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040011,
+     "task_id": "val__offloading__S4__off__val011__82040011"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040012,
+     "task_id": "val__offloading__S4__off__val012__82040012"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040013,
+     "task_id": "val__offloading__S4__off__val013__82040013"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040014,
+     "task_id": "val__offloading__S4__off__val014__82040014"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040015,
+     "task_id": "val__offloading__S4__off__val015__82040015"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040016,
+     "task_id": "val__offloading__S4__off__val016__82040016"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040017,
+     "task_id": "val__offloading__S4__off__val017__82040017"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040018,
+     "task_id": "val__offloading__S4__off__val018__82040018"
+    },
+    {
+     "scenario": "S4",
+     "family": null,
+     "seed": 82040019,
+     "task_id": "val__offloading__S4__off__val019__82040019"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050000,
+     "task_id": "val__offloading__S5__off__val000__82050000"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050001,
+     "task_id": "val__offloading__S5__off__val001__82050001"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050002,
+     "task_id": "val__offloading__S5__off__val002__82050002"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050003,
+     "task_id": "val__offloading__S5__off__val003__82050003"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050004,
+     "task_id": "val__offloading__S5__off__val004__82050004"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050005,
+     "task_id": "val__offloading__S5__off__val005__82050005"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050006,
+     "task_id": "val__offloading__S5__off__val006__82050006"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050007,
+     "task_id": "val__offloading__S5__off__val007__82050007"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050008,
+     "task_id": "val__offloading__S5__off__val008__82050008"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050009,
+     "task_id": "val__offloading__S5__off__val009__82050009"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050010,
+     "task_id": "val__offloading__S5__off__val010__82050010"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050011,
+     "task_id": "val__offloading__S5__off__val011__82050011"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050012,
+     "task_id": "val__offloading__S5__off__val012__82050012"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050013,
+     "task_id": "val__offloading__S5__off__val013__82050013"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050014,
+     "task_id": "val__offloading__S5__off__val014__82050014"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050015,
+     "task_id": "val__offloading__S5__off__val015__82050015"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050016,
+     "task_id": "val__offloading__S5__off__val016__82050016"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050017,
+     "task_id": "val__offloading__S5__off__val017__82050017"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050018,
+     "task_id": "val__offloading__S5__off__val018__82050018"
+    },
+    {
+     "scenario": "S5",
+     "family": null,
+     "seed": 82050019,
+     "task_id": "val__offloading__S5__off__val019__82050019"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060000,
+     "task_id": "val__offloading__S6__off__val000__82060000"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060001,
+     "task_id": "val__offloading__S6__off__val001__82060001"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060002,
+     "task_id": "val__offloading__S6__off__val002__82060002"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060003,
+     "task_id": "val__offloading__S6__off__val003__82060003"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060004,
+     "task_id": "val__offloading__S6__off__val004__82060004"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060005,
+     "task_id": "val__offloading__S6__off__val005__82060005"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060006,
+     "task_id": "val__offloading__S6__off__val006__82060006"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060007,
+     "task_id": "val__offloading__S6__off__val007__82060007"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060008,
+     "task_id": "val__offloading__S6__off__val008__82060008"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060009,
+     "task_id": "val__offloading__S6__off__val009__82060009"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060010,
+     "task_id": "val__offloading__S6__off__val010__82060010"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060011,
+     "task_id": "val__offloading__S6__off__val011__82060011"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060012,
+     "task_id": "val__offloading__S6__off__val012__82060012"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060013,
+     "task_id": "val__offloading__S6__off__val013__82060013"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060014,
+     "task_id": "val__offloading__S6__off__val014__82060014"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060015,
+     "task_id": "val__offloading__S6__off__val015__82060015"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060016,
+     "task_id": "val__offloading__S6__off__val016__82060016"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060017,
+     "task_id": "val__offloading__S6__off__val017__82060017"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060018,
+     "task_id": "val__offloading__S6__off__val018__82060018"
+    },
+    {
+     "scenario": "S6",
+     "family": null,
+     "seed": 82060019,
+     "task_id": "val__offloading__S6__off__val019__82060019"
+    }
+   ],
+   "val/exploratory/channels": [
+    {
+     "scenario": "S7",
+     "family": "spread",
+     "seed": 72070000,
+     "task_id": "val__channels__S7__spread__val000__72070000"
+    },
+    {
+     "scenario": "S7",
+     "family": "spread",
+     "seed": 72070001,
+     "task_id": "val__channels__S7__spread__val001__72070001"
+    },
+    {
+     "scenario": "S7",
+     "family": "spread",
+     "seed": 72070002,
+     "task_id": "val__channels__S7__spread__val002__72070002"
+    },
+    {
+     "scenario": "S7",
+     "family": "clustered",
+     "seed": 72071000,
+     "task_id": "val__channels__S7__clustered__val000__72071000"
+    },
+    {
+     "scenario": "S7",
+     "family": "clustered",
+     "seed": 72071001,
+     "task_id": "val__channels__S7__clustered__val001__72071001"
+    },
+    {
+     "scenario": "S7",
+     "family": "clustered",
+     "seed": 72071002,
+     "task_id": "val__channels__S7__clustered__val002__72071002"
+    },
+    {
+     "scenario": "S7",
+     "family": "corridor",
+     "seed": 72072000,
+     "task_id": "val__channels__S7__corridor__val000__72072000"
+    },
+    {
+     "scenario": "S7",
+     "family": "corridor",
+     "seed": 72072001,
+     "task_id": "val__channels__S7__corridor__val001__72072001"
+    },
+    {
+     "scenario": "S7",
+     "family": "corridor",
+     "seed": 72072002,
+     "task_id": "val__channels__S7__corridor__val002__72072002"
+    },
+    {
+     "scenario": "S7",
+     "family": "crossing",
+     "seed": 72073000,
+     "task_id": "val__channels__S7__crossing__val000__72073000"
+    },
+    {
+     "scenario": "S7",
+     "family": "crossing",
+     "seed": 72073001,
+     "task_id": "val__channels__S7__crossing__val001__72073001"
+    },
+    {
+     "scenario": "S7",
+     "family": "crossing",
+     "seed": 72073002,
+     "task_id": "val__channels__S7__crossing__val002__72073002"
+    }
+   ],
+   "val/exploratory/offloading": [
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070000,
+     "task_id": "val__offloading__S7__off__val000__82070000"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070001,
+     "task_id": "val__offloading__S7__off__val001__82070001"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070002,
+     "task_id": "val__offloading__S7__off__val002__82070002"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070003,
+     "task_id": "val__offloading__S7__off__val003__82070003"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070004,
+     "task_id": "val__offloading__S7__off__val004__82070004"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070005,
+     "task_id": "val__offloading__S7__off__val005__82070005"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070006,
+     "task_id": "val__offloading__S7__off__val006__82070006"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070007,
+     "task_id": "val__offloading__S7__off__val007__82070007"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070008,
+     "task_id": "val__offloading__S7__off__val008__82070008"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070009,
+     "task_id": "val__offloading__S7__off__val009__82070009"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070010,
+     "task_id": "val__offloading__S7__off__val010__82070010"
+    },
+    {
+     "scenario": "S7",
+     "family": null,
+     "seed": 82070011,
+     "task_id": "val__offloading__S7__off__val011__82070011"
+    }
+   ]
+  }
+ },
+ "profiles": {
+  "smoke": {
+   "windows": 10,
+   "problems": [
+    "channels",
+    "offloading"
+   ],
+   "stages": [
+    "dev",
+    "val"
+   ],
+   "task_groups": [
+    {
+     "stage": "dev",
+     "role": "calibration",
+     "split": "dev",
+     "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ],
+     "families": [
+      "spread"
+     ],
+     "k": {
+      "channels": [
+       0
+      ],
+      "offloading": [
+       0
+      ]
+     }
+    },
+    {
+     "stage": "val",
+     "role": "smoke_check",
+     "split": "dev",
+     "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+     ],
+     "families": [
+      "crossing"
+     ],
+     "k": {
+      "channels": [
+       50
+      ],
+      "offloading": [
+       50
+      ]
+     }
+    }
+   ],
+   "calibration_scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "lr_calibration": {
+    "scenarios": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "traj_per_scenario": 1,
+    "windows": [
+     0
+    ]
+   },
+   "ta_variants": "all",
+   "requires_prereg": false
+  },
+  "standard": {
+   "windows": 20,
+   "problems": [
+    "channels",
+    "offloading"
+   ],
+   "stages": [
+    "dev",
+    "val"
+   ],
+   "task_groups": [
+    {
+     "stage": "dev",
+     "role": "calibration",
+     "split": "dev",
+     "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ],
+     "k": {
+      "channels": [
+       0,
+       1,
+       2
+      ],
+      "offloading": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     }
+    },
+    {
+     "stage": "val",
+     "role": "confirmatory",
+     "split": "val",
+     "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ],
+     "k": {
+      "channels": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "offloading": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     }
+    },
+    {
+     "stage": "val",
+     "role": "exploratory",
+     "split": "val",
+     "scenarios": [
+      "S7"
+     ],
+     "k": {
+      "channels": [
+       0,
+       1,
+       2
+      ],
+      "offloading": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     }
+    }
+   ],
+   "calibration_scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "lr_calibration": {
+    "scenarios": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "traj_per_scenario": 1,
+    "windows": [
+     0,
+     10
+    ]
+   },
+   "ta_variants": "all",
+   "requires_prereg": true
+  },
+  "extended": {
+   "windows": 20,
+   "problems": [
+    "channels",
+    "offloading"
+   ],
+   "stages": [
+    "val"
+   ],
+   "calibration_file": "calibration/standard.json",
+   "task_groups": [
+    {
+     "stage": "val",
+     "role": "confirmatory",
+     "split": "val",
+     "scenarios": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ],
+     "k": {
+      "channels": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      "offloading": [
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59
+      ]
+     }
+    },
+    {
+     "stage": "val",
+     "role": "intensity",
+     "split": "val",
+     "scenarios": [
+      "S1h",
+      "S2x",
+      "S3x",
+      "S4x",
+      "S5x",
+      "S6x"
+     ],
+     "k": {
+      "channels": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "offloading": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39
+      ]
+     }
+    },
+    {
+     "stage": "val",
+     "role": "exploratory",
+     "split": "val",
+     "scenarios": [
+      "S7"
+     ],
+     "k": {
+      "channels": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "offloading": [
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51
+      ]
+     }
+    }
+   ],
+   "calibration_scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "lr_calibration": {
+    "scenarios": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "traj_per_scenario": 1,
+    "windows": [
+     0,
+     10
+    ]
+   },
+   "ta_variants": "all",
+   "requires_prereg": true
+  }
+ },
+ "smoke_runs": {
+  "note": "All runs before the preregistration used DEVELOPMENT seeds only (split dev = 1: channels 71xxxxxx, offloading 81xxxxxx). No validation seed (split 2: 72xxxxxx / 82xxxxxx) was generated or simulated before freezing.",
+  "runs": [
+   {
+    "what": "test_exp01.py consistency checks",
+    "seeds": "C2 seeds 9200000-9203000 (S0 == long_trajectory and == C2 QUBO sequence), offloading 80000000, 80000001, 81010003 (builder == coupled_instance), dev-range trajectories 71xx0000 / 81xx0000 (penalty exactness, determinism)",
+    "result": "all pass"
+   },
+   {
+    "what": "timing of one full-size (20-window) DEV task per problem",
+    "tasks": [
+     "dev__channels__S2__spread__dev000__71020000",
+     "dev__offloading__S2__off__dev000__81020000"
+    ],
+    "observed": "about 14 s per task; channel S2 consecutive drift D 0.05-0.47; offloading S2 drift <= 0.005 (penalty-dominated QUBO)",
+    "design_consequence": "profile sizes increased (runtime only); the offloading cost constants were NOT changed"
+   },
+   {
+    "what": "smoke attempt 1 (profile smoke, 10 windows, DEV k=0 and stand-in k=50)",
+    "result": "crashed: an offloading S6 window with no capacity-feasible state made qaoa_core.metrics.evaluate_distribution fail; results archived in results/smoke_attempt1_discarded, log logs/smoke_attempt1_discarded.log",
+    "design_consequence": "quality reference set qmask = feasible states, or the minimum-overflow states when a window has none (strict feasibility kept for p_feasible); windows without a feasible state are counted and reported"
+   },
+   {
+    "what": "smoke attempt 2 (same profile, final code)",
+    "result": "complete (30 tasks); smoke calibration chose frob (channels) and structural (offloading); TA decisions included full and partial updates; 3 of 20 offloading S6 windows had no capacity-feasible state",
+    "design_consequence": "analysis-only fixes (role mapping of the smoke stand-in set, legend placement, F5 drawn as paired differences); no change to scenarios, policies, budgets, rule or thresholds"
+   }
+  ]
+ },
+ "code_sha256": {
+  "exp01_analysis.py": "d84b9cdcde56dab7c7daef73f564783a10123599945b4c0623458e30706d2dbf",
+  "exp01_core.py": "501d778b824444fa7ed93ae3ae8e55417cbed72a9dd1fbd51ba69a51a2a1952a",
+  "exp01_scenarios.py": "38992ed0702dbf490db4ede2474f067926272d5ad67d6fb2b46813531bdd8b34",
+  "hpc_module.py": "81a6bc5c3c27aec5435e63c8075927ff61151a24c4efb8b34f2052a05832c97d",
+  "prereg.py": "88346278477179fd054f1f36f78d5f96dce444ae3cc5258290e091e5e71f0256",
+  "profiles.py": "578975982d45ee2b902fa84656f42f811df7e8df1e626da716ee4b1fb921cbf5",
+  "run_local.py": "336807688e1e3b255acd0892432c6aa4180123c523af31cdccf056f117fe66cc",
+  "test_exp01.py": "7e6afcf4d780ea3bae0c4534a91740cd47dacfbb06fc15d28177390ffba69b82"
+ },
+ "deviations_policy": "Any change after this file is frozen is reported as a deviation in REPORT.md with its reason."
+}

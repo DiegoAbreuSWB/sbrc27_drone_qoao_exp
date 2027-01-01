@@ -1,0 +1,171 @@
+{
+  "case": {
+    "id": "duration_high_32_7103200",
+    "family": "duration",
+    "n": 32,
+    "seed": 7103200,
+    "level": "high"
+  },
+  "solver": "HiGHS",
+  "metadata": {
+    "status": "kOptimal",
+    "nodes": 1,
+    "runtime_s": 0.022986399941146374
+  },
+  "events": [
+    {
+      "time_s": 0.00018859992269426584,
+      "cost": null,
+      "bound": 233.0,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.0008140000281855464,
+      "cost": 1013.5,
+      "bound": 233.0,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.022473799996078014,
+      "cost": 733.0,
+      "bound": 233.0,
+      "label": "highs_callback"
+    },
+    {
+      "time_s": 0.02298130001872778,
+      "cost": 733.0,
+      "bound": 733.0,
+      "label": "highs_final"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_0",
+      3
+    ],
+    "1": [
+      "local",
+      1
+    ],
+    "2": [
+      "edge_0",
+      4
+    ],
+    "3": [
+      "edge_0",
+      0
+    ],
+    "4": [
+      "edge_0",
+      0
+    ],
+    "5": [
+      "edge_1",
+      1
+    ],
+    "6": [
+      "edge_0",
+      4
+    ],
+    "7": [
+      "local",
+      0
+    ],
+    "8": [
+      "local",
+      1
+    ],
+    "9": [
+      "edge_1",
+      1
+    ],
+    "10": [
+      "local",
+      0
+    ],
+    "11": [
+      "local",
+      2
+    ],
+    "12": [
+      "edge_1",
+      2
+    ],
+    "13": [
+      "local",
+      0
+    ],
+    "14": [
+      "local",
+      2
+    ],
+    "15": [
+      "edge_1",
+      2
+    ],
+    "16": [
+      "local",
+      0
+    ],
+    "17": [
+      "local",
+      3
+    ],
+    "18": [
+      "edge_0",
+      2
+    ],
+    "19": [
+      "local",
+      3
+    ],
+    "20": [
+      "local",
+      0
+    ],
+    "21": [
+      "edge_0",
+      3
+    ],
+    "22": [
+      "edge_0",
+      1
+    ],
+    "23": [
+      "local",
+      0
+    ],
+    "24": [
+      "edge_0",
+      1
+    ],
+    "25": [
+      "edge_1",
+      0
+    ],
+    "26": [
+      "local",
+      0
+    ],
+    "27": [
+      "edge_0",
+      2
+    ],
+    "28": [
+      "local",
+      2
+    ],
+    "29": [
+      "local",
+      2
+    ],
+    "30": [
+      "edge_1",
+      4
+    ],
+    "31": [
+      "edge_1",
+      0
+    ]
+  }
+}

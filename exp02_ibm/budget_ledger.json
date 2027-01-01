@@ -1,0 +1,46 @@
+{
+ "entries": [
+  {
+   "tag": "D1",
+   "job_id": "dcfufdvamn1s73athiag",
+   "submitted_utc": "2026-12-14T12:57:28Z",
+   "status": "done",
+   "planned_s": 125.7,
+   "planned_with_margin_s": 163.4,
+   "usage_before": {
+    "consumed_s": 0,
+    "limit_s": 600,
+    "remaining_s": 600,
+    "limit_reached": false,
+    "period": {
+     "start_time": "2026-11-16T12:57:19.463Z",
+     "end_time": "2026-12-14T12:57:19.463Z"
+    },
+    "instance": "sha256:5d04aba25b331d06"
+   },
+   "consumed_s": 118,
+   "timestamps": {
+    "created": "2026-12-14T12:57:28.019125Z",
+    "finished": "2026-12-14T12:59:38.541394Z",
+    "running": "2026-12-14T12:57:28.953292Z"
+   },
+   "usage_after": {
+    "consumed_s": 118,
+    "limit_s": 600,
+    "remaining_s": 482,
+    "limit_reached": false,
+    "period": {
+     "start_time": "2026-11-16T13:00:03.761Z",
+     "end_time": "2026-12-14T13:00:03.761Z"
+    },
+    "instance": "sha256:5d04aba25b331d06"
+   }
+  }
+ ],
+ "total_planned_cap_s": 400.0,
+ "reserve_fraction": 0.2,
+ "date_caps": {
+  "D1": 250.0,
+  "D2": 150.0
+ }
+}

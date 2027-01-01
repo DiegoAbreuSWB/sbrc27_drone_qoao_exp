@@ -1,0 +1,5 @@
+metric,refinement,cells,cells_qaoa_mean_above_p0,cells_qaoa_mean_below_p0,cells_ci_above_0,cells_ci_below_0,note,type_label
+p_opt,raw,54,33,21,29,0,cell = links x profile x ansatz x depth; mean over 4 instances (descriptive only),SIM-R
+p_opt,refined,54,13,41,0,10,cell = links x profile x ansatz x depth; mean over 4 instances (descriptive only),SIM-R
+p_q5,raw,54,32,22,32,0,cell = links x profile x ansatz x depth; mean over 4 instances (descriptive only),SIM-R
+p_q5,refined,54,20,34,0,23,cell = links x profile x ansatz x depth; mean over 4 instances (descriptive only),SIM-R

@@ -1,0 +1,7 @@
+{
+  "api_key_file": "C:/Users/diego/Desktop/apikey.json",
+  "instance": "",
+  "backend": "ibm_fez",
+  "shots": 2048,
+  "max_execution_time": 120
+}

@@ -1,0 +1,11 @@
+ansatz,policy,mean_training_s
+standard,P0,0.0
+standard,always,13.28042516001733
+standard,drift20pct,2.8680374200223016
+standard,frozen,0.622036084998399
+standard,periodic5,2.6508294599771034
+warm,P0,0.0
+warm,always,14.880356284923618
+warm,drift20pct,3.099101654993137
+warm,frozen,0.7225718200032134
+warm,periodic5,2.8326089349982793

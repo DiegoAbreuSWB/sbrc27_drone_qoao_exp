@@ -1,0 +1,183 @@
+{
+ "script": "run_temporal_adaptive.py",
+ "source_sha256": "ab42b87e622430d31b43484481141b3b2d8d82cab04cc37a766a4fc0aecbdfee",
+ "args": {
+  "prereg": false,
+  "smoke": false,
+  "workers": 3
+ },
+ "started_utc": "2026-12-14T02:07:37.797489+00:00",
+ "finished_utc": "2026-12-14T02:17:30.794889+00:00",
+ "preregistration_sha256": "42ca2f015c0a144fb4da371cbcb33033d601cd8cbba87f9a6ba50b55b5060b0a",
+ "qaoa_core_version": "1.0.0",
+ "python": "3.12.14",
+ "calibration_trajectories": [
+  [
+   "spread",
+   9250000
+  ],
+  [
+   "spread",
+   9250001
+  ],
+  [
+   "spread",
+   9250002
+  ],
+  [
+   "spread",
+   9250003
+  ],
+  [
+   "spread",
+   9250004
+  ],
+  [
+   "clustered",
+   9251000
+  ],
+  [
+   "clustered",
+   9251001
+  ],
+  [
+   "clustered",
+   9251002
+  ],
+  [
+   "clustered",
+   9251003
+  ],
+  [
+   "clustered",
+   9251004
+  ],
+  [
+   "corridor",
+   9252000
+  ],
+  [
+   "corridor",
+   9252001
+  ],
+  [
+   "corridor",
+   9252002
+  ],
+  [
+   "corridor",
+   9252003
+  ],
+  [
+   "corridor",
+   9252004
+  ],
+  [
+   "crossing",
+   9253000
+  ],
+  [
+   "crossing",
+   9253001
+  ],
+  [
+   "crossing",
+   9253002
+  ],
+  [
+   "crossing",
+   9253003
+  ],
+  [
+   "crossing",
+   9253004
+  ]
+ ],
+ "validation_trajectories": [
+  [
+   "spread",
+   9200000
+  ],
+  [
+   "spread",
+   9200001
+  ],
+  [
+   "spread",
+   9200002
+  ],
+  [
+   "spread",
+   9200003
+  ],
+  [
+   "spread",
+   9200004
+  ],
+  [
+   "clustered",
+   9201000
+  ],
+  [
+   "clustered",
+   9201001
+  ],
+  [
+   "clustered",
+   9201002
+  ],
+  [
+   "clustered",
+   9201003
+  ],
+  [
+   "clustered",
+   9201004
+  ],
+  [
+   "corridor",
+   9202000
+  ],
+  [
+   "corridor",
+   9202001
+  ],
+  [
+   "corridor",
+   9202002
+  ],
+  [
+   "corridor",
+   9202003
+  ],
+  [
+   "corridor",
+   9202004
+  ],
+  [
+   "crossing",
+   9203000
+  ],
+  [
+   "crossing",
+   9203001
+  ],
+  [
+   "crossing",
+   9203002
+  ],
+  [
+   "crossing",
+   9203003
+  ],
+  [
+   "crossing",
+   9203004
+  ]
+ ],
+ "tau": [
+  Infinity,
+  Infinity
+ ],
+ "note": "[SIM-ID] ideal simulation; shot-based training; no hardware"
+}

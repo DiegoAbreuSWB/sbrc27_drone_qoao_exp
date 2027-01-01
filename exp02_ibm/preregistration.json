@@ -1,0 +1,37 @@
+{
+ "experiment": "EXP-02 physical validation of calibration-aware circuit selection (C3), IBM Open Plan",
+ "frozen_before_submission": true,
+ "written_utc": "2026-12-14T12:49:54Z",
+ "backend": "ibm_fez (Heron r2, 156 qubits), use_fractional_gates=True for the E1/E2/E3 job (CZ-only circuits remain valid ISA on that target)",
+ "logical_circuits": "the 80 R1 logical circuits with p>=1 (10 offloading instances x 8 qubits, 10 channel instances x 6 qubits; standard and warm ansatz; p=1,2), identical angles to R1; plus the 40 R1 p=0 circuits for the E1 replay",
+ "arms": {
+  "A_S0": "R1 ISA circuit as executed in Nov/2026 (fixed prefix layout q0-q7)",
+  "B_default_cz": "Qiskit preset optimization level 3, seed 0, CZ only, today's target without inoperable elements (C3 study 'preset_o3_s0')",
+  "Bf_default_frac": "same with fractional RZZ (C3 study 'frac_o3_s0')",
+  "C_esp_cz": "frozen C3 rule (nisq_analysis/results/v3/frozen_selector.json): maximum log ESP over the CZ-only candidate pool",
+  "D_esp_frac": "maximum log ESP over the full candidate pool (CZ + fractional)",
+  "E_dur_frac": "minimum estimated duration over the full candidate pool"
+ },
+ "execution": "one SamplerV2 job, 1024 shots per circuit, no dynamical decoupling, no twirling (keeps fractional gates valid in all arms and matches R1 'basic'); all circuits in one random order (rng 9800000+date); physically identical circuits (same OpenQASM 3) executed once and shared by the arms that chose them; readout calibration circuits (all-0, all-1, 8 random product states; 4096 shots) in the same job",
+ "shots_justification": "1024 shots = R1 setting (direct comparability for E1); simulated arm differences in p_quality5 are 0.005-0.03, and the paired standard error over 80 circuits at 1024 shots is ~0.002-0.003",
+ "metrics": {
+  "primary": "normalized overlap with the ideal output distribution F = sum_x p_ideal(x) p_hw(x) / sum_x p_ideal(x)^2, estimated without bias as the shot-average of p_ideal(x_shot) divided by sum_x p_ideal(x)^2 (ideal = exact statevector of the logical circuit with the same angles)",
+  "secondary": ["p_quality5 (fraction of shots whose decoded objective is within 5% of the optimum, project definition)", "expected objective", "empirical total-variation distance to ideal (biased upward at finite shots; same shots in every arm)", "readout-mitigated versions of the above (tensored, from the in-job calibration)"],
+  "unit": "instance-level mean over its 4 logical circuits (ansatz x p) -> n = 20 instances; per-problem breakdown exploratory"
+ },
+ "hypotheses": {
+  "H_A": "C_esp_cz > A_S0 in F (simulation prediction: large effect, C3 H_C3a accepted in all windows)",
+  "H_B": "C_esp_cz vs B_default_cz: registered prediction = no meaningful difference (C3 secondary analysis: CZ-only ESP ties the Qiskit default); two-sided test, effect and CI reported",
+  "H_C": "Bf_default_frac vs B_default_cz: effect of the fractional gate set under the default compiler",
+  "H_D": "D_esp_frac vs Bf_default_frac: effect of the ESP selector within the fractional gate set (originality question of C3: does selection add to the gate set?)",
+  "H_E": "E_dur_frac vs D_esp_frac: duration vs ESP criterion over the same pool (fitted-world prediction: duration better)"
+ },
+ "tests": "Wilcoxon signed-rank, two-sided, on the 20 instance-level paired differences; Holm over H_A..H_E; bootstrap 95% CI (10000 resamples, seed 20261214); ties (shared physical circuit) count as zero differences",
+ "secondary_analyses": [
+  "E1: the 120 R1 circuits re-executed (A_S0 + 40 p=0) vs their R1 results of 2026-11-09 (paired, descriptive + Wilcoxon)",
+  "simulation vs hardware: ideal statevector, noisy simulation with the calibration at execution (properties(datetime=running)), hardware, per arm (exploratory)",
+  "date 2 (E4, separate pre-declared run): stale D1 physical circuits vs circuits re-selected with the date-2 calibration, and replication of the D1 arm ordering"
+ ],
+ "budget": "planned total for new submissions <= 400 s including 30% margin; date-1 cap 250 s (E1 50 + E2 100 + E3 100), date-2 cap 150 s; keep >= 20% of the available quota; refuse with pending jobs or undetermined quota; no automatic resubmission",
+ "deviations_policy": "any deviation from this file is declared in exp02_ibm/REPORT.md; this file is not edited after submission"
+}

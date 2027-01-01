@@ -1,0 +1,122 @@
+{
+ "generator": "lp_pa",
+ "lr_p": 4,
+ "grid": [
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.5
+ ],
+ "chosen": {
+  "onehot": 1.5,
+  "binary": 1.0,
+  "domainwall": 1.0
+ },
+ "blocks": 144,
+ "table": [
+  {
+   "encoding": "onehot",
+   "delta": 0.25,
+   "mean_normalised_cvar": 2.005950752992479
+  },
+  {
+   "encoding": "onehot",
+   "delta": 0.5,
+   "mean_normalised_cvar": 1.0682264504200758
+  },
+  {
+   "encoding": "onehot",
+   "delta": 0.75,
+   "mean_normalised_cvar": 0.793725171736274
+  },
+  {
+   "encoding": "onehot",
+   "delta": 1.0,
+   "mean_normalised_cvar": 0.6636327474974598
+  },
+  {
+   "encoding": "onehot",
+   "delta": 1.5,
+   "mean_normalised_cvar": 0.5495150046963205
+  },
+  {
+   "encoding": "binary",
+   "delta": 0.25,
+   "mean_normalised_cvar": 1.5244433460171907
+  },
+  {
+   "encoding": "binary",
+   "delta": 0.5,
+   "mean_normalised_cvar": 0.8173199819540452
+  },
+  {
+   "encoding": "binary",
+   "delta": 0.75,
+   "mean_normalised_cvar": 0.4949235319001763
+  },
+  {
+   "encoding": "binary",
+   "delta": 1.0,
+   "mean_normalised_cvar": 0.3767056200854018
+  },
+  {
+   "encoding": "binary",
+   "delta": 1.5,
+   "mean_normalised_cvar": 0.7270373254160446
+  },
+  {
+   "encoding": "domainwall",
+   "delta": 0.25,
+   "mean_normalised_cvar": 2.1832327443872805
+  },
+  {
+   "encoding": "domainwall",
+   "delta": 0.5,
+   "mean_normalised_cvar": 1.1775432979196074
+  },
+  {
+   "encoding": "domainwall",
+   "delta": 0.75,
+   "mean_normalised_cvar": 0.8636266090408293
+  },
+  {
+   "encoding": "domainwall",
+   "delta": 1.0,
+   "mean_normalised_cvar": 0.7012277735453919
+  },
+  {
+   "encoding": "domainwall",
+   "delta": 1.5,
+   "mean_normalised_cvar": 0.9096039142184558
+  }
+ ],
+ "dev_cases": [
+  [
+   16,
+   9701600
+  ],
+  [
+   16,
+   9701601
+  ],
+  [
+   16,
+   9701602
+  ],
+  [
+   32,
+   9703200
+  ],
+  [
+   32,
+   9703201
+  ],
+  [
+   32,
+   9703202
+  ]
+ ],
+ "criterion": "mean over DEV blocks of (CVaR_0.25(sampled energy) - C_inc)/P, 512 shots",
+ "created_utc": "2026-12-14T01:36:17.653900+00:00"
+}

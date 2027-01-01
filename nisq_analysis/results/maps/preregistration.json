@@ -1,0 +1,52 @@
+{
+  "track": "TA5_maps_registry_provenance",
+  "nature": "verificações descritivas sobre metadados de calibração e circuitos ISA já executados; nenhum dado novo de hardware; números rotulados [HW] (metadados), [COMP] (compilação) ou [INF].",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "label": "[HIP]",
+      "statement": "Nenhum dos circuitos ISA executados (pilot 12, replicação 21 reutilizados em 4 jobs, pilot4 2, ampliada R1 120) aplica instrução em qubit ou acoplador inoperante (erro >= 0,5) do snapshot salvo com o job.",
+      "test": "contagem exata; esperado 0"
+    },
+    {
+      "id": "H2",
+      "label": "[HIP]",
+      "statement": "Os 5 snapshots (S1..S5), comparados em T1, T2, erro de leitura, P(1|0), P(0|1), erro sx, erro CZ e erro RZZ, formam exatamente 3 estados distintos: {S1,S2}, {S3}, {S4,S5}.",
+      "test": "impressão digital SHA-256 dos valores"
+    },
+    {
+      "id": "H3",
+      "label": "[HIP]",
+      "statement": "A recompilação determinística de S1/S2/S6 (mesmo código v2, mesmas sementes, Qiskit 2.4.2) reproduz exatamente measured_physical, cz, rzz e two_qubit do CSV v2 em 120/120 circuitos.",
+      "test": "igualdade exata; log_esp |diff| < 1e-9"
+    },
+    {
+      "id": "Q4",
+      "label": "[HIP] (sem direção)",
+      "statement": "Fração de circuitos S1/S2/S6 (v2) que tocam elementos inoperantes do snapshot S5 (F2 latente no Target de transpilation_study.py).",
+      "test": "contagem; sem expectativa direcional, reportar qualquer valor"
+    },
+    {
+      "id": "H5",
+      "label": "[HIP]",
+      "statement": "O erro médio de leitura dos qubits 0..7 (prefixo fixo da ampliada R1) é maior que a mediana do dispositivo no snapshot S5.",
+      "test": "comparação direta"
+    },
+    {
+      "id": "H6",
+      "label": "[HIP]",
+      "statement": "Por instância (n=20, média dos circuitos p>=1), S1, S2 e S6 escolhem qubits medidos com erro médio de leitura (S5) menor que S0.",
+      "test": "Wilcoxon pareado bilateral por instância + Holm (3 comparações x 3 métricas: leitura, erro 2q ponderado por porta, log ESP do CSV), IC bootstrap 95% da mediana da diferença, efeito rank-biserial; alfa 0,05"
+    },
+    {
+      "id": "H7",
+      "label": "[HIP]",
+      "statement": "As 7 execuções ocorreram em no máximo 3 janelas separadas (lacuna entre janelas > 1 h, dispersão interna < 1 h) e cabem em <= 34 h.",
+      "test": "timestamps running/finished de runtime_metrics.json"
+    }
+  ],
+  "statistical_unit": "instância (H6); circuito como análise secundária exploratória",
+  "bootstrap_seed": 20261213,
+  "written_utc": "2026-12-14T01:33:05.438238+00:00",
+  "script_sha256": "9eabe528486fa8ab717859ad0144d1456df3c826b95c30e53ebbbceb7499d4e0"
+}

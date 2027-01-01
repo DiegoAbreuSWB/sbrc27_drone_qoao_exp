@@ -1,0 +1,32 @@
+{
+ "campaign": "E2",
+ "day": 1,
+ "reduced": true,
+ "created_utc": "2026-12-14T02:15:01.518012+00:00",
+ "backend": "ibm_fez",
+ "arms": [
+  "S0",
+  "S_RT",
+  "S_CA",
+  "S_CA+DD+TW"
+ ],
+ "circuits_per_arm": 120,
+ "rem_circuits": 10,
+ "rem_shots": 4096,
+ "shots": 1024,
+ "order_seed": 9700001,
+ "interleaving": "all PUBs of the day shuffled together (rng order_seed), one Batch",
+ "dd_sequence": "XpXm (explicit, recorded)",
+ "twirling": {
+  "enable_gates": true,
+  "enable_measure": false,
+  "num_randomizations": 32,
+  "shots_per_randomization": 32
+ },
+ "selector": null,
+ "selector_frozen": false,
+ "qpu_estimate_s": 157.1,
+ "qpu_estimate_with_margin_s": 204.2,
+ "script_sha256": "3e4979ffcffedaa66614783396794263ed45b1da8ec04ec0f148c40423f0a419",
+ "acceptance": ">=3 distinct calibration days (properties at execution time); all arms each day"
+}

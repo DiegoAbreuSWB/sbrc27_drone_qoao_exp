@@ -1,0 +1,5 @@
+method_a,method_b,n_independent_instances,mean_difference,ci95_low,ci95_high,wilcoxon_p,holm_p
+QAOA standard,Uniform,20,0.0,-10.1,9.15,1.0,1
+QAOA warm,Warm P0,20,-6.75,-24.951249999999998,4.15,0.892738400944348,1
+QAOA standard + local,Uniform + local,20,0.0,0.0,0.0,1.0,1
+QAOA warm + local,Warm P0 + local,20,0.0,0.0,0.0,1.0,1

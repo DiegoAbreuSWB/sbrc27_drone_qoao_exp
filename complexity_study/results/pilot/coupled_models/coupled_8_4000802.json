@@ -1,0 +1,154 @@
+{
+  "name": "coupled_8_4000802",
+  "model_version": 2,
+  "qubits": 8,
+  "seed": 4000802,
+  "constant": 1746.5,
+  "linear": [
+    149.0,
+    37.0,
+    1684.5,
+    2082.5,
+    3472.0,
+    61.0,
+    15.0,
+    32.0
+  ],
+  "quadratic": [
+    [
+      2,
+      5,
+      -1733.5
+    ],
+    [
+      3,
+      4,
+      -3467.0
+    ],
+    [
+      4,
+      6,
+      -3467.0
+    ]
+  ],
+  "penalty": 1733.5,
+  "options": [
+    [
+      [
+        "edge_0",
+        3
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    [
+      [
+        "local",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    [
+      [
+        "cloud",
+        1
+      ],
+      [
+        "edge_1",
+        2
+      ]
+    ],
+    [
+      [
+        "local",
+        2
+      ],
+      [
+        "edge_0",
+        1
+      ]
+    ],
+    [
+      [
+        "edge_0",
+        0
+      ],
+      [
+        "local",
+        0
+      ]
+    ],
+    [
+      [
+        "edge_1",
+        1
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ],
+    [
+      [
+        "local",
+        0
+      ],
+      [
+        "cloud",
+        0
+      ]
+    ],
+    [
+      [
+        "local",
+        4
+      ],
+      [
+        "cloud",
+        2
+      ]
+    ]
+  ],
+  "config": {
+    "name": "duration_high_8",
+    "tasks": 8,
+    "slots": 8,
+    "edge_count": 2,
+    "edge_capacity": 1,
+    "local_capacity": 1,
+    "pressure": "high",
+    "iterations": 250,
+    "restarts": 2,
+    "capacity_penalty_scale": 8.0
+  },
+  "component_sizes": [
+    3,
+    2,
+    1,
+    1,
+    1
+  ],
+  "largest_component": 3,
+  "interaction_edges": 3,
+  "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+  "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+  "exact": {
+    "status": "OPTIMAL",
+    "cost": 382.0,
+    "runtime_s": 0.00333360000513494,
+    "build_s": 0.000498899957165122,
+    "solve_s": 0.002834700047969818,
+    "bound": 382.0,
+    "gap": 0.0,
+    "nodes": 0,
+    "integrality_error": 0.0,
+    "variables": 16,
+    "resource_rows": 14,
+    "nonzeros": 35
+  }
+}

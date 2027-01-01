@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-14T02:55:27+00:00",
+  "label": "[SIM-ID] + [CLASS]",
+  "source_windows": "temporal_adaptive\\results\\full\\windows.csv",
+  "source_sha256": "5864bea73ae98ff7cd4c22f536769df120f0c41e1258fd2bc87f83f042d5bc1e",
+  "script_sha256": "333f3cd409445af403d3bb6bec70d29185191453b5c0e64bd6b7b0275d1f9dc1",
+  "comparisons": "exploratory, fixed in code, Holm over all",
+  "trajectories": 20
+}

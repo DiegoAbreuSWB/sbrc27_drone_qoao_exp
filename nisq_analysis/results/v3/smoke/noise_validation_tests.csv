@@ -1,0 +1,7 @@
+metric,model,reference,instances,mean_model,mean_reference,n,p,statistic,rank_biserial,median_diff,holm_p
+abs_err_p_quality5(p>0),fitted_idle,S5_unfitted,2,0.01317988699088559,0.07051390706303214,2,0.5,0.0,-1.0,-0.05733402007214654,1.0
+abs_err_p_quality5(p>0),fitted_idle,S5_unfitted_idle,2,0.01317988699088559,0.05698411782500923,2,0.5,0.0,-1.0,-0.043804230834123645,1.0
+abs_err_p_quality5(p>0),fitted_idle,ideal,2,0.01317988699088559,0.1602993050597998,2,0.5,0.0,-1.0,-0.1471194180689142,1.0
+nll_per_shot(all),fitted_idle,S5_unfitted,2,3.4567640664643084,3.5388471776973165,2,0.5,0.0,-1.0,-0.08208311123300804,1.0
+nll_per_shot(all),fitted_idle,S5_unfitted_idle,2,3.4567640664643084,3.5105638992672956,2,0.5,0.0,-1.0,-0.05379983280298695,1.0
+nll_per_shot(all),fitted_idle,ideal,2,3.4567640664643084,4.028260426629062,2,0.5,0.0,-1.0,-0.5714963601647534,1.0

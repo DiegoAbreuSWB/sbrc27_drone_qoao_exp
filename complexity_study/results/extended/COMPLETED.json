@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-11-08T07:51:23.376477+00:00",
+  "classical_cases": 16,
+  "classical_traces": 48,
+  "quantum_jobs": 4,
+  "quantum_shots": 172032,
+  "manuscript": "manuscript_updated.zip",
+  "latex_pdf_compiled": false
+}

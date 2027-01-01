@@ -1,0 +1,7 @@
+{
+  "noisy_circuits": 60,
+  "simulated_shots": 61440,
+  "exact_bound_checks": 48,
+  "resource_compilations": 56,
+  "completed_utc": "2026-11-08T22:12:08.341022+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "integration_cases": 20,
+  "restricted_oracle_mean_gap_full_pct": 74.00094456114404,
+  "old_hardware_probability_256": {
+    "QAOA": 0.9997700296549311,
+    "Uniform": 0.710467963522256
+  },
+  "temporal_windows": 400,
+  "service_infeasible_windows": 270,
+  "proxy_optimum_satisfies_service_windows": 93,
+  "scale_cases": 84,
+  "scale_certified_optima": 42,
+  "all_sparsification_perturbation_bounds_verified": true,
+  "cp_sat_instances": 84,
+  "sdp_large_instances": 12,
+  "exact_sparse_optimum_bound_checks": 48,
+  "all_exact_sparse_optimum_bounds_verified": true,
+  "new_physical_rounds_collected": 1,
+  "new_physical_shots_collected": 122880,
+  "strong_initialization_sensitivity_cases": 48,
+  "new_hardware": {
+    "1": {
+      "job": {
+        "job_id": "dbof02lt7fqc7387p6ag",
+        "backend": "ibm_fez",
+        "submitted_utc": "2026-11-08T21:56:28.325862+00:00",
+        "shots_per_circuit": 1024,
+        "circuits": 120,
+        "options": {
+          "max_execution_time": 180,
+          "dynamical_decoupling": {
+            "enable": false
+          },
+          "twirling": {
+            "enable_gates": false,
+            "enable_measure": false
+          }
+        }
+      },
+      "status": {
+        "status": "DONE",
+        "checked_utc": "2026-11-09T16:38:10.581459+00:00"
+      }
+    },
+    "2": {
+      "job": null,
+      "status": null
+    }
+  },
+  "generated_utc": "2026-11-09T16:39:00.140323+00:00"
+}

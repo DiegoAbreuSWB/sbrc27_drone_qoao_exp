@@ -1,0 +1,8 @@
+{
+  "mode": "exact ideal simulation, no hardware/no noise",
+  "max_qubits": 12,
+  "starts": 3,
+  "maxiter": 100,
+  "selection": "all exported models up to max_qubits; no success-based selection",
+  "note": "shots99 is an independent-shot estimate at frozen angles, excludes training; not a speedup claim"
+}

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-08T00:25:38.088675+00:00",
+  "config": {
+    "api_key_file": "C:/Users/diego/Desktop/apikey.json",
+    "instance": "",
+    "backend": "",
+    "qubits": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "instances_per_size": 1,
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "shots": 2048,
+    "repetitions": 1,
+    "optimizer_starts": 3,
+    "optimizer_maxiter": 200,
+    "seed": 20261107,
+    "max_execution_time": 600,
+    "dynamical_decoupling": false,
+    "gate_twirling": false
+  },
+  "source_sha256": {
+    "compact_conflict_qubo.py": "1b0e0f9e0a1adad1b197f75125fab982626ca3b9def932108e4ed4cd801b3b75",
+    "run_article_extended_experiments.py": "6bab742dacfe8c115a4d25124cbca48465c959bd75328b859eb63ed9f4670f3e"
+  },
+  "versions": {
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "qiskit": "2.4.2",
+    "qiskit-ibm-runtime": "0.47.0"
+  },
+  "circuit_count": 12,
+  "total_shots": 24576,
+  "note": "Frozen simulator-optimized angles; compact surrogate, not full QUBO; selection independent of QAOA success.",
+  "plan_sha256": "788ef337966801e38f914e76bea487e7ffca741dea9fb41f665f76f82d5261f7"
+}

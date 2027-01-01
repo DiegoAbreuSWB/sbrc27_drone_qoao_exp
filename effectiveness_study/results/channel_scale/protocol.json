@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-08T21:48:59.742622+00:00",
+  "sizes": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "families": [
+    "spread",
+    "clustered",
+    "corridor",
+    "crossing"
+  ],
+  "seeds_each": 3,
+  "milp_time_limit_s": 3.0,
+  "dense_quantum_max_qubits": 16,
+  "ideal_selection": "First seed per geometry at 8/12/16 links, p=2, both ansatzes.",
+  "larger_quantum": "8-qubit block hybrid only; never reported as a full 24/32/48/64-qubit quantum simulation.",
+  "sparsification": "Delete smallest nonnegative pair penalties up to omitted weight budget. Evaluate every returned solution in ORIGINAL full objective.",
+  "source_sha256": "5e6722fa61eb680ded690003f5bd5d2384a3c3593fe7dadac4b1b019621b9a62"
+}

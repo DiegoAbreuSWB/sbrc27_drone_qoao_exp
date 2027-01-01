@@ -1,0 +1,6 @@
+grupo,experimento,circuitos,qubits_tocados,qubits_medidos,acopladores,portas_2q,invalidos,erro_leitura_medio_medidos,erro_leitura_mediana_dispositivo,erro_cz_max_usado,erro_cz_mediana_dispositivo,snapshot,propriedade
+piloto,HW-01,12,10,10,5,70,0,0.004052734375,0.0107421875,0.0035656259010667657,0.0027691126892610274,S1,surrogate de pares do IJNM: apenas layout
+rep_coupled_v2,HW-02,9,23,23,15,337,0,0.006156589673913043,0.0107421875,0.0029593839219763107,0.00246426303707023,S3,SBRC (mesmos ISA nos 4 jobs)
+rep_pares,HW-02,12,10,10,5,70,0,0.004052734375,0.0107421875,0.0029251643730680843,0.00246426303707023,S3,surrogate de pares do IJNM: apenas layout
+canais_pilot4,HW-03,2,4,4,3,48,0,0.02001953125,0.011962890625,0.00816904420534198,0.00246426303707023,S4,SBRC
+ampliada_r1,HW-04,120,8,8,7,5880,0,0.01458740234375,0.011962890625,0.00816904420534198,0.00246426303707023,S5,SBRC

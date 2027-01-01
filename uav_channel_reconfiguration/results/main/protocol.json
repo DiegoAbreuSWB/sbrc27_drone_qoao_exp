@@ -1,0 +1,55 @@
+{
+  "families": [
+    "spread",
+    "clustered",
+    "corridor",
+    "crossing"
+  ],
+  "sizes": [
+    6,
+    8,
+    12
+  ],
+  "seeds_per_classical_family_size": 50,
+  "quantum_seed_offsets": [
+    0,
+    1,
+    2
+  ],
+  "snapshots": [
+    "initial",
+    "smooth",
+    "abrupt"
+  ],
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "optimizer_starts": 3,
+  "optimizer_maxiter": 100,
+  "warm_epsilon": 0.1,
+  "sample_budget": 256,
+  "selection": "First three increasing seeds per family and size, independent of every algorithm result.",
+  "transfer": "Train only snapshot 0; use identical angles on smooth/abrupt snapshots, but rebuild physical cost layers. Warm initial state uses common deployed policy.",
+  "deployment_policy": "Alternating initial channels; deploy deterministic steepest descent each snapshot, shared by all algorithms. No exact-solver deployment oracle.",
+  "reoptimization": "Only seed offset 0, n=6/8, p=2 standard QAOA, target snapshots 1 and 2; separately labeled and charged training.",
+  "SDP": "First three seed offsets, all snapshots; opposite channel anchors, CLARABEL + 256 seeded hyperplane roundings. No numeric SDP value claimed certified.",
+  "noise_selection": "All four families, n=6/8, seed offset 0, smooth snapshot, both ansatzes, p=1/2/3.",
+  "hardware_selection": "First spread n=6 seed offset 0, smooth snapshot, standard/warm p=1/2/3, fixed before noise results. Six circuits, no automatic submission.",
+  "created_utc": "2026-11-08T12:11:43.980633+00:00",
+  "versions": {
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "qiskit": "2.4.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-ibm-runtime": "0.47.0",
+    "cvxpy": "1.9.3"
+  },
+  "source_sha256": {
+    "algorithms.py": "6b58f458787b4439c8efde83f9fe4c03e0a290c0c630a65d675818d73678597a",
+    "model.py": "f3a8b7f295947a283b26b7b4b8d1ade1350ea6dfdffd65dfb0f5de7496524ba0",
+    "run_study.py": "e991e28afed3fd58c4637ae4c6d77f7bc51abbdb137c25abcf01959524c8d3d9",
+    "test_model.py": "4a9fd39b4646d2dc8b713f01df87e7a8e2a848ea39c04000e66b5e79724e7451"
+  }
+}

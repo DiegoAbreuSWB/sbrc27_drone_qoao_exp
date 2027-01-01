@@ -1,0 +1,8 @@
+{
+  "trajectories": 600,
+  "snapshots": 1800,
+  "classical_rows": 9000,
+  "quantum_rows": 880,
+  "exact_cross_checks": 108,
+  "frozen_circuits": 648
+}

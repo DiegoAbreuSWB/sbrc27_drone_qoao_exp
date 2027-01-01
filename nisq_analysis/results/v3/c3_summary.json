@@ -1,0 +1,25 @@
+{
+ "created_utc": "2026-12-14T03:56:01+00:00",
+ "source_sha256": {
+  "analyze_c3.py": "cf5b30470c0023a3df81a0e675fc061abe29395d34b8013f3ea6ab1805032b9c",
+  "transpilation_study_v3.py": "90cd11afe15b8d5fcf9f8dd9e8cdd900d344a27f9e873bd8d07137b8843bc183"
+ },
+ "deviations": [
+  "D1 prereg split used",
+  "D2 MO weights refit by min regret (study-simulated picks)",
+  "D3 reduced seeds; pool best = best simulated",
+  "D4 fitted world at S5 only"
+ ],
+ "missing_sim_values": 15,
+ "fitted_world": true,
+ "nonreproducible": {
+  "extra": 15,
+  "fitted": 9
+ },
+ "mo_prereg_weights": {
+  "two_qubit": 0.0,
+  "depth_2q": 0.0,
+  "neg_log_esp": 1.0,
+  "duration_us": 0.0
+ }
+}

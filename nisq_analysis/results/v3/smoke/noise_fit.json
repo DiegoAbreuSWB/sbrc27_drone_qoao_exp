@@ -1,0 +1,123 @@
+{
+  "label": "[SIM-R] noise model fitted on round-1 hardware [HW] (S0 executed circuits), snapshot S5",
+  "snapshot": "S5",
+  "parameters": {
+    "s2": 2.699717615152006,
+    "s1": 1.0,
+    "sro": 1.0,
+    "sT": 1.0,
+    "idle": 1
+  },
+  "chosen_variant": "fitted_idle",
+  "parameter_meaning": {
+    "s2": "x two-qubit gate error (cz, rzz)",
+    "s1": "x single-qubit gate error (sx, x, id)",
+    "sro": "x readout assignment probabilities P(1|0), P(0|1)",
+    "sT": "T1 and T2 divided by sT",
+    "idle": "1 = ALAP idle periods inserted as Delay; NoiseModel.from_backend relaxes them with RelaxationNoisePass"
+  },
+  "how_to_apply": "noise_calibration.simulate(isa, target, cal, params=noise_fit[\"parameters\"])",
+  "fits": {
+    "noidle": {
+      "train_nll_per_shot": 3.5549590524402395,
+      "parameters": {
+        "s2": 2.699717615152006,
+        "s1": 1.0,
+        "sro": 1.0,
+        "sT": 1.0,
+        "idle": 0
+      }
+    },
+    "idle": {
+      "train_nll_per_shot": 3.552518101380595,
+      "parameters": {
+        "s2": 2.699717615152006,
+        "s1": 1.0,
+        "sro": 1.0,
+        "sT": 1.0,
+        "idle": 1
+      }
+    }
+  },
+  "split": {
+    "seed": 20261214,
+    "train_instances": [
+      "channels_clustered_6_9601602",
+      "channels_clustered_6_9601603"
+    ],
+    "test_instances": [
+      "channels_clustered_6_9601600",
+      "channels_clustered_6_9601601"
+    ],
+    "train_circuits": 12,
+    "test_circuits": 12
+  },
+  "objective": "mean over training circuits of the negative log-likelihood per shot of the 1024 measured counts",
+  "optimizer": {
+    "grid_s2": [
+      1.0,
+      2.0
+    ],
+    "grid_sro": [
+      1.0
+    ],
+    "nelder_mead_maxfev": 2,
+    "bounds": [
+      0.25,
+      8.0
+    ],
+    "evaluations": 8
+  },
+  "acceptance_T09": {
+    "rule": "out-of-sample bias CI contains 0 AND Spearman(sim,HW) > Spearman(ideal,HW), per problem (p>0)",
+    "per_scope": {
+      "channels, p>0": {
+        "bias": 0.0037846022345449717,
+        "bias_ci": [
+          0.003176480176639672,
+          0.004392724292450273
+        ],
+        "bias_ci_contains_0": false,
+        "unfitted_bias": 0.06692633958729322,
+        "spearman_fitted": 0.8095238095238096,
+        "spearman_unfitted": 0.880952380952381,
+        "spearman_ideal": 0.880952380952381,
+        "spearman_gt_ideal": false,
+        "mae_fitted": 0.01317988699088559,
+        "mae_unfitted": 0.07051390706303212
+      },
+      "offloading, p>0": {
+        "bias": NaN,
+        "bias_ci": [
+          NaN,
+          NaN
+        ],
+        "bias_ci_contains_0": false,
+        "unfitted_bias": NaN,
+        "spearman_fitted": NaN,
+        "spearman_unfitted": NaN,
+        "spearman_ideal": NaN,
+        "spearman_gt_ideal": false,
+        "mae_fitted": NaN,
+        "mae_unfitted": NaN
+      },
+      "p>0": {
+        "bias": 0.0037846022345449717,
+        "bias_ci": [
+          0.003176480176639672,
+          0.004392724292450273
+        ],
+        "bias_ci_contains_0": false,
+        "unfitted_bias": 0.06692633958729322,
+        "spearman_fitted": 0.8095238095238096,
+        "spearman_unfitted": 0.880952380952381,
+        "spearman_ideal": 0.880952380952381,
+        "spearman_gt_ideal": false,
+        "mae_fitted": 0.01317988699088559,
+        "mae_unfitted": 0.07051390706303212
+      }
+    },
+    "passed": false
+  },
+  "smoke": true
+}

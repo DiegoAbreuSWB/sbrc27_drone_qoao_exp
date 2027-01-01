@@ -1,0 +1,150 @@
+{
+  "test": [
+    {
+      "name": "channels_clustered_6_9601600",
+      "problem": "channels",
+      "family": "ch_clustered_n6",
+      "n": 6,
+      "seed": 9601600,
+      "source": "effectiveness_study/results/hardware/plan.json",
+      "problem_code": 2
+    },
+    {
+      "name": "channels_spread_6_9600600",
+      "problem": "channels",
+      "family": "ch_spread_n6",
+      "n": 6,
+      "seed": 9600600,
+      "source": "effectiveness_study/results/hardware/plan.json",
+      "problem_code": 2
+    },
+    {
+      "name": "offloading_8_9600800",
+      "problem": "offloading",
+      "family": "offloading_n8",
+      "n": 8,
+      "seed": 9600800,
+      "source": "effectiveness_study/results/hardware/plan.json",
+      "problem_code": 1
+    },
+    {
+      "name": "offloading_8_9600801",
+      "problem": "offloading",
+      "family": "offloading_n8",
+      "n": 8,
+      "seed": 9600801,
+      "source": "effectiveness_study/results/hardware/plan.json",
+      "problem_code": 1
+    },
+    {
+      "name": "channels_spread_10_9810100",
+      "problem": "channels",
+      "family": "ch_spread_n10",
+      "n": 10,
+      "seed": 9810100,
+      "source": "uav_channel_reconfiguration/model.py scenario (new seed)",
+      "problem_code": 3
+    },
+    {
+      "name": "channels_clustered_12_9811120",
+      "problem": "channels",
+      "family": "ch_clustered_n12",
+      "n": 12,
+      "seed": 9811120,
+      "source": "uav_channel_reconfiguration/model.py scenario (new seed)",
+      "problem_code": 3
+    }
+  ],
+  "training": [
+    {
+      "name": "train_channels_spread_6_9820060",
+      "problem": "channels",
+      "family": "ch_spread_n6",
+      "n": 6,
+      "seed": 9820060,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_spread_6_9820061",
+      "problem": "channels",
+      "family": "ch_spread_n6",
+      "n": 6,
+      "seed": 9820061,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_clustered_6_9821060",
+      "problem": "channels",
+      "family": "ch_clustered_n6",
+      "n": 6,
+      "seed": 9821060,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_clustered_6_9821061",
+      "problem": "channels",
+      "family": "ch_clustered_n6",
+      "n": 6,
+      "seed": 9821061,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_spread_10_9820100",
+      "problem": "channels",
+      "family": "ch_spread_n10",
+      "n": 10,
+      "seed": 9820100,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_spread_10_9820101",
+      "problem": "channels",
+      "family": "ch_spread_n10",
+      "n": 10,
+      "seed": 9820101,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_clustered_12_9821120",
+      "problem": "channels",
+      "family": "ch_clustered_n12",
+      "n": 12,
+      "seed": 9821120,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_channels_clustered_12_9821121",
+      "problem": "channels",
+      "family": "ch_clustered_n12",
+      "n": 12,
+      "seed": 9821121,
+      "role": "training",
+      "problem_code": 4
+    },
+    {
+      "name": "train_offloading_8_9830800",
+      "problem": "offloading",
+      "family": "offloading_n8",
+      "n": 8,
+      "seed": 9830800,
+      "role": "training",
+      "problem_code": 5
+    },
+    {
+      "name": "train_offloading_8_9830801",
+      "problem": "offloading",
+      "family": "offloading_n8",
+      "n": 8,
+      "seed": 9830801,
+      "role": "training",
+      "problem_code": 5
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+instance,problem,family,scheme,depth,evaluations,training_s,ideal_energy_quality,label
+offloading_8_9600800,offloading,offloading,lr,1,0,0.0,0.38696155056003767,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,1,277,1.8345351000025403,0.5136898854670794,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600800,offloading,offloading,lr,2,0,0.0,0.5630822819916587,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,2,339,2.4039427999960026,0.5411705697626753,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600800,offloading,offloading,lr,3,0,0.0,0.6209975134136766,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,3,454,3.7765750999969896,0.5900533806457998,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600800,offloading,offloading,lr,4,0,0.0,0.6691485531846055,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,4,454,4.099506999991718,0.7789150170469863,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600800,offloading,offloading,lr,5,0,0.0,0.7095796525874405,[SIM-ID] training-free
+offloading_8_9600800,offloading,offloading,opt,5,454,4.158921999987797,0.7889847726890934,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600801,offloading,offloading,lr,1,0,0.0,0.673327898453358,[SIM-ID] training-free
+offloading_8_9600801,offloading,offloading,opt,1,307,1.9425750999944285,0.6745721350920137,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600801,offloading,offloading,lr,2,0,0.0,0.7882310902651533,[SIM-ID] training-free
+offloading_8_9600801,offloading,offloading,opt,2,340,2.279268199999933,0.8459022824047542,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600801,offloading,offloading,lr,3,0,0.0,0.8367721692393385,[SIM-ID] training-free
+offloading_8_9600801,offloading,offloading,opt,3,454,3.506410300004063,0.8586149106324108,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600801,offloading,offloading,lr,4,0,0.0,0.8661742018983416,[SIM-ID] training-free
+offloading_8_9600801,offloading,offloading,opt,4,454,4.226160999998683,0.8673568617427926,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600801,offloading,offloading,lr,5,0,0.0,0.877477225415929,[SIM-ID] training-free
+offloading_8_9600801,offloading,offloading,opt,5,454,4.343741200005752,0.8912244407536808,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600802,offloading,offloading,lr,1,0,0.0,0.5743036954320376,[SIM-ID] training-free
+offloading_8_9600802,offloading,offloading,opt,1,275,1.789700499997707,0.6285296123267231,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600802,offloading,offloading,lr,2,0,0.0,0.7865810870872411,[SIM-ID] training-free
+offloading_8_9600802,offloading,offloading,opt,2,339,2.5463007999933325,0.6285296692717948,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600802,offloading,offloading,lr,3,0,0.0,0.8259478344190755,[SIM-ID] training-free
+offloading_8_9600802,offloading,offloading,opt,3,454,3.73456540000916,0.7969395652036109,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600802,offloading,offloading,lr,4,0,0.0,0.8454328414980763,[SIM-ID] training-free
+offloading_8_9600802,offloading,offloading,opt,4,454,4.308488800001214,0.8880693979267703,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600802,offloading,offloading,lr,5,0,0.0,0.8528859995452024,[SIM-ID] training-free
+offloading_8_9600802,offloading,offloading,opt,5,454,4.300065799994627,0.8936260401795105,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600803,offloading,offloading,lr,1,0,0.0,0.6721382778767936,[SIM-ID] training-free
+offloading_8_9600803,offloading,offloading,opt,1,227,1.2159802999958629,0.7080625633548109,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600803,offloading,offloading,lr,2,0,0.0,0.8645141268423365,[SIM-ID] training-free
+offloading_8_9600803,offloading,offloading,opt,2,339,2.37897890000022,0.7409081123782132,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600803,offloading,offloading,lr,3,0,0.0,0.9073417731773179,[SIM-ID] training-free
+offloading_8_9600803,offloading,offloading,opt,3,454,4.155888799999957,0.8827775915804269,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600803,offloading,offloading,lr,4,0,0.0,0.9239220474187173,[SIM-ID] training-free
+offloading_8_9600803,offloading,offloading,opt,4,454,4.149088499994832,0.8858977166604988,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600803,offloading,offloading,lr,5,0,0.0,0.9275290593615158,[SIM-ID] training-free
+offloading_8_9600803,offloading,offloading,opt,5,454,4.7901711000013165,0.8895055962864189,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600804,offloading,offloading,lr,1,0,0.0,0.42697407680951033,[SIM-ID] training-free
+offloading_8_9600804,offloading,offloading,opt,1,238,1.6812961999967229,0.6135609251922498,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600804,offloading,offloading,lr,2,0,0.0,0.7730934461521601,[SIM-ID] training-free
+offloading_8_9600804,offloading,offloading,opt,2,337,2.381615000005695,0.6314790273105211,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600804,offloading,offloading,lr,3,0,0.0,0.8136847609568815,[SIM-ID] training-free
+offloading_8_9600804,offloading,offloading,opt,3,454,3.771326500005671,0.6357116144233136,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600804,offloading,offloading,lr,4,0,0.0,0.8216753622998398,[SIM-ID] training-free
+offloading_8_9600804,offloading,offloading,opt,4,454,4.686440300007234,0.658007143630108,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600804,offloading,offloading,lr,5,0,0.0,0.8296372562538097,[SIM-ID] training-free
+offloading_8_9600804,offloading,offloading,opt,5,454,5.923932600009721,0.7136919082078986,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600805,offloading,offloading,lr,1,0,0.0,0.40266833375417144,[SIM-ID] training-free
+offloading_8_9600805,offloading,offloading,opt,1,254,1.6893218000041088,0.5165930648908891,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600805,offloading,offloading,lr,2,0,0.0,0.7001026279941284,[SIM-ID] training-free
+offloading_8_9600805,offloading,offloading,opt,2,432,3.3128666000120575,0.6624218553614691,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600805,offloading,offloading,lr,3,0,0.0,0.7777617565503837,[SIM-ID] training-free
+offloading_8_9600805,offloading,offloading,opt,3,454,4.123974199988879,0.7248529541111541,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600805,offloading,offloading,lr,4,0,0.0,0.8223588996246592,[SIM-ID] training-free
+offloading_8_9600805,offloading,offloading,opt,4,454,4.621030900001642,0.7587264565153286,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600805,offloading,offloading,lr,5,0,0.0,0.8565982342085124,[SIM-ID] training-free
+offloading_8_9600805,offloading,offloading,opt,5,454,4.757895499991719,0.7650701099803623,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600806,offloading,offloading,lr,1,0,0.0,0.7137692285986613,[SIM-ID] training-free
+offloading_8_9600806,offloading,offloading,opt,1,202,1.2587310000089929,0.8023262738152557,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600806,offloading,offloading,lr,2,0,0.0,0.8825619449458862,[SIM-ID] training-free
+offloading_8_9600806,offloading,offloading,opt,2,338,2.278011999995215,0.8877526266526533,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600806,offloading,offloading,lr,3,0,0.0,0.8941636666829035,[SIM-ID] training-free
+offloading_8_9600806,offloading,offloading,opt,3,454,3.6439753000013297,0.9092683580959648,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600806,offloading,offloading,lr,4,0,0.0,0.894756409881251,[SIM-ID] training-free
+offloading_8_9600806,offloading,offloading,opt,4,454,3.88070749999315,0.9107563596013003,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600806,offloading,offloading,lr,5,0,0.0,0.9012438877319487,[SIM-ID] training-free
+offloading_8_9600806,offloading,offloading,opt,5,454,2.780048699991312,0.9108874731709007,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600807,offloading,offloading,lr,1,0,0.0,0.6122603476001434,[SIM-ID] training-free
+offloading_8_9600807,offloading,offloading,opt,1,284,0.6859350000013364,0.6355287036862913,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600807,offloading,offloading,lr,2,0,0.0,0.7331897489890351,[SIM-ID] training-free
+offloading_8_9600807,offloading,offloading,opt,2,337,1.0251048000063747,0.6355287052914748,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600807,offloading,offloading,lr,3,0,0.0,0.7841298193132663,[SIM-ID] training-free
+offloading_8_9600807,offloading,offloading,opt,3,454,2.594238799996674,0.68725739129905,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600807,offloading,offloading,lr,4,0,0.0,0.8204444441422583,[SIM-ID] training-free
+offloading_8_9600807,offloading,offloading,opt,4,454,4.205418800003827,0.8656906034640737,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600807,offloading,offloading,lr,5,0,0.0,0.8412776624131629,[SIM-ID] training-free
+offloading_8_9600807,offloading,offloading,opt,5,454,4.5265742000046885,0.8911497997257998,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600808,offloading,offloading,lr,1,0,0.0,0.45157055278763,[SIM-ID] training-free
+offloading_8_9600808,offloading,offloading,opt,1,343,1.9722791999956826,0.6307535268613497,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600808,offloading,offloading,lr,2,0,0.0,0.5630519026245809,[SIM-ID] training-free
+offloading_8_9600808,offloading,offloading,opt,2,454,3.0107520000019576,0.6807388065270462,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600808,offloading,offloading,lr,3,0,0.0,0.5989005389671367,[SIM-ID] training-free
+offloading_8_9600808,offloading,offloading,opt,3,454,4.956133899991983,0.7027278949650891,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600808,offloading,offloading,lr,4,0,0.0,0.6286711469426536,[SIM-ID] training-free
+offloading_8_9600808,offloading,offloading,opt,4,454,6.461588400008623,0.7070394919874009,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600808,offloading,offloading,lr,5,0,0.0,0.6540140894004137,[SIM-ID] training-free
+offloading_8_9600808,offloading,offloading,opt,5,454,5.730417099999613,0.753808444901121,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600809,offloading,offloading,lr,1,0,0.0,0.4582675531639813,[SIM-ID] training-free
+offloading_8_9600809,offloading,offloading,opt,1,275,1.712905899999896,0.5383914292559591,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600809,offloading,offloading,lr,2,0,0.0,0.6540528713412477,[SIM-ID] training-free
+offloading_8_9600809,offloading,offloading,opt,2,339,2.5638830000098096,0.7180821740462905,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600809,offloading,offloading,lr,3,0,0.0,0.7220065057359001,[SIM-ID] training-free
+offloading_8_9600809,offloading,offloading,opt,3,454,4.724647700000787,0.804192126899524,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600809,offloading,offloading,lr,4,0,0.0,0.7700562542950977,[SIM-ID] training-free
+offloading_8_9600809,offloading,offloading,opt,4,454,4.448963100003311,0.8192997527914053,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+offloading_8_9600809,offloading,offloading,lr,5,0,0.0,0.8039350089716083,[SIM-ID] training-free
+offloading_8_9600809,offloading,offloading,opt,5,454,5.545384800003376,0.8389911248442353,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600600,channels,spread,lr,1,0,0.0,0.6078686182699836,[SIM-ID] training-free
+channels_spread_6_9600600,channels,spread,opt,1,454,3.969753800003673,0.6784547857435544,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600600,channels,spread,lr,2,0,0.0,0.7519827974241533,[SIM-ID] training-free
+channels_spread_6_9600600,channels,spread,opt,2,454,4.814525900001172,0.7140726764880475,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600600,channels,spread,lr,3,0,0.0,0.7815353395771272,[SIM-ID] training-free
+channels_spread_6_9600600,channels,spread,opt,3,454,4.411863200002699,0.752489454002798,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600600,channels,spread,lr,4,0,0.0,0.8014563185671939,[SIM-ID] training-free
+channels_spread_6_9600600,channels,spread,opt,4,454,4.712395199996536,0.7723940946823911,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600600,channels,spread,lr,5,0,0.0,0.8171711544114912,[SIM-ID] training-free
+channels_spread_6_9600600,channels,spread,opt,5,454,4.861345800003619,0.8083526334019927,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600601,channels,spread,lr,1,0,0.0,0.38295965121200193,[SIM-ID] training-free
+channels_spread_6_9600601,channels,spread,opt,1,454,3.3897025999904145,0.5758378889264273,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600601,channels,spread,lr,2,0,0.0,0.7203215200978559,[SIM-ID] training-free
+channels_spread_6_9600601,channels,spread,opt,2,454,3.6377442000084557,0.7039618812689167,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600601,channels,spread,lr,3,0,0.0,0.7696284992203944,[SIM-ID] training-free
+channels_spread_6_9600601,channels,spread,opt,3,454,4.055063400010113,0.7513940712965748,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600601,channels,spread,lr,4,0,0.0,0.7985571080457217,[SIM-ID] training-free
+channels_spread_6_9600601,channels,spread,opt,4,454,4.450806000008015,0.7580996288378601,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600601,channels,spread,lr,5,0,0.0,0.8215577678189123,[SIM-ID] training-free
+channels_spread_6_9600601,channels,spread,opt,5,454,7.501778399993782,0.7665203124048238,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600602,channels,spread,lr,1,0,0.0,0.13799594182227462,[SIM-ID] training-free
+channels_spread_6_9600602,channels,spread,opt,1,454,5.312433700004476,0.527342453442684,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600602,channels,spread,lr,2,0,0.0,0.6404588639523261,[SIM-ID] training-free
+channels_spread_6_9600602,channels,spread,opt,2,454,6.599492499997723,0.5465192772724892,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600602,channels,spread,lr,3,0,0.0,0.7032640835770523,[SIM-ID] training-free
+channels_spread_6_9600602,channels,spread,opt,3,454,5.960322899991297,0.6426870917633106,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600602,channels,spread,lr,4,0,0.0,0.7448109768718866,[SIM-ID] training-free
+channels_spread_6_9600602,channels,spread,opt,4,454,7.435899699994479,0.708341387180593,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600602,channels,spread,lr,5,0,0.0,0.7710437806946302,[SIM-ID] training-free
+channels_spread_6_9600602,channels,spread,opt,5,454,7.977980900002876,0.7406428948428289,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600603,channels,spread,lr,1,0,0.0,0.2249768815836092,[SIM-ID] training-free
+channels_spread_6_9600603,channels,spread,opt,1,454,5.039420000000973,0.4911876110976257,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600603,channels,spread,lr,2,0,0.0,0.6347492956383012,[SIM-ID] training-free
+channels_spread_6_9600603,channels,spread,opt,2,454,6.931625500001246,0.49505841907128484,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600603,channels,spread,lr,3,0,0.0,0.6926536356041089,[SIM-ID] training-free
+channels_spread_6_9600603,channels,spread,opt,3,454,7.6632209999952465,0.626677645766594,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600603,channels,spread,lr,4,0,0.0,0.7327662158061135,[SIM-ID] training-free
+channels_spread_6_9600603,channels,spread,opt,4,454,8.062343400000827,0.6374663496142581,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600603,channels,spread,lr,5,0,0.0,0.7607013149221045,[SIM-ID] training-free
+channels_spread_6_9600603,channels,spread,opt,5,454,8.887410399998771,0.7080512289042652,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600604,channels,spread,lr,1,0,0.0,0.28516830820175204,[SIM-ID] training-free
+channels_spread_6_9600604,channels,spread,opt,1,454,5.02565379999578,0.5308248192021765,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600604,channels,spread,lr,2,0,0.0,0.6708966544223015,[SIM-ID] training-free
+channels_spread_6_9600604,channels,spread,opt,2,454,7.420396999994409,0.5313081792864645,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600604,channels,spread,lr,3,0,0.0,0.7220361802956125,[SIM-ID] training-free
+channels_spread_6_9600604,channels,spread,opt,3,454,6.962386700004572,0.6715769873514649,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600604,channels,spread,lr,4,0,0.0,0.7478988842750779,[SIM-ID] training-free
+channels_spread_6_9600604,channels,spread,opt,4,454,7.0304128999996465,0.7084977181226129,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_spread_6_9600604,channels,spread,lr,5,0,0.0,0.7672322802636689,[SIM-ID] training-free
+channels_spread_6_9600604,channels,spread,opt,5,454,6.4384963999909814,0.7207256907807835,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601600,channels,clustered,lr,1,0,0.0,0.2429765670142912,[SIM-ID] training-free
+channels_clustered_6_9601600,channels,clustered,opt,1,454,3.321630299993558,0.46371676051895644,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601600,channels,clustered,lr,2,0,0.0,0.6398230250546404,[SIM-ID] training-free
+channels_clustered_6_9601600,channels,clustered,opt,2,423,3.9121936000010464,0.6365163240042727,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601600,channels,clustered,lr,3,0,0.0,0.7114520033072719,[SIM-ID] training-free
+channels_clustered_6_9601600,channels,clustered,opt,3,454,4.639324599993415,0.7154011825745731,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601600,channels,clustered,lr,4,0,0.0,0.7562493949352603,[SIM-ID] training-free
+channels_clustered_6_9601600,channels,clustered,opt,4,454,4.10207540000556,0.7241660800250699,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601600,channels,clustered,lr,5,0,0.0,0.7900715523757146,[SIM-ID] training-free
+channels_clustered_6_9601600,channels,clustered,opt,5,454,5.4347114999982296,0.7290147112665097,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601601,channels,clustered,lr,1,0,0.0,0.3282011240084206,[SIM-ID] training-free
+channels_clustered_6_9601601,channels,clustered,opt,1,454,3.4491736000054516,0.5224626719974351,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601601,channels,clustered,lr,2,0,0.0,0.6807262865478309,[SIM-ID] training-free
+channels_clustered_6_9601601,channels,clustered,opt,2,454,4.176394899986917,0.631293959953215,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601601,channels,clustered,lr,3,0,0.0,0.7450109036131248,[SIM-ID] training-free
+channels_clustered_6_9601601,channels,clustered,opt,3,454,6.512000600007013,0.7185565358205475,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601601,channels,clustered,lr,4,0,0.0,0.7811987944103321,[SIM-ID] training-free
+channels_clustered_6_9601601,channels,clustered,opt,4,454,7.147419999993872,0.7731138231706453,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601601,channels,clustered,lr,5,0,0.0,0.8004382682555751,[SIM-ID] training-free
+channels_clustered_6_9601601,channels,clustered,opt,5,454,3.202611100001377,0.7914982392632604,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601602,channels,clustered,lr,1,0,0.0,0.5814551705946656,[SIM-ID] training-free
+channels_clustered_6_9601602,channels,clustered,opt,1,454,0.9770458999992115,0.7075050470358022,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601602,channels,clustered,lr,2,0,0.0,0.7744046003640914,[SIM-ID] training-free
+channels_clustered_6_9601602,channels,clustered,opt,2,361,0.9069281999982195,0.7959879988632779,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601602,channels,clustered,lr,3,0,0.0,0.8125565123913333,[SIM-ID] training-free
+channels_clustered_6_9601602,channels,clustered,opt,3,454,1.1930819999979576,0.8026567552769804,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601602,channels,clustered,lr,4,0,0.0,0.8312620808857756,[SIM-ID] training-free
+channels_clustered_6_9601602,channels,clustered,opt,4,454,1.2289555000024848,0.8205659827332991,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601602,channels,clustered,lr,5,0,0.0,0.8436512998361557,[SIM-ID] training-free
+channels_clustered_6_9601602,channels,clustered,opt,5,454,1.3994626000057906,0.8474287092703787,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601603,channels,clustered,lr,1,0,0.0,0.3662707623804421,[SIM-ID] training-free
+channels_clustered_6_9601603,channels,clustered,opt,1,454,1.0587548999901628,0.5945987672773041,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601603,channels,clustered,lr,2,0,0.0,0.7350185370160351,[SIM-ID] training-free
+channels_clustered_6_9601603,channels,clustered,opt,2,382,0.9410815000010189,0.7296519213533684,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601603,channels,clustered,lr,3,0,0.0,0.7833902163782547,[SIM-ID] training-free
+channels_clustered_6_9601603,channels,clustered,opt,3,454,1.7363959999929648,0.7440898282954361,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601603,channels,clustered,lr,4,0,0.0,0.8157317612116576,[SIM-ID] training-free
+channels_clustered_6_9601603,channels,clustered,opt,4,454,1.4403920999902766,0.7478726224498914,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601603,channels,clustered,lr,5,0,0.0,0.8373721077069572,[SIM-ID] training-free
+channels_clustered_6_9601603,channels,clustered,opt,5,454,1.590672699996503,0.770641232091259,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,1,0,0.0,0.5361298585467468,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,1,454,1.0614752999972552,0.6313092729506743,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,2,0,0.0,0.7372486033063245,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,2,454,3.045884200008004,0.6882013527791749,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,3,0,0.0,0.7766465238626371,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,3,454,5.736314900001162,0.7216885116546301,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,4,0,0.0,0.8025239116408326,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,4,454,5.100936500006355,0.7615774841901471,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)
+channels_clustered_6_9601604,channels,clustered,lr,5,0,0.0,0.8236172417852324,[SIM-ID] training-free
+channels_clustered_6_9601604,channels,clustered,opt,5,454,6.291797399986535,0.7985846677603711,[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)

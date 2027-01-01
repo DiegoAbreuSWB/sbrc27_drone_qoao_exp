@@ -1,0 +1,9 @@
+{
+ "note": "All runs before the preregistration used DEVELOPMENT seeds only (split dev = 1: channels 71xxxxxx, offloading 81xxxxxx). No validation seed (split 2: 72xxxxxx / 82xxxxxx) was generated or simulated before freezing.",
+ "runs": [
+  {"what": "test_exp01.py consistency checks", "seeds": "C2 seeds 9200000-9203000 (S0 == long_trajectory and == C2 QUBO sequence), offloading 80000000, 80000001, 81010003 (builder == coupled_instance), dev-range trajectories 71xx0000 / 81xx0000 (penalty exactness, determinism)", "result": "all pass"},
+  {"what": "timing of one full-size (20-window) DEV task per problem", "tasks": ["dev__channels__S2__spread__dev000__71020000", "dev__offloading__S2__off__dev000__81020000"], "observed": "about 14 s per task; channel S2 consecutive drift D 0.05-0.47; offloading S2 drift <= 0.005 (penalty-dominated QUBO)", "design_consequence": "profile sizes increased (runtime only); the offloading cost constants were NOT changed"},
+  {"what": "smoke attempt 1 (profile smoke, 10 windows, DEV k=0 and stand-in k=50)", "result": "crashed: an offloading S6 window with no capacity-feasible state made qaoa_core.metrics.evaluate_distribution fail; results archived in results/smoke_attempt1_discarded, log logs/smoke_attempt1_discarded.log", "design_consequence": "quality reference set qmask = feasible states, or the minimum-overflow states when a window has none (strict feasibility kept for p_feasible); windows without a feasible state are counted and reported"},
+  {"what": "smoke attempt 2 (same profile, final code)", "result": "complete (30 tasks); smoke calibration chose frob (channels) and structural (offloading); TA decisions included full and partial updates; 3 of 20 offloading S6 windows had no capacity-feasible state", "design_consequence": "analysis-only fixes (role mapping of the smoke stand-in set, legend placement, F5 drawn as paired differences); no change to scenarios, policies, budgets, rule or thresholds"}
+ ]
+}

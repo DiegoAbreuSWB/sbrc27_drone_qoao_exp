@@ -1,0 +1,19 @@
+{
+  "job_id": "dbntbbc4148s7391jddg",
+  "backend": "ibm_fez",
+  "profile": "suppressed",
+  "round": 1,
+  "submitted_utc": "2026-11-08T01:51:42.727556+00:00",
+  "options": {
+    "max_execution_time": 120,
+    "dynamical_decoupling": {
+      "enable": true
+    },
+    "twirling": {
+      "enable_gates": true,
+      "enable_measure": false,
+      "num_randomizations": 32,
+      "shots_per_randomization": 64
+    }
+  }
+}

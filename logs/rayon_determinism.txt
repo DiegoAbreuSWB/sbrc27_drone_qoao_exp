@@ -1,0 +1,15 @@
+Compile reproducibility check, 2026-12-14 (Qiskit 2.4.2, Windows 11, 16 logical CPUs).
+Same candidate (snapshot S1, pub 53, preset_o1_s0 = generate_preset_pass_manager(level 1, seed_transpiler 9600000)),
+compiled in 5 fresh processes each, via scratchpad compile_one.py (c3_select.day_state + transpilation_study_v3.candidate_thunks).
+
+Default threading (PYTHONHASHSEED = 0, 0, 1, 2, 3):
+0 preset_o1_s0 6 -0.048022878 4 143 71 144 23 24 22 147
+0 preset_o1_s0 6 -0.047872467 4 144 71 143 23 24 22 147
+1 preset_o1_s0 6 -0.048022878 4 143 71 144 23 24 22 147
+2 preset_o1_s0 6 -0.047872467 4 144 71 143 23 24 22 147
+3 preset_o1_s0 6 -0.048022878 4 143 71 144 23 24 22 147
+-> two layout variants (qubits 143/144 swapped) even with the same PYTHONHASHSEED: not hash randomisation.
+
+RAYON_NUM_THREADS=1, 5 runs:
+None preset_o1_s0 6 -0.048022878 4 143 71 144 23 24 22 147   (x5, identical; equals the study's value)
+-> consistent with non-deterministic tie-breaking in multi-threaded Rust passes. Evidence from one candidate only.

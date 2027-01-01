@@ -1,0 +1,10 @@
+{
+  "frozen_plan_unchanged": true,
+  "planned_shots": 172032,
+  "later_additions": "Offline retrospective 1% quality metric, runtime metadata archival, device availability checks, plotting/timeline and automatic artifact finalization. No instance/angle/shot selection changes.",
+  "workers": {
+    "hardware_watch_session": 88668,
+    "artifact_finalizer_session": 7690
+  },
+  "classical_manuscript_zip_checked": true
+}

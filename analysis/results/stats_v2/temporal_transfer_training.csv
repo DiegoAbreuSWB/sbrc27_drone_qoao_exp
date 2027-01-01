@@ -1,0 +1,11 @@
+ansatz,policy,n_trajectories,mean_trainings,min_trainings,max_trainings,mean_cumulative_training_s,note,type_label
+standard,P0,20,0.0,0,0,0.0,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+standard,always,20,20.0,20,20,13.28042516001733,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+standard,drift20pct,20,4.1,3,7,2.8680374200223016,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+standard,frozen,20,1.0,1,1,0.622036084998399,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+standard,periodic5,20,4.0,4,4,2.6508294599771034,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+warm,P0,20,0.0,0,0,0.0,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+warm,always,20,20.0,20,20,14.880356284923618,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+warm,drift20pct,20,4.1,3,7,3.099101654993137,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+warm,frozen,20,1.0,1,1,0.7225718200032134,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID
+warm,periodic5,20,4.0,4,4,2.8326089349982793,"offline ideal-simulation seconds (exhaustive-energy training, circular); not QPU time",SIM-ID

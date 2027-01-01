@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-11-08T02:31:19.592680+00:00",
+  "devices": [
+    {
+      "backend_name": "ibm_fez",
+      "backend_version": "",
+      "operational": true,
+      "pending_jobs": 20201,
+      "status_msg": "active"
+    },
+    {
+      "backend_name": "ibm_kingston",
+      "backend_version": "",
+      "operational": true,
+      "pending_jobs": 22664,
+      "status_msg": "active"
+    },
+    {
+      "backend_name": "ibm_marrakesh",
+      "backend_version": "",
+      "operational": true,
+      "pending_jobs": 66684,
+      "status_msg": "active"
+    }
+  ]
+}

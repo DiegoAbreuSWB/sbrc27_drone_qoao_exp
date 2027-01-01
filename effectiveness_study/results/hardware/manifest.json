@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-08T21:53:32.273959+00:00",
+  "plan_sha256": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1",
+  "cases": 20,
+  "circuits_per_round": 120,
+  "rounds": 2,
+  "planned_shots": 245760,
+  "minimum_round_gap_s": 600,
+  "selection": "First ten new seeds offloading/8 bits and first five seeds in each of spread/clustered channels/6 links; no selection by algorithm success.",
+  "profile": "DD and both gate/measurement twirling explicitly disabled; randomized circuit ordering independently per round.",
+  "channel_training": "Train on t0, frozen angles transferred to t1; new quantum-trained controls matched to same warm state.",
+  "repetitions": "Two temporal rounds. Calibration change is measured by property snapshots, never assumed.",
+  "source_sha256": "6bd3afabc9aa0c102e370474b88e11aa4e5cfafbd33670b874944113eaa4623d"
+}

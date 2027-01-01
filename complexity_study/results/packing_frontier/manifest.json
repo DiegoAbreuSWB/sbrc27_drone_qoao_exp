@@ -1,0 +1,21 @@
+{
+  "sizes": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "seeds": 3,
+  "milp_time_limit": 5.0,
+  "edges": 4,
+  "slots": 1,
+  "demand_range": [
+    10,
+    100
+  ],
+  "capacity_fractions": [
+    0.35,
+    0.65
+  ],
+  "note": "Fixed-time certification benchmark, not time to first good solution; scipy HiGHS, no quantum jobs."
+}

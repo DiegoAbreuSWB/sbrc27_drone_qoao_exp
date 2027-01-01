@@ -1,0 +1,44 @@
+[
+ {
+  "trend": "TA-QAOA minus SA gap vs n (ext)",
+  "n": 120,
+  "spearman_rho": 0.17100967773800027,
+  "p_value": 0.061833113076105714
+ },
+ {
+  "trend": "TA-QAOA minus SA gap vs rho (full)",
+  "n": 60,
+  "spearman_rho": 0.11019742294153491,
+  "p_value": 0.4019259568734842
+ },
+ {
+  "trend": "TA-QAOA minus SA gap vs ladder level index (rho=1)",
+  "n": 80,
+  "spearman_rho": 0.21628765125082458,
+  "p_value": 0.053984077113162436
+ },
+ {
+  "trend": "decomposition loss (exact D*) vs n (ext)",
+  "n": 120,
+  "spearman_rho": 0.717775271220855,
+  "p_value": 2.843618129742378e-20
+ },
+ {
+  "trend": "selection loss (k=3) vs ladder level index (rho=1)",
+  "n": 80,
+  "spearman_rho": 0.26101551990302474,
+  "p_value": 0.019358932027032896
+ },
+ {
+  "trend": "selection loss (k=3) vs rho (full)",
+  "n": 60,
+  "spearman_rho": 0.26396614084323106,
+  "p_value": 0.041553672405446544
+ },
+ {
+  "trend": "MILP time vs n (ext)",
+  "n": 120,
+  "spearman_rho": 0.8770460156898957,
+  "p_value": 2.242907277737168e-39
+ }
+]

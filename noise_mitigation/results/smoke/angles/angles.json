@@ -1,0 +1,164 @@
+{
+  "lr_slopes": {
+    "channels": {
+      "dgamma": 2.0,
+      "dbeta": 0.4,
+      "heldout_mean_energy_quality": 0.5471166538042074
+    },
+    "offloading": {
+      "dgamma": 1.5,
+      "dbeta": 0.6,
+      "heldout_mean_energy_quality": 0.6527135123378822
+    }
+  },
+  "depths": [
+    1,
+    2
+  ],
+  "rows": [
+    {
+      "instance": "offloading_8_9600800",
+      "problem": "offloading",
+      "family": "offloading",
+      "scheme": "lr",
+      "depth": 1,
+      "gammas": [
+        1.5
+      ],
+      "betas": [
+        -0.6
+      ],
+      "evaluations": 0,
+      "training_s": 0.0,
+      "ideal_energy_quality": 0.4529652402777189,
+      "label": "[SIM-ID] training-free"
+    },
+    {
+      "instance": "offloading_8_9600800",
+      "problem": "offloading",
+      "family": "offloading",
+      "scheme": "opt",
+      "depth": 1,
+      "gammas": [
+        -1.5749744252080446
+      ],
+      "betas": [
+        0.44160339089510936
+      ],
+      "evaluations": 277,
+      "training_s": 1.7928062999999383,
+      "ideal_energy_quality": 0.5136898854670794,
+      "label": "[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)"
+    },
+    {
+      "instance": "offloading_8_9600800",
+      "problem": "offloading",
+      "family": "offloading",
+      "scheme": "lr",
+      "depth": 2,
+      "gammas": [
+        0.75,
+        1.5
+      ],
+      "betas": [
+        -0.6,
+        -0.3
+      ],
+      "evaluations": 0,
+      "training_s": 0.0,
+      "ideal_energy_quality": 0.5145941653826347,
+      "label": "[SIM-ID] training-free"
+    },
+    {
+      "instance": "offloading_8_9600800",
+      "problem": "offloading",
+      "family": "offloading",
+      "scheme": "opt",
+      "depth": 2,
+      "gammas": [
+        1.5838836415240614,
+        1.113711801696249
+      ],
+      "betas": [
+        1.4214923866256726,
+        1.2950694399707123
+      ],
+      "evaluations": 339,
+      "training_s": 2.3110778000118444,
+      "ideal_energy_quality": 0.5411705697626753,
+      "label": "[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)"
+    },
+    {
+      "instance": "channels_clustered_6_9601604",
+      "problem": "channels",
+      "family": "clustered",
+      "scheme": "lr",
+      "depth": 1,
+      "gammas": [
+        2.0
+      ],
+      "betas": [
+        -0.4
+      ],
+      "evaluations": 0,
+      "training_s": 0.0,
+      "ideal_energy_quality": 0.5661821439845657,
+      "label": "[SIM-ID] training-free"
+    },
+    {
+      "instance": "channels_clustered_6_9601604",
+      "problem": "channels",
+      "family": "clustered",
+      "scheme": "opt",
+      "depth": 1,
+      "gammas": [
+        2.924372063431718
+      ],
+      "betas": [
+        -0.37016184706742733
+      ],
+      "evaluations": 454,
+      "training_s": 2.823779400001513,
+      "ideal_energy_quality": 0.6311299670199901,
+      "label": "[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)"
+    },
+    {
+      "instance": "channels_clustered_6_9601604",
+      "problem": "channels",
+      "family": "clustered",
+      "scheme": "lr",
+      "depth": 2,
+      "gammas": [
+        1.0,
+        2.0
+      ],
+      "betas": [
+        -0.4,
+        -0.2
+      ],
+      "evaluations": 0,
+      "training_s": 0.0,
+      "ideal_energy_quality": 0.6024475272586104,
+      "label": "[SIM-ID] training-free"
+    },
+    {
+      "instance": "channels_clustered_6_9601604",
+      "problem": "channels",
+      "family": "clustered",
+      "scheme": "opt",
+      "depth": 2,
+      "gammas": [
+        2.735408118329693,
+        1.0761484112788262
+      ],
+      "betas": [
+        1.2751371624627146,
+        1.4629071067042472
+      ],
+      "evaluations": 454,
+      "training_s": 2.9913625000044703,
+      "ideal_energy_quality": 0.647882058719285,
+      "label": "[SIM-ID-trained] exhaustive-energy optimizer (noise-sensitivity use only)"
+    }
+  ]
+}

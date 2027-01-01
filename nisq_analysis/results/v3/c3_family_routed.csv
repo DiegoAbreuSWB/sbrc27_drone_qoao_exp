@@ -1,0 +1,13 @@
+who,snapshot,problem,frac_routed
+pool_best_simulated,S1,channels,0.875
+pool_best_simulated,S1,offloading,1.0
+pool_best_simulated,S3,channels,0.525
+pool_best_simulated,S3,offloading,1.0
+pool_best_simulated,S5,channels,0.825
+pool_best_simulated,S5,offloading,1.0
+sel_esp,S1,channels,1.0
+sel_esp,S1,offloading,1.0
+sel_esp,S3,channels,0.6
+sel_esp,S3,offloading,1.0
+sel_esp,S5,channels,1.0
+sel_esp,S5,offloading,1.0

@@ -1,0 +1,204 @@
+{
+  "study": "T06 non-circular QAOA training + T15 quantum SOTA baselines (track TA1)",
+  "design": {
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "lr_extra_depths": [
+      5,
+      10,
+      20
+    ],
+    "replicates": 3,
+    "shots": 256,
+    "budget": 120,
+    "starts": 3,
+    "sens_shots": [
+      64,
+      1024
+    ],
+    "sens_depth": 2,
+    "test_seeds_per_geometry": 4,
+    "train_seeds_per_family": 3,
+    "offloading_train_seeds": 4,
+    "rqaoa_nc": 3,
+    "rqaoa_budget": 20,
+    "rqaoa_corr_shots": 1024,
+    "lr_grid_gamma": [
+      0.05,
+      0.070199,
+      0.098558,
+      0.138374,
+      0.194275,
+      0.272759,
+      0.382949,
+      0.537653,
+      0.754856,
+      1.059805,
+      1.487948,
+      2.089053,
+      2.932994,
+      4.117873,
+      5.781422,
+      8.117017,
+      11.396152,
+      16.0
+    ],
+    "lr_grid_beta": [
+      -1.5,
+      -0.922729,
+      -0.567619,
+      -0.349172,
+      -0.214794,
+      -0.132131,
+      -0.081281,
+      -0.05,
+      0.05,
+      0.081281,
+      0.132131,
+      0.214794,
+      0.349172,
+      0.567619,
+      0.922729,
+      1.5
+    ],
+    "lr_shots": 256,
+    "budgets_N": [
+      16,
+      64,
+      256
+    ]
+  },
+  "analysis_plan": {
+    "unit": "instance (mean over training replicates of the stochastic arms)",
+    "test": "two-sided Wilcoxon signed-rank (scipy, zero_method=wilcox); Holm within each family; bootstrap 95% CI of the mean paired difference (10000 resamples, percentile); matched-pairs rank-biserial; wins/ties/losses",
+    "classes": {
+      "offloading": "plan offloading n=8 (10 instances)",
+      "channels": "plan channels n=6 (10) + new channels n=10 (16) + n=12 (16)"
+    },
+    "primary": {
+      "metric": "p_5pct",
+      "refinement": "raw",
+      "depth": 2,
+      "comparisons": [
+        [
+          "SHOT_std",
+          "EXH_std"
+        ],
+        [
+          "SHOT_warm",
+          "EXH_warm"
+        ],
+        [
+          "CVAR10_std",
+          "SHOT_std"
+        ],
+        [
+          "LR_std",
+          "SHOT_std"
+        ],
+        [
+          "TR_std",
+          "SHOT_std"
+        ]
+      ],
+      "family_size": 10,
+      "non_inferiority": "SHOT_x is declared non-inferior to EXH_x if the bootstrap CI lower bound of mean(SHOT-EXH) > -0.2*mean(EXH) (20% relative margin), reported regardless of p"
+    },
+    "secondary": {
+      "S1_controls": "SHOT_std vs U0 and SHOT_warm vs W0, p in {1,2,3}, raw and local, metric p_5pct",
+      "S2_other_depths": "the 5 primary comparisons at p=1 and p=3 (p_5pct raw)",
+      "S3_other_metrics": "the 5 primary comparisons at p=2 with p_opt, approx_ratio_feasible, bestof64_p_5pct (raw) and p_5pct after local refinement",
+      "S4_optimizers_budgets": "p=2 p_5pct raw: SPSA_std vs SHOT_std, CVAR25_std vs SHOT_std, CVAR10_std vs CVAR25_std, SHOT_std_s64 vs SHOT_std, SHOT_std_s1024 vs SHOT_std, TR_warm vs SHOT_warm, LR_std vs EXH_std, TR_std vs EXH_std",
+      "S5_rqaoa": "channels only: final gap% of RQAOA_shot vs RQAOA_exh; RQAOA_shot gap% vs SHOT_std p=1 bestof256_expected_gap_pct (raw); RQAOA_shot gap% vs U0 bestof256_expected_gap_pct",
+      "S6_lr_depth (exploratory)": "LR_std p in {5,10,20} vs LR_std p=3 and vs SHOT_std p=3, p_5pct raw"
+    },
+    "hypotheses": {
+      "H1": "[HIP] shot-trained standard QAOA loses some p_5pct relative to the circular exhaustive-trained reference with the same starts/budget; direction expected SHOT <= EXH, magnitude unknown",
+      "H2": "[HIP] same for warm-start QAOA",
+      "H3": "[HIP] CVaR(alpha=0.1) training increases p_5pct over mean-objective training (Barkoutsos 2020)",
+      "H4": "[HIP] training-free LR-QAOA (slopes from training instances) is comparable to per-instance shot training at p<=3; no direction pre-specified",
+      "H5": "[HIP] median-angle transfer from training instances is comparable to per-instance shot training; direction expected TR <= SHOT",
+      "H6": "[HIP, prior evidence AP/A1-A2] QAOA beats its p=0 control on raw metrics but not after the common local refinement",
+      "H7": "[HIP] at n<=12 the training shot budget (30720 shots) alone is enough for uniform sampling to contain the optimum with high probability; reported as a structural caveat"
+    },
+    "metrics": [
+      "p_opt",
+      "p_5pct",
+      "p_feasible",
+      "approx_ratio",
+      "approx_ratio_feasible",
+      "expected_gap_feasible_pct",
+      "bestofN_{p_opt,p_5pct,p_feasible,expected_gap_pct} N in {16,64,256}",
+      "all of the above after model.local_refinement_map",
+      "training evaluations, shots (this depth and cumulative), training wall time, best cost seen in training shots"
+    ],
+    "labels": "[SIM-ID] for every number; EXH_* and PLAN_* and RQAOA_exh are CIRCULAR references"
+  },
+  "arms": {
+    "U0": "uniform |+>^n, p=0 control",
+    "W0": "warm product state, p=0 control (eps=0.1)",
+    "EXH_std": "CIRCULAR reference: COBYLA on exact expectation, same starts/budget as SHOT_std",
+    "EXH_warm": "CIRCULAR reference for warm-start QAOA",
+    "PLAN_std": "CIRCULAR old reference: angles frozen in hardware/plan.json (p=1,2; plan instances only)",
+    "PLAN_warm": "CIRCULAR old reference (warm) from hardware/plan.json",
+    "SHOT_std": "standard QAOA, COBYLA, sample-mean objective, 256 shots/eval, 120 evals per depth",
+    "SPSA_std": "standard QAOA, SPSA (calibrated), sample-mean objective, same budget",
+    "SHOT_warm": "warm-start QAOA (Egger, eps=0.1, rotated mixer), COBYLA, sample mean",
+    "CVAR10_std": "CVaR-QAOA alpha=0.10, COBYLA",
+    "CVAR25_std": "CVaR-QAOA alpha=0.25, COBYLA",
+    "SHOT_std_s64": "SHOT_std with 64 shots/eval (p=2 only)",
+    "SHOT_std_s1024": "SHOT_std with 1024 shots/eval",
+    "LR_std": "LR-QAOA, training-free; (Delta_gamma, Delta_beta) per family and p from training instances",
+    "TR_std": "median canonicalized SHOT_std angles of the family training instances",
+    "TR_warm": "median canonicalized SHOT_warm angles of the family training instances",
+    "RQAOA_shot": "RQAOA, p=1, shot-trained (20 evals x 256 shots per step) + 1024-shot correlations, n_c=3",
+    "RQAOA_exh": "CIRCULAR RQAOA reference: exact p=1 expectation training + exact correlations, n_c=3"
+  },
+  "instances": {
+    "test_plan": "all 20 instances of effectiveness_study/results/hardware/plan.json",
+    "test_new_channels": "n in {10,12} x 4 geometries x seeds 9810000+1000*g+10*n+k, k=0..3",
+    "training_channels": "n=6 (spread, clustered), n=10/12 (4 geometries), seeds 9820000+1000*g+10*n+k, k=0..2",
+    "training_offloading": "coupled_v2 n=8 seeds 9830800..9830803",
+    "excluded": "no IJNM material (no article_model instances, no tiny/small/medium/larger batteries, no Drones/data)"
+  },
+  "seeds": "numpy SeedSequence([981, purpose, problem_code, instance_seed, replicate, depth, arm/mixer code]); no hash()",
+  "starting_points": "p=1: [ramp(0.5,-0.5), random, random]; p>=2: [INTERP(own p-1), ramp, random]; random gamma~U(0,2pi), beta~U(-pi/2,pi/2); shared by all arms of the same mixer, instance, replicate and depth",
+  "budget": "120 circuit evaluations per depth (3 starts x 39 + 3 fresh selection re-evaluations), 256 shots/evaluation = 30720 shots per depth; cumulative cost reported",
+  "simulation": "[SIM-ID] exact statevector (qaoa_core.sim), metrics on exact output distributions",
+  "created_utc": "2026-12-13T22:58:14.916581+00:00",
+  "amendments": [
+    {
+      "utc": "2026-12-13T23:02:38.551813+00:00",
+      "reason": "Before the full run, after the smoke run: (1) code-only fix, analysis module renamed analyze.py -> qb_analyze.py to avoid an import clash with uav_channel_reconfiguration/analyze.py (no plan change); (2) design check on TRAINING instances only (no test instance evaluated) showed the LR-QAOA score optimum at the upper Delta_gamma boundary (8.0) for ch_clustered_n12 at p>=3; the Delta_gamma grid is extended to 18 log-spaced points in [0.05, 16]. Smoke-run outcomes on test instances were inspected only for pipeline errors and timing.",
+      "changed_sections": [
+        "design"
+      ],
+      "previous_plan_sha256": "8de9ce7ad5734dfbeeece2ae678bd820bdcb6f1a05f4f53d51ee9bf520c188dd"
+    }
+  ],
+  "code_sha256": {
+    "experiments/quantum_baselines/run_baselines.py": "be23d2763b14a3d1c12d20baddb56b9bd74e7e958a9495098719e3527515a1f3",
+    "qaoa_core/__init__.py": "a2f6f27f1c82da0de1c91df980e384d549c8e94546eb90924b1519a51e18aaf9",
+    "qaoa_core/backend.py": "6e47141aeb03b74c8ce19b44fd242a3e204594e0f66d3faa2c9c764d23570501",
+    "qaoa_core/legacy.py": "8ee6ee8089ad8621f85dc327407caa2c934941218adb6914b246d6bd6b7ff882",
+    "qaoa_core/metrics.py": "7add7e9ef82319d46afc9961b803cf0a5639064eb6f50e49d57d16f126fb0b65",
+    "qaoa_core/problem.py": "de34890b5f9b7d59788b707431a1b4fe4f4236018843b5c5d7de9cb3781219d7",
+    "qaoa_core/provenance.py": "ea5ac443c04fe92f48025eee170f8e3f91b97a1e22ab8f6502612f1b62d3bad4",
+    "qaoa_core/reference.py": "8b06f14c8a80346118db26db89ae1d7f6dc39ba226b6b18e70ecf29cfdac8635",
+    "qaoa_core/sim.py": "bea65964a476260b386793663f48a806b78d7bdc1f96b439016ea9768b47156f",
+    "qaoa_core/stats.py": "0987b5fc030a9bdfb485588bd70fb0196ce46c0f577ae4b843a07e3cc401ca87",
+    "qaoa_core/train.py": "960d682d4fd3b8de47ef8b562418b8a98dafba5ae0bb51b633be9a481bb92c4f",
+    "qaoa_core/variants.py": "281e40e301fa08b91d09c123d5c6b36e6037ac5d91bce0907eba3da9945d8ce0",
+    "uav_channel_reconfiguration/model.py": "6747887052a797a8bee68a6694e8136a5957b06e7b1114e51262be30afcf31e4",
+    "uav_channel_reconfiguration/algorithms.py": "678aa79ed7f62e482113422c2ec0326abb45e47abecc8084fada2f6cc0e59e9b",
+    "effectiveness_study/hardware.py": "578c1077af728fa35141ae7f5159f8e486f216ee657c549212d06ce67f0f702a",
+    "effectiveness_study/campaign.py": "19f2a6d4759b5031dc2d99a4f8e583a34e27e1a7c9b40a1b21f3070c661d6ca4",
+    "complexity_study/models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+    "complexity_study/simulate_coupled.py": "e860533be49f9584cc68679b4a605ca7cf85aa59b3273743d3d20f503480c54b",
+    "effectiveness_study/results/hardware/plan.json": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1",
+    "effectiveness_study/results/hardware/cases.json": "b606fe783d5260aa2dce4300fa98ea77d760b70c3434449acb201cb01cc96b98"
+  }
+}

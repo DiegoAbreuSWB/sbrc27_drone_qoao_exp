@@ -1,0 +1,201 @@
+{
+  "case": {
+    "id": "joint_high_32_7103200",
+    "family": "joint",
+    "n": 32,
+    "seed": 7103200,
+    "level": "high"
+  },
+  "solver": "HiGHS",
+  "metadata": {
+    "status": "kOptimal",
+    "nodes": 1,
+    "runtime_s": 0.1351605000672862
+  },
+  "events": [
+    {
+      "time_s": 0.0006244000978767872,
+      "cost": null,
+      "bound": 357.0,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.0029037001077085733,
+      "cost": 1917.5,
+      "bound": 357.0,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.05650440009776503,
+      "cost": 1775.0,
+      "bound": 1521.25,
+      "label": "highs_callback"
+    },
+    {
+      "time_s": 0.06224210001528263,
+      "cost": 1775.0,
+      "bound": 1536.25,
+      "label": "highs_bound"
+    },
+    {
+      "time_s": 0.06608630006667227,
+      "cost": 1775.0,
+      "bound": 1546.375,
+      "label": "highs_bound"
+    },
+    {
+      "time_s": 0.0727961000520736,
+      "cost": 1775.0,
+      "bound": 1560.5,
+      "label": "highs_bound"
+    },
+    {
+      "time_s": 0.07517140009440482,
+      "cost": 1775.0,
+      "bound": 1565.5,
+      "label": "highs_bound"
+    },
+    {
+      "time_s": 0.08061120007187128,
+      "cost": 1775.0,
+      "bound": 1568.0,
+      "label": "highs_bound"
+    },
+    {
+      "time_s": 0.13271150004584342,
+      "cost": 1568.0,
+      "bound": 1568.0,
+      "label": "highs_callback"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_1",
+      2
+    ],
+    "1": [
+      "local",
+      0
+    ],
+    "2": [
+      "local",
+      2
+    ],
+    "3": [
+      "edge_0",
+      0
+    ],
+    "4": [
+      "local",
+      1
+    ],
+    "5": [
+      "local",
+      3
+    ],
+    "6": [
+      "edge_1",
+      1
+    ],
+    "7": [
+      "local",
+      0
+    ],
+    "8": [
+      "local",
+      2
+    ],
+    "9": [
+      "edge_1",
+      2
+    ],
+    "10": [
+      "local",
+      0
+    ],
+    "11": [
+      "local",
+      1
+    ],
+    "12": [
+      "edge_0",
+      4
+    ],
+    "13": [
+      "edge_0",
+      4
+    ],
+    "14": [
+      "cloud",
+      1
+    ],
+    "15": [
+      "edge_1",
+      0
+    ],
+    "16": [
+      "edge_1",
+      3
+    ],
+    "17": [
+      "local",
+      2
+    ],
+    "18": [
+      "edge_0",
+      2
+    ],
+    "19": [
+      "edge_1",
+      1
+    ],
+    "20": [
+      "local",
+      2
+    ],
+    "21": [
+      "edge_0",
+      3
+    ],
+    "22": [
+      "local",
+      0
+    ],
+    "23": [
+      "edge_0",
+      2
+    ],
+    "24": [
+      "edge_1",
+      4
+    ],
+    "25": [
+      "local",
+      1
+    ],
+    "26": [
+      "local",
+      2
+    ],
+    "27": [
+      "cloud",
+      0
+    ],
+    "28": [
+      "edge_0",
+      5
+    ],
+    "29": [
+      "local",
+      0
+    ],
+    "30": [
+      "cloud",
+      0
+    ],
+    "31": [
+      "local",
+      3
+    ]
+  }
+}

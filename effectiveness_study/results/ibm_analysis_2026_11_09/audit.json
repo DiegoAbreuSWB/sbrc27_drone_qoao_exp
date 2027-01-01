@@ -1,0 +1,25 @@
+{
+  "generated_utc": "2026-11-09T16:41:00.154644+00:00",
+  "circuits": 120,
+  "physical_shots": 122880,
+  "instances": 20,
+  "rounds": 1,
+  "ordered_shots_match_counts": true,
+  "plan_sha256": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1",
+  "runtime": {
+    "submitted_utc": "2026-11-08T21:56:26.468499Z",
+    "running_utc": "2026-11-09T10:36:56.057456Z",
+    "finished_utc": "2026-11-09T10:37:38.524625Z",
+    "finished_sao_paulo": "09/11/2026 07:37:38",
+    "queue_hours": 12.674885821388889,
+    "execution_wall_s": 42.467169,
+    "qpu_usage_s": 35
+  },
+  "article_unchanged": true,
+  "round2_submitted": false,
+  "interpretation": "Four blocks of 256 per circuit, ten paired instances per scenario; no population guarantee. Secondary metrics exploratory.",
+  "article_integrity_checks": {
+    "pdf": true,
+    "all_sources": true
+  }
+}

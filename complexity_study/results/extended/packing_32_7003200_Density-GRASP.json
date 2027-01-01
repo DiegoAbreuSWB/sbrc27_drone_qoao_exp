@@ -1,0 +1,207 @@
+{
+  "case": {
+    "id": "packing_32_7003200",
+    "family": "packing",
+    "n": 32,
+    "seed": 7003200,
+    "ratio": 0.65
+  },
+  "solver": "Density-GRASP",
+  "metadata": {
+    "status": "HEURISTIC_BUDGET",
+    "restarts": 100,
+    "runtime_s": 3.140763200004585
+  },
+  "events": [
+    {
+      "time_s": 0.00020469992887228727,
+      "cost": null,
+      "bound": 4089.4,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.002629399998113513,
+      "cost": 4823.2,
+      "bound": 4089.4,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.06328929995652288,
+      "cost": 4823.2,
+      "bound": 4725.323098591548,
+      "label": "lp_lower_bound"
+    },
+    {
+      "time_s": 0.06586099998094141,
+      "cost": 4807.6,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.06739099998958409,
+      "cost": 4806.0,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.07091409992426634,
+      "cost": 4786.6,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.074512799968943,
+      "cost": 4781.4,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.08269730000756681,
+      "cost": 4774.4,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.4894444999517873,
+      "cost": 4767.6,
+      "bound": 4725.323098591548,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 1.5285995999583974,
+      "cost": 4759.8,
+      "bound": 4725.323098591548,
+      "label": "profitable_eviction"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_2",
+      0
+    ],
+    "1": [
+      "cloud",
+      0
+    ],
+    "2": [
+      "edge_2",
+      0
+    ],
+    "3": [
+      "edge_3",
+      0
+    ],
+    "4": [
+      "cloud",
+      0
+    ],
+    "5": [
+      "cloud",
+      0
+    ],
+    "6": [
+      "edge_2",
+      0
+    ],
+    "7": [
+      "cloud",
+      0
+    ],
+    "8": [
+      "edge_0",
+      0
+    ],
+    "9": [
+      "edge_1",
+      0
+    ],
+    "10": [
+      "edge_3",
+      0
+    ],
+    "11": [
+      "edge_0",
+      0
+    ],
+    "12": [
+      "cloud",
+      0
+    ],
+    "13": [
+      "edge_3",
+      0
+    ],
+    "14": [
+      "edge_0",
+      0
+    ],
+    "15": [
+      "edge_2",
+      0
+    ],
+    "16": [
+      "edge_1",
+      0
+    ],
+    "17": [
+      "edge_3",
+      0
+    ],
+    "18": [
+      "edge_2",
+      0
+    ],
+    "19": [
+      "edge_1",
+      0
+    ],
+    "20": [
+      "edge_1",
+      0
+    ],
+    "21": [
+      "cloud",
+      0
+    ],
+    "22": [
+      "edge_2",
+      0
+    ],
+    "23": [
+      "cloud",
+      0
+    ],
+    "24": [
+      "edge_3",
+      0
+    ],
+    "25": [
+      "edge_1",
+      0
+    ],
+    "26": [
+      "edge_1",
+      0
+    ],
+    "27": [
+      "edge_0",
+      0
+    ],
+    "28": [
+      "cloud",
+      0
+    ],
+    "29": [
+      "edge_0",
+      0
+    ],
+    "30": [
+      "edge_0",
+      0
+    ],
+    "31": [
+      "cloud",
+      0
+    ]
+  }
+}

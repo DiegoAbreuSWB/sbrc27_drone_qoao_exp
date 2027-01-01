@@ -1,0 +1,42 @@
+{
+  "shots": 2048,
+  "families": [
+    "spread",
+    "clustered",
+    "corridor",
+    "crossing"
+  ],
+  "sizes": [
+    6,
+    8
+  ],
+  "seed_offsets": [
+    0
+  ],
+  "snapshot": 1,
+  "ansatzes": [
+    "standard",
+    "warm"
+  ],
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "routing": "Physical prefix 0..n-1, calibrated native subtarget for fake profiles; same subtarget for parametric/ideal (FakeFez).",
+  "fake_skip": "FakeJakarta has 7 qubits: 8-qubit rows are explicitly skipped.",
+  "parametric": {
+    "low": {
+      "1q": 0.0005,
+      "2q": 0.005,
+      "readout": 0.01
+    },
+    "high": {
+      "1q": 0.002,
+      "2q": 0.02,
+      "readout": 0.03
+    }
+  },
+  "sampling_controls": true,
+  "note": "Local Aer density-matrix simulation; fake snapshots are not current hardware and do not model every physical error."
+}

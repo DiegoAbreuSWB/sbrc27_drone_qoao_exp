@@ -1,0 +1,44 @@
+qiskit_runtime_service._discover_account:WARNING:2026-12-14 10:09:26,498: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service.__init__:WARNING:2026-12-14 10:09:32,150: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService().
+qiskit_runtime_service.backends:WARNING:2026-12-14 10:09:32,150: Using instance: open-instance, plan: open
+[1/40] plan index 1: 2.7s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[2/40] plan index 2: 2.8s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[3/40] plan index 4: 2.6s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[4/40] plan index 5: 2.9s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[5/40] plan index 7: 3.7s C=preset_o3_s5 D=frac_o3_s4 E=frac_o3_s0
+[6/40] plan index 8: 4.5s C=preset_o2_s0 D=frac_o3_s3 E=frac_o3_s0
+[7/40] plan index 10: 4.2s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[8/40] plan index 11: 4.5s C=preset_o2_s0 D=frac_o3_s3 E=frac_o3_s0
+[9/40] plan index 13: 3.1s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[10/40] plan index 14: 4.2s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[11/40] plan index 16: 3.2s C=preset_o2_s0 D=frac_o3_s1 E=frac_o3_s0
+[12/40] plan index 17: 4.3s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[13/40] plan index 19: 4.0s C=preset_o3_s3 D=frac_o3_s2 E=swapnet_frac_merged_line0
+[14/40] plan index 20: 5.4s C=preset_o3_s0 D=frac_o3_s1 E=frac_o3_s1
+[15/40] plan index 22: 4.0s C=preset_o3_s3 D=frac_o3_s2 E=swapnet_frac_merged_line0
+[16/40] plan index 23: 5.7s C=preset_o3_s0 D=frac_o3_s1 E=frac_o3_s1
+[17/40] plan index 25: 3.9s C=preset_o1_s3 D=frac_o3_s0 E=frac_o3_s0
+[18/40] plan index 26: 4.0s C=preset_o1_s0 D=frac_o3_s0 E=frac_o3_s0
+[19/40] plan index 28: 3.2s C=preset_o2_s0 D=frac_o3_s0 E=frac_o3_s0
+[20/40] plan index 29: 3.8s C=preset_o1_s0 D=frac_o3_s0 E=frac_o3_s0
+[21/40] plan index 91: 4.5s C=swapnet_cz_line0 D=frac_o3_s1 E=swapnet_frac_merged_line0
+[22/40] plan index 92: 6.5s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[23/40] plan index 94: 4.2s C=swapnet_cz_line0 D=frac_o3_s3 E=swapnet_frac_merged_line0
+[24/40] plan index 95: 6.6s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[25/40] plan index 97: 4.2s C=swapnet_cz_line0 D=frac_o3_s1 E=swapnet_frac_merged_line0
+[26/40] plan index 98: 6.6s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[27/40] plan index 100: 4.4s C=swapnet_cz_line0 D=frac_o3_s3 E=swapnet_frac_merged_line0
+[28/40] plan index 101: 6.6s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[29/40] plan index 103: 4.4s C=swapnet_cz_line0 D=frac_o3_s1 E=swapnet_frac_merged_line0
+[30/40] plan index 104: 7.2s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[31/40] plan index 106: 5.0s C=swapnet_cz_line0 D=frac_o3_s3 E=swapnet_frac_merged_line0
+[32/40] plan index 107: 7.5s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[33/40] plan index 109: 4.8s C=swapnet_cz_line0 D=frac_o3_s1 E=swapnet_frac_merged_line0
+[34/40] plan index 110: 7.1s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[35/40] plan index 112: 4.8s C=swapnet_cz_line0 D=frac_o3_s3 E=swapnet_frac_merged_line0
+[36/40] plan index 113: 6.7s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[37/40] plan index 115: 4.4s C=swapnet_cz_line0 D=frac_o3_s1 E=swapnet_frac_merged_line0
+[38/40] plan index 116: 6.4s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+[39/40] plan index 118: 4.4s C=swapnet_cz_line0 D=frac_o3_s3 E=swapnet_frac_merged_line0
+[40/40] plan index 119: 6.4s C=swapnet_cz_line0 D=swapnet_frac_merged_line0 E=swapnet_frac_merged_line0
+D2: 196 unique circuits (124 arm entries shared) + 10 REM; ISA violations on live target: 0; QPU ~68.8 s (89.5 s with margin)

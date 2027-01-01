@@ -1,0 +1,405 @@
+{
+  "case": {
+    "id": "packing_32_7003201",
+    "family": "packing",
+    "n": 32,
+    "seed": 7003201,
+    "ratio": 0.65
+  },
+  "solver": "CP-SAT",
+  "metadata": {
+    "status": "OPTIMAL",
+    "nodes": 6357,
+    "runtime_s": 2.8662717998959124
+  },
+  "events": [
+    {
+      "time_s": 0.0002044999273493886,
+      "cost": null,
+      "bound": 4107.4,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.0037164000095799565,
+      "cost": 4855.4,
+      "bound": 4107.4,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.07254789990838617,
+      "cost": 4855.4,
+      "bound": 4729.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.08613469998817891,
+      "cost": 4854.2,
+      "bound": 4729.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.09152609994634986,
+      "cost": 4854.2,
+      "bound": 4730.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.11845199996605515,
+      "cost": 4810.0,
+      "bound": 4730.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.12326399993617088,
+      "cost": 4810.0,
+      "bound": 4731.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.13850259990431368,
+      "cost": 4810.0,
+      "bound": 4738.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.21808939997572452,
+      "cost": 4810.0,
+      "bound": 4739.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.27839489991310984,
+      "cost": 4810.0,
+      "bound": 4740.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.30844559997785836,
+      "cost": 4804.8,
+      "bound": 4740.2,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.3126859999028966,
+      "cost": 4804.8,
+      "bound": 4740.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.32675949996337295,
+      "cost": 4804.8,
+      "bound": 4742.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.3355016999412328,
+      "cost": 4804.8,
+      "bound": 4742.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.3490832999814302,
+      "cost": 4804.8,
+      "bound": 4743.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.35860649996902794,
+      "cost": 4804.8,
+      "bound": 4744.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.37157859990838915,
+      "cost": 4804.8,
+      "bound": 4744.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.3993280999129638,
+      "cost": 4799.4,
+      "bound": 4744.8,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.40330159990116954,
+      "cost": 4799.4,
+      "bound": 4745.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.41856819996610284,
+      "cost": 4799.4,
+      "bound": 4745.4,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.49493669997900724,
+      "cost": 4777.0,
+      "bound": 4745.4,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.5018344999989495,
+      "cost": 4777.0,
+      "bound": 4745.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.6036345999455079,
+      "cost": 4770.2,
+      "bound": 4745.6,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.6238226999994367,
+      "cost": 4770.2,
+      "bound": 4747.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.6551891999552026,
+      "cost": 4767.2,
+      "bound": 4747.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.6589402999961749,
+      "cost": 4767.2,
+      "bound": 4747.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.6725402999436483,
+      "cost": 4767.2,
+      "bound": 4747.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.6958302999846637,
+      "cost": 4763.0,
+      "bound": 4747.6,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.7126484999898821,
+      "cost": 4763.0,
+      "bound": 4747.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.7758047999814153,
+      "cost": 4761.4,
+      "bound": 4747.8,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.7997427999507636,
+      "cost": 4761.4,
+      "bound": 4748.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.9277349999174476,
+      "cost": 4760.0,
+      "bound": 4748.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.096751399920322,
+      "cost": 4758.4,
+      "bound": 4748.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 1.1147979999659583,
+      "cost": 4758.4,
+      "bound": 4748.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 1.1864147000014782,
+      "cost": 4757.0,
+      "bound": 4748.2,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 2.6643796999705955,
+      "cost": 4757.0,
+      "bound": 4750.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.67845689994283,
+      "cost": 4757.0,
+      "bound": 4750.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.7449507999699563,
+      "cost": 4757.0,
+      "bound": 4752.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.7579248999245465,
+      "cost": 4757.0,
+      "bound": 4752.8,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.807501000002958,
+      "cost": 4757.0,
+      "bound": 4754.2,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.8197163000004366,
+      "cost": 4757.0,
+      "bound": 4755.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.854025499895215,
+      "cost": 4757.0,
+      "bound": 4755.6,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 2.866208999999799,
+      "cost": 4757.0,
+      "bound": 4757.0,
+      "label": "cp_final"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_0",
+      0
+    ],
+    "1": [
+      "cloud",
+      0
+    ],
+    "2": [
+      "edge_2",
+      0
+    ],
+    "3": [
+      "cloud",
+      0
+    ],
+    "4": [
+      "edge_0",
+      0
+    ],
+    "5": [
+      "edge_3",
+      0
+    ],
+    "6": [
+      "edge_2",
+      0
+    ],
+    "7": [
+      "edge_1",
+      0
+    ],
+    "8": [
+      "cloud",
+      0
+    ],
+    "9": [
+      "edge_3",
+      0
+    ],
+    "10": [
+      "edge_3",
+      0
+    ],
+    "11": [
+      "edge_2",
+      0
+    ],
+    "12": [
+      "edge_1",
+      0
+    ],
+    "13": [
+      "cloud",
+      0
+    ],
+    "14": [
+      "edge_0",
+      0
+    ],
+    "15": [
+      "edge_1",
+      0
+    ],
+    "16": [
+      "edge_2",
+      0
+    ],
+    "17": [
+      "edge_0",
+      0
+    ],
+    "18": [
+      "edge_3",
+      0
+    ],
+    "19": [
+      "edge_0",
+      0
+    ],
+    "20": [
+      "cloud",
+      0
+    ],
+    "21": [
+      "cloud",
+      0
+    ],
+    "22": [
+      "edge_3",
+      0
+    ],
+    "23": [
+      "edge_1",
+      0
+    ],
+    "24": [
+      "edge_1",
+      0
+    ],
+    "25": [
+      "edge_2",
+      0
+    ],
+    "26": [
+      "edge_0",
+      0
+    ],
+    "27": [
+      "edge_1",
+      0
+    ],
+    "28": [
+      "cloud",
+      0
+    ],
+    "29": [
+      "edge_3",
+      0
+    ],
+    "30": [
+      "edge_1",
+      0
+    ],
+    "31": [
+      "edge_3",
+      0
+    ]
+  }
+}

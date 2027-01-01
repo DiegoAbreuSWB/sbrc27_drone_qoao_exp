@@ -1,0 +1,43 @@
+{
+  "script": "noise_calibration.py",
+  "script_sha256": "89c19080339911a3721458c9406d65fc9d3ce32337f57ff5cfa1c0db39cd9954",
+  "module_sha256": {
+    "common.py": "93e9f36565dd803e10dc7e446541894e3d918cae9df436e7d6326c9231467c77",
+    "error_maps.py": "c8be6e975b2c4b07325ce0b9192e171c78202111ae98b18fa4ec963f430fd06a",
+    "fetch_calibration_history.py": "3dd207b97eee6813c38d413cf6f276ad97534215b3793e96eda268c27c2e02d5",
+    "maps.py": "d4a6836df7b0295ac81a7191fee7aa6cb290c7e7e9180da6f54dd1bd7207ef34",
+    "noise_calibration.py": "89c19080339911a3721458c9406d65fc9d3ce32337f57ff5cfa1c0db39cd9954",
+    "readout_mitigation.py": "f8d22bedae8d653916240ba18e45723b8bad9aa40d44aec0789d4f590344ac9f",
+    "resource_scaling.py": "0ca49825102dd93446403feafe783c098aa2db51944d050456afc13c3b36397f",
+    "summarize.py": "813cabb858904d4be984354090f16d195d96954cc2cbd114ebeac5ba80396545",
+    "swapnet.py": "89cde09b471d463ef43481fb15c07411181939b779eae132ac0a9a4f3452bdb3",
+    "transpilation_study.py": "a27336a79a7e5942c3209ff3a724d2ea5703eedd68bc5baab243dde5c23abb29"
+  },
+  "args": {
+    "smoke": true,
+    "workers": 4,
+    "maxfev": 36
+  },
+  "seeds": {
+    "split_seed": 20261214,
+    "floor_tv_seed": "pub"
+  },
+  "packages": {
+    "python": "3.12.14",
+    "qiskit": "2.4.2",
+    "qiskit_aer": "0.17.2",
+    "qiskit_ibm_runtime": "0.47.0",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "pandas": "3.1.1"
+  },
+  "started_utc": "2026-12-13T22:56:45.090343+00:00",
+  "finished_utc": "2026-12-13T23:00:34.881552+00:00",
+  "host_cpu_count": 16,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hardware_inputs": [
+    "effectiveness_study/results/hardware/round1/counts_###.json",
+    "effectiveness_study/results/hardware/round1/circuits.qpy"
+  ],
+  "plan_sha256": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1"
+}

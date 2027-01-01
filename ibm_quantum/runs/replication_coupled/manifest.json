@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-08T01:50:21.596160+00:00",
+  "config": {
+    "api_key_file": "C:/Users/diego/Desktop/apikey.json",
+    "instance": "",
+    "backend": "ibm_fez",
+    "qubits": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "instances_per_size": 1,
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "shots": 2048,
+    "repetitions": 1,
+    "optimizer_starts": 3,
+    "optimizer_maxiter": 200,
+    "seed": 20261107,
+    "max_execution_time": 120,
+    "dynamical_decoupling": false,
+    "gate_twirling": false
+  },
+  "rounds": 2,
+  "profiles": {
+    "basic": {
+      "dd": false,
+      "twirling": false
+    },
+    "suppressed": {
+      "dd": true,
+      "twirling": true
+    }
+  },
+  "minimum_round_gap_seconds": 600,
+  "circuits_per_job": 21,
+  "jobs": 4,
+  "planned_shots": 172032,
+  "plan_sha256": "398eeabbfe115019ece47ec08b6a1031ec79c47c2e70c6171e2fb023faec223d",
+  "versions": {
+    "qiskit": "2.4.2",
+    "qiskit-ibm-runtime": "0.47.0",
+    "numpy": "2.5.0"
+  },
+  "source_sha256": {
+    "C:\\Users\\diego\\Desktop\\PROJETOS DE DESENVOLVIMENTO\\Drones\\ibm_quantum\\campaign.py": "745667c149256fd000e927f7b966679509e263b5853aed0be84f9703ce43d8f3",
+    "C:\\Users\\diego\\Desktop\\PROJETOS DE DESENVOLVIMENTO\\Drones\\ibm_quantum\\run_ibm.py": "652d98f073edcc0a5765e2baab21d35edd4df5542ab45b88777ce3cbde90ab30",
+    "C:\\Users\\diego\\Desktop\\PROJETOS DE DESENVOLVIMENTO\\Drones\\complexity_study\\models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0"
+  },
+  "selection": "All original 12 circuits plus all 3 exported 8-bit coupled v2 instances at p=1/2/3. No selection by QAOA performance.",
+  "ordering": "Same shuffled circuit list in every job; profile order basic/suppressed in round 1, reversed in round 2.",
+  "scope": "Frozen simulator-trained angles; no optimization on QPU; same backend, layout, shots and angles across profiles."
+}

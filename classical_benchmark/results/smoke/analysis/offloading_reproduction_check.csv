@@ -1,0 +1,7 @@
+arm,instances,identical
+Uniform,2,2
+Warm P0,2,2
+Uniform + local,2,2
+Warm P0 + local,2,2
+Exact block,2,2
+Local block,2,2

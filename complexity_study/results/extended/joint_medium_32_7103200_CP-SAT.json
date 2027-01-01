@@ -1,0 +1,249 @@
+{
+  "case": {
+    "id": "joint_medium_32_7103200",
+    "family": "joint",
+    "n": 32,
+    "seed": 7103200,
+    "level": "medium"
+  },
+  "solver": "CP-SAT",
+  "metadata": {
+    "status": "OPTIMAL",
+    "nodes": 1425,
+    "runtime_s": 0.2816683000419289
+  },
+  "events": [
+    {
+      "time_s": 0.0006625000387430191,
+      "cost": null,
+      "bound": 357.0,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.002659000107087195,
+      "cost": 1101.5,
+      "bound": 357.0,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.18621840002015233,
+      "cost": 1101.5,
+      "bound": 641.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.20306130009703338,
+      "cost": 1096.5,
+      "bound": 641.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.20561290008481592,
+      "cost": 1096.5,
+      "bound": 660.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.2197483000345528,
+      "cost": 986.5,
+      "bound": 660.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.22122480010148138,
+      "cost": 986.5,
+      "bound": 677.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.23176570003852248,
+      "cost": 982.0,
+      "bound": 677.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.24511110002640635,
+      "cost": 898.0,
+      "bound": 677.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.25182350003160536,
+      "cost": 888.5,
+      "bound": 677.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.25928090000525117,
+      "cost": 881.5,
+      "bound": 677.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.26541230001021177,
+      "cost": 878.5,
+      "bound": 677.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.27142940007615834,
+      "cost": 878.5,
+      "bound": 756.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.27245030004996806,
+      "cost": 878.5,
+      "bound": 760.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.27650560007896274,
+      "cost": 871.5,
+      "bound": 760.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.2778797000646591,
+      "cost": 871.5,
+      "bound": 859.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.28163810004480183,
+      "cost": 871.5,
+      "bound": 871.5,
+      "label": "cp_final"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_1",
+      3
+    ],
+    "1": [
+      "local",
+      0
+    ],
+    "2": [
+      "local",
+      2
+    ],
+    "3": [
+      "edge_1",
+      0
+    ],
+    "4": [
+      "local",
+      1
+    ],
+    "5": [
+      "local",
+      0
+    ],
+    "6": [
+      "edge_1",
+      1
+    ],
+    "7": [
+      "local",
+      0
+    ],
+    "8": [
+      "edge_0",
+      4
+    ],
+    "9": [
+      "edge_1",
+      2
+    ],
+    "10": [
+      "local",
+      0
+    ],
+    "11": [
+      "local",
+      1
+    ],
+    "12": [
+      "edge_0",
+      4
+    ],
+    "13": [
+      "edge_1",
+      3
+    ],
+    "14": [
+      "cloud",
+      1
+    ],
+    "15": [
+      "edge_1",
+      0
+    ],
+    "16": [
+      "edge_1",
+      3
+    ],
+    "17": [
+      "edge_1",
+      2
+    ],
+    "18": [
+      "edge_0",
+      2
+    ],
+    "19": [
+      "edge_1",
+      1
+    ],
+    "20": [
+      "edge_0",
+      3
+    ],
+    "21": [
+      "edge_0",
+      1
+    ],
+    "22": [
+      "edge_0",
+      0
+    ],
+    "23": [
+      "local",
+      2
+    ],
+    "24": [
+      "edge_0",
+      3
+    ],
+    "25": [
+      "local",
+      1
+    ],
+    "26": [
+      "edge_0",
+      2
+    ],
+    "27": [
+      "edge_0",
+      0
+    ],
+    "28": [
+      "local",
+      2
+    ],
+    "29": [
+      "local",
+      0
+    ],
+    "30": [
+      "edge_0",
+      0
+    ],
+    "31": [
+      "local",
+      1
+    ]
+  }
+}

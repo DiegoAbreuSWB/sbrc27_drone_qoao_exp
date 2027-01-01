@@ -1,0 +1,11 @@
+{
+ "rule": "static heuristic generator with the lowest mean joint-oracle gap at k=3 (classical information only; tie -> lp_pa)",
+ "selected": "lp_pa",
+ "mean_gap_k3_pct": {
+  "cost_ga": 86.22821099055572,
+  "lp_ga": 0.9195056042575587,
+  "cost_pa": 29.613458540117783,
+  "lp_pa": 0.8351482038666045
+ },
+ "created_utc": "2026-12-14T02:35:48.495290+00:00"
+}

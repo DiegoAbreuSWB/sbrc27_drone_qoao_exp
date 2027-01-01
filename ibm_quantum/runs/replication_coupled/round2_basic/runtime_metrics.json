@@ -1,0 +1,17 @@
+{
+  "caller": "qiskit_ibm_runtime~sampler.py",
+  "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.2*,qiskit_aer-0.17.2",
+  "timestamps": {
+    "created": "2026-11-08T07:43:40.936957Z",
+    "finished": "2026-11-08T07:50:06.802754Z",
+    "running": "2026-11-08T07:49:50.276704Z"
+  },
+  "bss": {
+    "seconds": 13
+  },
+  "usage": {
+    "quantum_seconds": 13,
+    "seconds": 13,
+    "status": "complete"
+  }
+}

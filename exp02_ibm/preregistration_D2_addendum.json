@@ -1,0 +1,15 @@
+{
+ "addendum_to": "exp02_ibm/preregistration.json (D1 submitted as job dcfufdvamn1s73athiag; this file is written before any D1 result was retrieved or read)",
+ "written_utc": "2026-12-14T12:58:15Z",
+ "experiment": "E4 replication on another calendar date (tag D2)",
+ "subset_rule": "the 5 offloading and the 5 channel R1 instances first in sorted instance name; all 4 logical circuits each (standard/warm x p=1,2) -> 40 logical circuits",
+ "arms": "the six D1 arms recompiled/re-selected with the D2 calibration (same rules) + C_esp_cz_staleD1 and D_esp_frac_staleD1 = the D1 physical circuits re-executed unchanged",
+ "hypotheses": {
+  "H_F_C": "C_esp_cz (fresh D2 selection) vs C_esp_cz_staleD1: does re-selecting with the day's calibration help on hardware? (simulation: stale calibration costs +0.005 to +0.008 TV)",
+  "H_F_D": "same for D_esp_frac",
+  "replication": "H_A..H_E re-tested on the 40-circuit subset on D2; direction and size compared with D1 on the same subset (descriptive)",
+  "date_effect": "A_S0 (identical physical circuits) D1 vs D2: hardware drift between dates (descriptive, paired)"
+ },
+ "tests": "as in preregistration.json; Holm over H_A..H_E plus H_F_C, H_F_D within D2",
+ "constraints": "different UTC date from the D1 execution (enforced by campaign.py submit); date-2 cap 150 s with margin; same budget gates"
+}

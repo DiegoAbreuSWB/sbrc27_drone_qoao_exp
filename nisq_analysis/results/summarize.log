@@ -1,0 +1,141 @@
+       problem  depth              strategy  circuits  two_qubit      cz    rzz  depth_2q     esp  sim_p_quality5  ideal_p_quality5  sim_tv_to_ideal  sim_p_feasible
+0     channels      1       S0_fixed_prefix        20      78.00   78.00   0.00     66.00  0.6920          0.2165            0.2961           0.1569          1.0000
+1     channels      1        S1_noise_aware        20      50.00   50.00   0.00     44.00  0.8426          0.2557            0.2961           0.0786          1.0000
+2     channels      1  S2_noise_aware_best8        20      46.00   46.00   0.00     37.00  0.8501          0.2590            0.2961           0.0716          1.0000
+3     channels      1  S3_swapnet_best_line        20      64.00   64.00   0.00     38.00  0.8121          0.2447            0.2961           0.0992          1.0000
+4     channels      1     S4_swapnet_prefix        20      64.00   64.00   0.00     38.00  0.7127          0.2253            0.2961           0.1446          1.0000
+5     channels      1  S5_frac_swapnet_line        20      50.50   34.50  16.00     31.50  0.8419          0.2517            0.2961           0.0857          1.0000
+6     channels      1   S6_frac_noise_aware        20      38.00   21.00  17.00     31.00  0.8674          0.2614            0.2961           0.0678          1.0000
+7     channels      2       S0_fixed_prefix        20     145.20  145.20   0.00    104.80  0.5279          0.1720            0.2919           0.2547          1.0000
+8     channels      2        S1_noise_aware        20     111.00  111.00   0.00     84.00  0.7361          0.2265            0.2919           0.1362          1.0000
+9     channels      2  S2_noise_aware_best8        20     111.00  111.00   0.00     84.00  0.7361          0.2265            0.2919           0.1362          1.0000
+10    channels      2  S3_swapnet_best_line        20     127.00  127.00   0.00     74.20  0.6958          0.2084            0.2919           0.1758          1.0000
+11    channels      2     S4_swapnet_prefix        20     127.00  127.00   0.00     74.20  0.5776          0.1855            0.2919           0.2294          1.0000
+12    channels      2  S5_frac_swapnet_line        20     106.60   76.35  30.25     66.05  0.7368          0.2187            0.2919           0.1544          1.0000
+13    channels      2   S6_frac_noise_aware        20      87.70   56.70  31.00     65.30  0.7764          0.2363            0.2919           0.1149          1.0000
+14  offloading      1       S0_fixed_prefix        20      26.80   26.80   0.00     17.00  0.8032          0.2765            0.3196           0.0829          0.7637
+15  offloading      1        S1_noise_aware        20      13.50   13.50   0.00      9.70  0.9191          0.3039            0.3196           0.0349          0.7988
+16  offloading      1  S2_noise_aware_best8        20      12.70   12.70   0.00      9.35  0.9211          0.3049            0.3196           0.0327          0.8002
+17  offloading      1  S3_swapnet_best_line        20      25.30   25.30   0.00     17.10  0.8700          0.2869            0.3196           0.0608          0.7784
+18  offloading      1     S4_swapnet_prefix        20      25.50   25.50   0.00     17.30  0.8060          0.2770            0.3196           0.0817          0.7643
+19  offloading      1  S5_frac_swapnet_line        20      21.25   12.15   9.10     14.70  0.8785          0.2906            0.3196           0.0531          0.7861
+20  offloading      1   S6_frac_noise_aware        20       8.80    3.30   5.50      6.40  0.9321          0.3079            0.3196           0.0264          0.8067
+21  offloading      2       S0_fixed_prefix        20      44.00   44.00   0.00     28.70  0.7552          0.2790            0.3377           0.1224          0.7654
+22  offloading      2        S1_noise_aware        20      26.20   26.20   0.00     18.30  0.8870          0.3119            0.3377           0.0572          0.8154
+23  offloading      2  S2_noise_aware_best8        20      25.90   25.90   0.00     18.20  0.8897          0.3127            0.3377           0.0562          0.8169
+24  offloading      2  S3_swapnet_best_line        20      38.20   38.20   0.00     26.00  0.8287          0.2939            0.3377           0.0898          0.7905
+25  offloading      2     S4_swapnet_prefix        20      38.20   38.20   0.00     26.00  0.7753          0.2857            0.3377           0.1070          0.7789
+26  offloading      2  S5_frac_swapnet_line        20      32.75   17.10  15.65     21.75  0.8405          0.2985            0.3377           0.0793          0.8008
+27  offloading      2   S6_frac_noise_aware        20      18.05    7.35  10.70     12.55  0.9106          0.3190            0.3377           0.0418          0.8292
+       problem  depth              strategy              metric   n  mean_difference  relative_change_pct  better_count  worse_count  wilcoxon_p  holm_p
+0     channels      1        S1_noise_aware     sim_tv_to_ideal  20          -0.0782             -49.8669            20            0      0.0000  0.0000
+1     channels      1        S1_noise_aware  sim_p_quality5_raw  20           0.0392              18.1161            18            2      0.0000  0.0005
+3     channels      1  S2_noise_aware_best8     sim_tv_to_ideal  20          -0.0853             -54.3645            20            0      0.0000  0.0000
+4     channels      1  S2_noise_aware_best8  sim_p_quality5_raw  20           0.0425              19.6094            17            3      0.0000  0.0006
+6     channels      1  S3_swapnet_best_line     sim_tv_to_ideal  20          -0.0576             -36.7359            20            0      0.0000  0.0000
+7     channels      1  S3_swapnet_best_line  sim_p_quality5_raw  20           0.0282              13.0103            17            3      0.0001  0.0016
+9     channels      1     S4_swapnet_prefix     sim_tv_to_ideal  20          -0.0123              -7.8539            14            6      0.0042  0.0084
+10    channels      1     S4_swapnet_prefix  sim_p_quality5_raw  20           0.0088               4.0415            15            5      0.0064  0.0256
+12    channels      1  S5_frac_swapnet_line     sim_tv_to_ideal  20          -0.0712             -45.3971            20            0      0.0000  0.0000
+13    channels      1  S5_frac_swapnet_line  sim_p_quality5_raw  20           0.0352              16.2485            17            3      0.0001  0.0013
+15    channels      1   S6_frac_noise_aware     sim_tv_to_ideal  20          -0.0891             -56.7875            20            0      0.0000  0.0000
+16    channels      1   S6_frac_noise_aware  sim_p_quality5_raw  20           0.0449              20.7448            17            3      0.0000  0.0006
+18    channels      2        S1_noise_aware     sim_tv_to_ideal  20          -0.1185             -46.5213            20            0      0.0000  0.0000
+19    channels      2        S1_noise_aware  sim_p_quality5_raw  20           0.0544              31.6222            18            2      0.0000  0.0005
+21    channels      2  S2_noise_aware_best8     sim_tv_to_ideal  20          -0.1185             -46.5213            20            0      0.0000  0.0000
+22    channels      2  S2_noise_aware_best8  sim_p_quality5_raw  20           0.0544              31.6222            18            2      0.0000  0.0005
+24    channels      2  S3_swapnet_best_line     sim_tv_to_ideal  20          -0.0789             -30.9744            20            0      0.0000  0.0000
+25    channels      2  S3_swapnet_best_line  sim_p_quality5_raw  20           0.0364              21.1324            17            3      0.0000  0.0007
+27    channels      2     S4_swapnet_prefix     sim_tv_to_ideal  20          -0.0253              -9.9429            18            2      0.0000  0.0002
+28    channels      2     S4_swapnet_prefix  sim_p_quality5_raw  20           0.0135               7.8310            17            3      0.0003  0.0029
+30    channels      2  S5_frac_swapnet_line     sim_tv_to_ideal  20          -0.1003             -39.3876            20            0      0.0000  0.0000
+31    channels      2  S5_frac_swapnet_line  sim_p_quality5_raw  20           0.0466              27.1038            17            3      0.0000  0.0007
+33    channels      2   S6_frac_noise_aware     sim_tv_to_ideal  20          -0.1398             -54.8838            20            0      0.0000  0.0000
+34    channels      2   S6_frac_noise_aware  sim_p_quality5_raw  20           0.0643              37.3460            17            3      0.0000  0.0006
+36  offloading      1        S1_noise_aware     sim_tv_to_ideal  20          -0.0480             -57.9452            20            0      0.0000  0.0000
+37  offloading      1        S1_noise_aware  sim_p_quality5_raw  20           0.0274               9.9191            16            4      0.0004  0.0036
+39  offloading      1  S2_noise_aware_best8     sim_tv_to_ideal  20          -0.0502             -60.5627            20            0      0.0000  0.0000
+40  offloading      1  S2_noise_aware_best8  sim_p_quality5_raw  20           0.0283              10.2492            15            5      0.0006  0.0047
+42  offloading      1  S3_swapnet_best_line     sim_tv_to_ideal  20          -0.0221             -26.6931            20            0      0.0000  0.0000
+43  offloading      1  S3_swapnet_best_line  sim_p_quality5_raw  20           0.0104               3.7491            11            9      0.0696  0.1392
+45  offloading      1     S4_swapnet_prefix     sim_tv_to_ideal  20          -0.0012              -1.4235             7            8      0.7174  0.7174
+46  offloading      1     S4_swapnet_prefix  sim_p_quality5_raw  20           0.0005               0.1726             6            9      0.8767  0.8767
+48  offloading      1  S5_frac_swapnet_line     sim_tv_to_ideal  20          -0.0298             -35.9251            20            0      0.0000  0.0000
+49  offloading      1  S5_frac_swapnet_line  sim_p_quality5_raw  20           0.0141               5.1096            12            8      0.0240  0.0719
+51  offloading      1   S6_frac_noise_aware     sim_tv_to_ideal  20          -0.0565             -68.1750            20            0      0.0000  0.0000
+52  offloading      1   S6_frac_noise_aware  sim_p_quality5_raw  20           0.0314              11.3637            16            4      0.0003  0.0029
+54  offloading      2        S1_noise_aware     sim_tv_to_ideal  20          -0.0652             -53.2658            20            0      0.0000  0.0000
+55  offloading      2        S1_noise_aware  sim_p_quality5_raw  20           0.0329              11.7983            17            3      0.0001  0.0015
+57  offloading      2  S2_noise_aware_best8     sim_tv_to_ideal  20          -0.0662             -54.0931            20            0      0.0000  0.0000
+58  offloading      2  S2_noise_aware_best8  sim_p_quality5_raw  20           0.0337              12.0921            17            3      0.0001  0.0015
+60  offloading      2  S3_swapnet_best_line     sim_tv_to_ideal  20          -0.0327             -26.6872            19            1      0.0000  0.0000
+61  offloading      2  S3_swapnet_best_line  sim_p_quality5_raw  20           0.0149               5.3567            13            7      0.0027  0.0136
+63  offloading      2     S4_swapnet_prefix     sim_tv_to_ideal  20          -0.0154             -12.6008            13            4      0.0022  0.0067
+64  offloading      2     S4_swapnet_prefix  sim_p_quality5_raw  20           0.0067               2.4175            15            2      0.0006  0.0047
+66  offloading      2  S5_frac_swapnet_line     sim_tv_to_ideal  20          -0.0431             -35.2263            20            0      0.0000  0.0000
+67  offloading      2  S5_frac_swapnet_line  sim_p_quality5_raw  20           0.0195               7.0037            15            5      0.0012  0.0073
+69  offloading      2   S6_frac_noise_aware     sim_tv_to_ideal  20          -0.0806             -65.8227            20            0      0.0000  0.0000
+70  offloading      2   S6_frac_noise_aware  sim_p_quality5_raw  20           0.0401              14.3568            17            3      0.0001  0.0013
+{
+ "channels": {
+  "circuits": 40,
+  "spearman_rho": 0.9537480105768925,
+  "spearman_p": 1.9618498532604566e-21,
+  "mean_sim": 0.19428360227725971,
+  "mean_ibm": 0.1075927734375,
+  "mean_ideal": 0.29400840206373535,
+  "sim_overestimates_ibm": 36,
+  "mean_tv_sim_vs_ibm": 0.26831192019129607
+ },
+ "offloading": {
+  "circuits": 40,
+  "spearman_rho": 0.9807656393360005,
+  "spearman_p": 1.4272604853217546e-28,
+  "mean_sim": 0.2777446692748808,
+  "mean_ibm": 0.241650390625,
+  "mean_ideal": 0.3286389301140151,
+  "sim_overestimates_ibm": 27,
+  "mean_tv_sim_vs_ibm": 0.17351252224115482
+ },
+ "esp_selector_choices": {
+  "S6_frac_noise_aware": 80
+ },
+ "esp_selector": {
+  "mean_two_qubit": 38.1375,
+  "s0_two_qubit": 73.5,
+  "mean_tv": 0.0627321482843223,
+  "s0_tv": 0.15422683823761957,
+  "tv_better": 80,
+  "n": 80
+ },
+ "esp_vs_tv_spearman": 0.8415195832994439
+}
+    links         strategy  two_qubit  depth_2q  log10_esp_lambda_1.0  log10_esp_lambda_0.1
+4       8   R0_prefix_opt1        283       150                 -0.55                 -0.05
+5       8   R2_noise_aware        238       164                 -0.27                 -0.03
+6       8  R3_swapnet_line        250       116                 -0.32                 -0.03
+7       8  R4_frac_swapnet        218       102                 -0.28                 -0.03
+12     12   R0_prefix_opt1        624       200                 -1.19                 -0.12
+13     12   R2_noise_aware        558       184                 -0.69                 -0.07
+14     12  R3_swapnet_line        647       243                 -0.84                 -0.08
+15     12  R4_frac_swapnet        590       223                 -0.79                 -0.08
+20     16   R0_prefix_opt1       1152       276                 -2.53                 -0.25
+21     16   R2_noise_aware       1110       277                 -1.39                 -0.14
+22     16  R3_swapnet_line       1269       383                 -2.10                 -0.21
+23     16  R4_frac_swapnet       1106       318                 -1.80                 -0.18
+28     24   R0_prefix_opt1       3684      1008                 -7.94                 -0.79
+29     24   R2_noise_aware       2676       441                 -3.36                 -0.34
+30     24  R3_swapnet_line       2694       458                 -3.74                 -0.37
+31     24  R4_frac_swapnet       2344       390                 -3.29                 -0.33
+36     32   R0_prefix_opt1       6757      1467                -27.08                 -2.63
+37     32   R2_noise_aware       5152      1066                 -7.18                 -0.72
+38     32  R3_swapnet_line       4472       424                 -6.08                 -0.61
+39     32  R4_frac_swapnet       3913       329                 -5.30                 -0.53
+44     48   R0_prefix_opt1      14610      3195                  -inf                  -inf
+45     48   R2_noise_aware      11632      1826                -17.32                 -1.72
+46     48  R3_swapnet_line       9966       637                -16.88                 -1.68
+47     48  R4_frac_swapnet       8926       520                -15.64                 -1.56
+52     64   R0_prefix_opt1      26766      4823                  -inf                  -inf
+53     64   R2_noise_aware      20114      2963                -54.98                 -5.37
+54     64  R3_swapnet_line      17567       829                -50.21                 -4.90
+55     64  R4_frac_swapnet      15790       669                -47.41                 -4.61

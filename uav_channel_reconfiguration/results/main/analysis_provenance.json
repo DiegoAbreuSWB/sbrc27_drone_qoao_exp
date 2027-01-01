@@ -1,0 +1,18 @@
+{
+  "classical_tests": 72,
+  "quantum_tests": 72,
+  "noise_executed": 288,
+  "noise_skipped": 32,
+  "current_source_sha256": {
+    "algorithms.py": "678aa79ed7f62e482113422c2ec0326abb45e47abecc8084fada2f6cc0e59e9b",
+    "analyze.py": "32161eac10c408756ffe07dadef23eb4114221c832b4dfad287ae6518f9e14f3",
+    "audit_and_package.py": "de048e9f3aaa7b6fbcf11cc65df46de9f1ac6fc40a804b00b7e42253e4ba0076",
+    "ibm_run.py": "6f882cadd1a052de9733bd3ad63f25eaeaa148877e1e6187b29b73c3a1471df6",
+    "model.py": "6747887052a797a8bee68a6694e8136a5957b06e7b1114e51262be30afcf31e4",
+    "noise_study.py": "55bc10c12ba2972ece4fba84a3206b3b0a78abf0bb32544ace86dd43bb16113d",
+    "reevaluate_sdp.py": "a65ac866c569367f778be1a3ccd4ee9cbfb2c7a903022cceb1ae67fe5c3e89a6",
+    "run_study.py": "e991e28afed3fd58c4637ae4c6d77f7bc51abbdb137c25abcf01959524c8d3d9",
+    "test_model.py": "e071ee626ea9711546dd08d75735cc520179981ecf578ba1c53b7cf56e9c1196"
+  },
+  "SDP_revision": "See sdp_numerical_revision.json; no QAOA circuit/angle selection changed."
+}

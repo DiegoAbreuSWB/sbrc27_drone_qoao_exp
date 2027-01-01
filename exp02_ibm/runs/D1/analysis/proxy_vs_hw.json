@@ -1,0 +1,50 @@
+{
+ "tag": "D1",
+ "status": "exploratory, not pre-registered",
+ "distinct_physical_circuits": 383,
+ "within_logical": {
+  "log_esp": {
+   "n_logical": 80,
+   "median_rho": 0.7999999999999999,
+   "mean_rho": 0.6956294478621203,
+   "frac_rho_positive": 0.9875,
+   "p_wilcoxon_rho_gt0": 7.424960889429134e-15,
+   "proxy_pick_is_hw_best": 35,
+   "mean_regret_F": 0.02010122179680834
+  },
+  "duration_us": {
+   "n_logical": 80,
+   "median_rho": 0.8162310657907756,
+   "mean_rho": 0.7303388080986577,
+   "frac_rho_positive": 0.975,
+   "p_wilcoxon_rho_gt0": 1.267850900983764e-14,
+   "proxy_pick_is_hw_best": 34,
+   "mean_regret_F": 0.01933430656393092
+  },
+  "two_qubit": {
+   "n_logical": 80,
+   "median_rho": 0.8207826816681234,
+   "mean_rho": 0.700608269093223,
+   "frac_rho_positive": 0.9875,
+   "p_wilcoxon_rho_gt0": 7.56276190366694e-15,
+   "proxy_pick_is_hw_best": 33,
+   "mean_regret_F": 0.025919510585086798
+  },
+  "depth_2q": {
+   "n_logical": 80,
+   "median_rho": 0.8162310657907756,
+   "mean_rho": 0.7313416660718721,
+   "frac_rho_positive": 0.975,
+   "p_wilcoxon_rho_gt0": 9.569267148593925e-15,
+   "proxy_pick_is_hw_best": 34,
+   "mean_regret_F": 0.01970253559287697
+  }
+ },
+ "pooled_spearman": {
+  "log_esp": 0.7435667022445649,
+  "duration_us": 0.6807489087231291,
+  "two_qubit": 0.6465462901226906,
+  "depth_2q": 0.6662758372228804
+ },
+ "note": "proxies evaluated with the calibration at planning; F from raw hardware counts"
+}

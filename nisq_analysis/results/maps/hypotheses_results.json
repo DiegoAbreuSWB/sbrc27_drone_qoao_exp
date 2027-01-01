@@ -1,0 +1,44 @@
+[
+  {
+    "id": "H1",
+    "resultado": "CONFIRMADA",
+    "valor": "0 de 155 circuitos ISA inválidos",
+    "rotulo": "[HW-layout]"
+  },
+  {
+    "id": "H2",
+    "resultado": "CONFIRMADA",
+    "valor": "[['S1', 'S2'], ['S3'], ['S4', 'S5']]",
+    "rotulo": "[HW, metadados]"
+  },
+  {
+    "id": "H3",
+    "resultado": "REFUTADA",
+    "valor": "{\"rows\": 360, \"measured_ok\": 342, \"cz_ok\": 360, \"rzz_ok\": 360, \"two_qubit_ok\": 360, \"max_log_esp_absdiff\": 0.0015520904115794293}",
+    "rotulo": "[COMP]"
+  },
+  {
+    "id": "Q4",
+    "resultado": "REPORTADO",
+    "valor": "{\"S0\": 0, \"S1\": 0, \"S2\": 0, \"S6\": 0}",
+    "rotulo": "[COMP]"
+  },
+  {
+    "id": "H5",
+    "resultado": "CONFIRMADA",
+    "valor": "média q0..7 = 0.01459; mediana do dispositivo = 0.01196",
+    "rotulo": "[HW, metadados]"
+  },
+  {
+    "id": "H6",
+    "resultado": "CONFIRMADA",
+    "valor": "S1 - S0: mediana -0.00554, Holm p 0.00042, n=20; S2 - S0: mediana -0.00554, Holm p 0.00042, n=20; S6 - S0: mediana -0.00627, Holm p 0.00042, n=20",
+    "rotulo": "[COMP]"
+  },
+  {
+    "id": "H7",
+    "resultado": "CONFIRMADA",
+    "valor": "3 janelas; durações [0.38, 17.76, 0.95] min; execuções em 33.20 h",
+    "rotulo": "[HW, metadados]"
+  }
+]

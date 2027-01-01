@@ -1,0 +1,218 @@
+{
+ "probe_utc": "2026-12-14T12:44:34Z",
+ "submitted_jobs": 0,
+ "instances": [
+  {
+   "name": "open-instance",
+   "plan": "open",
+   "crn": "sha256:5d04aba25b331d06",
+   "tags": [],
+   "pricing_type": "free"
+  }
+ ],
+ "instances_error": null,
+ "active_account": {
+  "channel": "ibm_quantum_platform",
+  "url": "https://cloud.ibm.com"
+ },
+ "usage": {
+  "instance_id": "sha256:5d04aba25b331d06",
+  "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+  "usage_consumed_seconds": 0,
+  "usage_consumed_ru": 0,
+  "usage_period": {
+   "start_time": "2026-11-16T12:44:45.154Z",
+   "end_time": "2026-12-14T12:44:45.154Z"
+  },
+  "usage_limit_seconds": 600,
+  "usage_limit_ru": 10,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 600
+ },
+ "usage_error": null,
+ "backends_error": null,
+ "backends": [
+  {
+   "name": "ibm_fez",
+   "num_qubits": 156,
+   "processor_type": {
+    "family": "Heron",
+    "revision": "2"
+   },
+   "operational": true,
+   "pending_jobs": 1,
+   "status_msg": "active",
+   "operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rx",
+    "rz",
+    "rzz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_error": null,
+   "rzz_available": true
+  },
+  {
+   "name": "ibm_kingston",
+   "num_qubits": 156,
+   "processor_type": {
+    "family": "Heron",
+    "revision": "2"
+   },
+   "operational": true,
+   "pending_jobs": 0,
+   "status_msg": "active",
+   "operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rx",
+    "rz",
+    "rzz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_error": null,
+   "rzz_available": true
+  },
+  {
+   "name": "ibm_marrakesh",
+   "num_qubits": 156,
+   "processor_type": {
+    "family": "Heron",
+    "revision": "2"
+   },
+   "operational": true,
+   "pending_jobs": 0,
+   "status_msg": "active",
+   "operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_operations": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rx",
+    "rz",
+    "rzz",
+    "sx",
+    "x",
+    "xslow"
+   ],
+   "fractional_error": null,
+   "rzz_available": true
+  }
+ ],
+ "pending_jobs": [],
+ "pending_error": null,
+ "recent_jobs": [],
+ "recent_error": null,
+ "historical": [
+  {
+   "campaign": "ibm_quantum/pilot",
+   "job_id": "dbnsec5t7fqc73ak5a4g",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbnsec5t7fqc73ak5a4g'"
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round1 basic",
+   "job_id": "dbntbaoou4as73b550n0",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbntbaoou4as73b550n0'"
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round1 suppressed",
+   "job_id": "dbntbbc4148s7391jddg",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbntbbc4148s7391jddg'"
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round2 suppressed",
+   "job_id": "dbo2gak4148s7391rsg0",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbo2gak4148s7391rsg0'"
+  },
+  {
+   "campaign": "ibm_quantum/replication_coupled round2 basic",
+   "job_id": "dbo2gb0ou4as73b5djcg",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbo2gb0ou4as73b5djcg'"
+  },
+  {
+   "campaign": "uav_channel_reconfiguration/ibm_pilot4",
+   "job_id": "dbo80n0qtr0c73ae50ig",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbo80n0qtr0c73ae50ig'"
+  },
+  {
+   "campaign": "effectiveness_study/hardware round1 (expanded campaign)",
+   "job_id": "dbof02lt7fqc7387p6ag",
+   "retrieve_error": "RuntimeJobNotFound: 'Job not found: dbof02lt7fqc7387p6ag'"
+  }
+ ]
+}

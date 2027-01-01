@@ -1,0 +1,84 @@
+full_n64_dev ref 7.9s
+   LP relaxation                       None    0.04s 
+   MILP (HiGHS)                        997.46    0.34s OPTIMAL
+   CP-SAT (1 worker)                   997.46    0.51s OPTIMAL
+   Incumbent A0 (arrival greedy)       3303.7    0.00s 
+   Greedy priority_aware               1344.8    0.00s 
+   Greedy edf                          3359.41    0.00s 
+   Greedy cost                         7142.19    0.00s 
+   SA                                  1030.72    2.65s 
+   Multistart LS                       1344.8    1.05s 
+   GRASP                               1693.75    0.92s 
+   Uniform sampling (global)           None    0.81s 
+full_n64_dev pipe 167.5s
+   LNS exact Q16 base x2                          1339.46     0.2s blocks=16
+   LNS exact Q16 dual x2                          1268.81     0.2s blocks=16
+   LNS exact Q16 lpsel x2                         1270.81     0.2s blocks=16
+   LNS exact Q16 ovl x2                           1332.90     0.3s blocks=30
+   LNS exact Q16 cd x2                            1268.81     0.2s blocks=16
+   LNS exact Q16 base x4                          1339.46     0.4s blocks=32
+   LNS exact Q16 ovl x4                           1336.06     0.6s blocks=60
+   LNS exact Q16 cd x4                            1268.81     0.4s blocks=32
+   LNS exact Q8 base x2                           1339.46     0.1s blocks=32
+   LNS exact Q8 cd x2                             1268.81     0.1s blocks=32
+   LNS exact Q24 base x2                          1339.46     0.2s blocks=12
+   LNS exact Q24 cd x2                            1216.00     0.3s blocks=12
+   LNS argmin2l Q16 base x2                       1339.46     0.2s blocks=16
+   LNS argmin2l Q16 cd x2                         1339.46     0.2s blocks=16
+   LNS lr Q16 base x2                             1339.46     3.4s blocks=16
+   LNS lr+ref Q16 base x2                         1339.46     2.7s blocks=16
+   LNS uniform Q16 base x2                        1344.80     1.1s blocks=16
+   LNS uniform+ref Q16 base x2                    1339.46     1.4s blocks=16
+   LNS lr Q16 cd x2                               1339.46     2.8s blocks=16
+   LNS lr+ref Q16 cd x2                           1268.81     2.8s blocks=16
+   LNS standard Q16 cd x2                         1339.06    35.9s blocks=16
+   LNS standard+ref Q16 cd x2                     1268.81    45.1s blocks=16
+   LNS warm Q16 cd x2                             1336.06    29.3s blocks=16
+   LNS warm+ref Q16 cd x2                         1336.06    30.8s blocks=16
+   LNS uniform Q16 cd x2                          1344.80     1.1s blocks=16
+   LNS uniform+ref Q16 cd x2                      1268.81     1.5s blocks=16
+   LNS lr[exact] Q16 cd x2                        1339.06     2.5s blocks=16
+   LNS lr+ref[exact] Q16 cd x2                    1268.81     3.1s blocks=16
+   resources [{'block': 0, 'tasks': 8, 'qubits': 16, 'twol_2body': 20, 'twol_higher': 0, 'twol_logical_cx_per_layer': 40, 'twol_pubo_terms': 36, 'penalty_P': 105.61999999999989, 'penalty_A': 846.9599999999991, 'penalty_to_spread': 7.99924442765394, 'exact_terms': 65535, 'exact_2body': 120, 'exact_higher': 65399, 'exact_max_weight': 16, 'exact_logical_cx_per_layer': 917506, 'higher_order_cells': 9, 'choice_states': 6561, 'feasible_choice_fraction': 0.00030483158055174517}]
+full_n32_dev ref 3.3s
+   LP relaxation                       None    0.02s 
+   MILP (HiGHS)                        1736.35    0.49s OPTIMAL
+   CP-SAT (1 worker)                   1736.35    0.25s OPTIMAL
+   Incumbent A0 (arrival greedy)       3942.85    0.00s 
+   Greedy priority_aware               1888.01    0.00s 
+   Greedy edf                          3119.66    0.00s 
+   Greedy cost                         4237.09    0.00s 
+   SA                                  1830.71    1.32s 
+   Multistart LS                       1888.01    0.53s 
+   GRASP                               1878.53    0.42s 
+   Uniform sampling (global)           None    0.18s 
+full_n32_dev pipe 87.8s
+   LNS exact Q16 base x2                          1832.31     0.1s blocks=8
+   LNS exact Q16 dual x2                          1832.31     0.1s blocks=8
+   LNS exact Q16 lpsel x2                         1832.31     0.1s blocks=8
+   LNS exact Q16 ovl x2                           1789.32     0.1s blocks=14
+   LNS exact Q16 cd x2                            1788.32     0.1s blocks=8
+   LNS exact Q16 base x4                          1788.32     0.2s blocks=16
+   LNS exact Q16 ovl x4                           1832.31     0.3s blocks=28
+   LNS exact Q16 cd x4                            1788.32     0.2s blocks=16
+   LNS exact Q8 base x2                           1788.32     0.1s blocks=16
+   LNS exact Q8 cd x2                             1788.32     0.0s blocks=16
+   LNS exact Q24 base x2                          1858.04     0.2s blocks=6
+   LNS exact Q24 cd x2                            1788.32     0.2s blocks=6
+   LNS argmin2l Q16 base x2                       1788.32     0.1s blocks=8
+   LNS argmin2l Q16 cd x2                         1788.32     0.1s blocks=8
+   LNS lr Q16 base x2                             1860.04     1.2s blocks=8
+   LNS lr+ref Q16 base x2                         1788.32     1.4s blocks=8
+   LNS uniform Q16 base x2                        1810.32     0.6s blocks=8
+   LNS uniform+ref Q16 base x2                    1788.32     0.8s blocks=8
+   LNS lr Q16 cd x2                               1788.32     1.4s blocks=8
+   LNS lr+ref Q16 cd x2                           1788.32     1.6s blocks=8
+   LNS standard Q16 cd x2                         1858.04    12.7s blocks=8
+   LNS standard+ref Q16 cd x2                     1788.32    18.8s blocks=8
+   LNS warm Q16 cd x2                             1814.05    24.6s blocks=8
+   LNS warm+ref Q16 cd x2                         1814.05    18.5s blocks=8
+   LNS uniform Q16 cd x2                          1888.01     0.5s blocks=8
+   LNS uniform+ref Q16 cd x2                      1788.32     0.7s blocks=8
+   LNS lr[exact] Q16 cd x2                        1788.32     1.2s blocks=8
+   LNS lr+ref[exact] Q16 cd x2                    1788.32     1.5s blocks=8
+   resources [{'block': 0, 'tasks': 8, 'qubits': 16, 'twol_2body': 66, 'twol_higher': 0, 'twol_logical_cx_per_layer': 132, 'twol_pubo_terms': 82, 'penalty_P': 139.0, 'penalty_A': 2657.7, 'penalty_to_spread': 2.045564748893592, 'exact_terms': 63148, 'exact_2body': 120, 'exact_higher': 63012, 'exact_max_weight': 16, 'exact_logical_cx_per_layer': 879828, 'higher_order_cells': 34, 'choice_states': 6561, 'feasible_choice_fraction': 0.007620789513793629}]

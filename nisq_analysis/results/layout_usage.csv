@@ -1,0 +1,156 @@
+campaign,circuit,name,measured_physical,two_qubit_gates,couplers
+pilot_offloading,0,circuit-41,144 143,2,143-144:2
+pilot_offloading,1,circuit-43,143 144,2,143-144:2
+pilot_offloading,2,circuit-45,143 144,3,143-144:3
+pilot_offloading,3,circuit-47,143 144 23 22,4,22-23:2 143-144:2
+pilot_offloading,4,circuit-49,23 22 144 143,4,22-23:2 143-144:2
+pilot_offloading,5,circuit-51,23 22 144 143,6,22-23:3 143-144:3
+pilot_offloading,6,circuit-53,71 58 22 23 143 144,6,22-23:2 58-71:2 143-144:2
+pilot_offloading,7,circuit-55,23 22 58 71 143 144,6,22-23:2 58-71:2 143-144:2
+pilot_offloading,8,circuit-57,23 22 143 144 71 58,9,22-23:3 58-71:3 143-144:3
+pilot_offloading,9,circuit-59,23 22 71 58 147 146 143 144,8,22-23:2 58-71:2 143-144:2 146-147:2
+pilot_offloading,10,circuit-61,23 22 143 144 58 71 146 147,8,22-23:2 58-71:2 143-144:2 146-147:2
+pilot_offloading,11,circuit-63,4 5 23 22 58 71 144 143,12,4-5:3 22-23:3 58-71:3 143-144:3
+replication,0,circuit-41,109 110 143 144 112 98 147 111,39,98-111:9 109-110:11 110-111:8 111-112:9 143-144:2
+replication,1,circuit-43,144 143,2,143-144:2
+replication,2,circuit-45,6 132 58 142 143 71 144 4,10,58-71:2 142-143:4 143-144:4
+replication,3,circuit-47,71 58 22 23 143 144,6,22-23:2 58-71:2 143-144:2
+replication,4,circuit-49,23 22 144 143 58 71 146 147,8,22-23:2 58-71:2 143-144:2 146-147:2
+replication,5,circuit-51,21 16 144 22 146 23 145 143,30,16-23:7 21-22:3 22-23:9 143-144:2 144-145:4 145-146:5
+replication,6,circuit-53,24 16 144 22 146 23 145 143,55,16-23:11 22-23:11 23-24:11 143-144:4 144-145:9 145-146:9
+replication,7,circuit-55,143 144,3,143-144:3
+replication,8,circuit-57,23 22 143 144,4,22-23:2 143-144:2
+replication,9,circuit-59,23 22 71 58 143 144,9,22-23:3 58-71:3 143-144:3
+replication,10,circuit-61,23 22 144 143,6,22-23:3 143-144:3
+replication,11,circuit-63,6 132 58 144 143 71 142 4,6,58-71:2 142-143:2 143-144:2
+replication,12,circuit-65,23 22 71 58 147 146 143 144,8,22-23:2 58-71:2 143-144:2 146-147:2
+replication,13,circuit-67,144 142 22 23 143 123 147 136,18,22-23:2 123-136:5 136-143:4 142-143:4 143-144:3
+replication,14,circuit-69,143 144,2,143-144:2
+replication,15,circuit-71,21 16 110 23 112 22 111 98,102,16-23:21 21-22:17 22-23:29 98-111:6 110-111:13 111-112:16
+replication,16,circuit-73,109 110 143 144 98 112 147 111,62,98-111:13 109-110:17 110-111:12 111-112:17 143-144:3
+replication,17,circuit-75,4 5 23 22 58 71 144 143,12,4-5:3 22-23:3 58-71:3 143-144:3
+replication,18,circuit-77,22 23 143 144,4,22-23:2 143-144:2
+replication,19,circuit-79,6 132 58 142 143 71 144 4,15,58-71:3 142-143:6 143-144:6
+replication,20,circuit-81,23 22 58 71 143 144,6,22-23:2 58-71:2 143-144:2
+channel_pilot4,0,circuit-46,0 3 1 2,24,0-1:6 1-2:13 2-3:5
+channel_pilot4,1,circuit-48,0 3 1 2,24,0-1:6 1-2:13 2-3:5
+expanded_round1,0,circuit-41,0 1 2 3 4 5 6 7,0,
+expanded_round1,1,circuit-43,0 1 2 3 4 5,0,
+expanded_round1,2,circuit-45,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,3,circuit-47,0 1 2 3 4 5,0,
+expanded_round1,4,circuit-49,0 1 2 3 4 5,0,
+expanded_round1,5,circuit-51,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,6,circuit-53,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,7,circuit-55,0 1 2 3 4 5 6 7,0,
+expanded_round1,8,circuit-57,0 3 2 7 1 4 5 6,93,1-2:10 2-3:14 3-4:14 4-5:24 5-6:20 6-7:11
+expanded_round1,9,circuit-59,5 4 3 0 1 2,138,0-1:25 1-2:42 2-3:36 3-4:22 4-5:13
+expanded_round1,10,circuit-61,0 1 2 3 4 5 6 7,0,
+expanded_round1,11,circuit-63,0 1 2 3 4 5 6 7,0,
+expanded_round1,12,circuit-65,4 1 0 2 7 6 3 5,72,0-1:3 1-2:14 2-3:19 3-4:13 4-5:7 5-6:10 6-7:6
+expanded_round1,13,circuit-67,1 0 3 4 2 5 6 7,13,0-1:3 1-2:2 2-3:5 3-4:3
+expanded_round1,14,circuit-69,0 1 2 3 4 5,0,
+expanded_round1,15,circuit-71,0 2 1 6 4 3 7 5,40,0-1:6 1-2:7 2-3:8 3-4:8 4-5:5 5-6:3 6-7:3
+expanded_round1,16,circuit-73,0 1 2 3 4 5 6 7,0,
+expanded_round1,17,circuit-75,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,18,circuit-77,0 2 1 4 3 5 6 7,10,0-1:2 1-2:3 3-4:3 4-5:2
+expanded_round1,19,circuit-79,0 1 2 3 4 5 6 7,0,
+expanded_round1,20,circuit-81,0 2 1 4 3 5 6 7,10,0-1:2 1-2:3 3-4:3 4-5:2
+expanded_round1,21,circuit-83,0 2 1 5 3 4 6 7,51,0-1:12 1-2:11 2-3:12 3-4:13 4-5:3
+expanded_round1,22,circuit-85,0 1 2 3 4 5,0,
+expanded_round1,23,circuit-87,0 1 2 3 4 5 6 7,0,
+expanded_round1,24,circuit-89,0 1 3 2 5 4 6 7,10,1-2:2 2-3:3 4-5:3 5-6:2
+expanded_round1,25,circuit-91,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,26,circuit-93,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,27,circuit-95,0 2 1 6 4 3 7 5,40,0-1:6 1-2:7 2-3:8 3-4:8 4-5:5 5-6:3 6-7:3
+expanded_round1,28,circuit-97,0 2 1 4 3 5 6 7,10,0-1:2 1-2:3 3-4:3 4-5:2
+expanded_round1,29,circuit-99,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,30,circuit-101,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,31,circuit-103,0 2 1 5 3 4 6 7,31,0-1:6 1-2:7 2-3:8 3-4:7 4-5:3
+expanded_round1,32,circuit-105,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,33,circuit-107,0 1 2 3 4 5,0,
+expanded_round1,34,circuit-109,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,35,circuit-111,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,36,circuit-113,1 0 5 2 4 3 6 7,41,0-1:3 1-2:4 2-3:15 3-4:8 4-5:9 5-6:2
+expanded_round1,37,circuit-115,0 1 2 3 4 5 6 7,0,
+expanded_round1,38,circuit-117,0 1 2 3 4 5,0,
+expanded_round1,39,circuit-119,1 0 5 2 4 3 6 7,41,0-1:3 1-2:4 2-3:15 3-4:8 4-5:9 5-6:2
+expanded_round1,40,circuit-121,1 0 5 3 2 4 6 7,67,0-1:3 1-2:8 2-3:21 3-4:18 4-5:13 5-6:4
+expanded_round1,41,circuit-123,0 1 2 3 4 5,0,
+expanded_round1,42,circuit-125,0 1 2 3 4 5,0,
+expanded_round1,43,circuit-127,0 2 1 6 4 3 7 5,68,0-1:12 1-2:11 2-3:16 3-4:16 4-5:7 5-6:3 6-7:3
+expanded_round1,44,circuit-129,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,45,circuit-131,1 0 3 4 2 5 6 7,13,0-1:3 1-2:2 2-3:5 3-4:3
+expanded_round1,46,circuit-133,0 2 1 3 5 4 6 7,14,1-2:3 2-3:2 4-5:5 5-6:4
+expanded_round1,47,circuit-135,0 1 4 2 3 6 7 5,18,1-2:2 2-3:3 3-4:3 4-5:2 5-6:5 6-7:3
+expanded_round1,48,circuit-137,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,49,circuit-139,1 0 3 4 2 5 6 7,13,0-1:3 1-2:2 2-3:5 3-4:3
+expanded_round1,50,circuit-141,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,51,circuit-143,0 1 2 3 4 5,0,
+expanded_round1,52,circuit-145,0 1 2 3 4 5,0,
+expanded_round1,53,circuit-147,0 1 3 2 5 4 6 7,10,1-2:2 2-3:3 4-5:3 5-6:2
+expanded_round1,54,circuit-149,0 2 4 1 5 3 6 7,30,0-1:8 1-2:7 2-3:7 3-4:5 4-5:3
+expanded_round1,55,circuit-151,0 2 1 3 5 4 6 7,14,1-2:3 2-3:2 4-5:5 5-6:4
+expanded_round1,56,circuit-153,0 1 2 3 4 5 6 7,0,
+expanded_round1,57,circuit-155,0 2 1 5 3 4 6 7,31,0-1:6 1-2:7 2-3:8 3-4:7 4-5:3
+expanded_round1,58,circuit-157,0 1 2 3 4 5,0,
+expanded_round1,59,circuit-159,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,60,circuit-161,5 1 0 3 4 7 2 6,40,0-1:3 1-2:8 2-3:7 3-4:6 4-5:6 5-6:5 6-7:5
+expanded_round1,61,circuit-163,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,62,circuit-165,0 3 2 1 5 4 6 7,18,0-1:2 1-2:3 2-3:6 3-4:4 4-5:3
+expanded_round1,63,circuit-167,0 1 2 3 4 5 6 7,0,
+expanded_round1,64,circuit-169,0 1 2 3 4 5 6 7,0,
+expanded_round1,65,circuit-171,4 1 0 2 7 6 3 5,72,0-1:3 1-2:14 2-3:19 3-4:13 4-5:7 5-6:10 6-7:6
+expanded_round1,66,circuit-173,0 7 1 3 2 6 4 5,47,1-2:5 2-3:6 3-4:9 4-5:16 5-6:8 6-7:3
+expanded_round1,67,circuit-175,0 1 2 3 4 5,0,
+expanded_round1,68,circuit-177,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,69,circuit-179,0 3 2 7 1 4 5 6,93,1-2:10 2-3:14 3-4:14 4-5:24 5-6:20 6-7:11
+expanded_round1,70,circuit-181,0 3 2 1 5 4 6 7,18,0-1:2 1-2:3 2-3:6 3-4:4 4-5:3
+expanded_round1,71,circuit-183,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,72,circuit-185,0 1 2 3 4 5 6 7,0,
+expanded_round1,73,circuit-187,0 2 4 1 5 3 6 7,30,0-1:8 1-2:7 2-3:7 3-4:5 4-5:3
+expanded_round1,74,circuit-189,0 1 2 4 5 6 7 3,22,1-2:4 2-3:4 3-4:3 4-5:3 5-6:5 6-7:3
+expanded_round1,75,circuit-191,0 1 2 4 5 6 7 3,22,1-2:4 2-3:4 3-4:3 4-5:3 5-6:5 6-7:3
+expanded_round1,76,circuit-193,0 1 2 3 4 5,0,
+expanded_round1,77,circuit-195,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,78,circuit-197,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,79,circuit-199,0 1 2 3 4 5 6 7,0,
+expanded_round1,80,circuit-201,0 1 2 3 4 5 6 7,0,
+expanded_round1,81,circuit-203,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,82,circuit-205,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,83,circuit-207,0 1 2 3 4 5,0,
+expanded_round1,84,circuit-209,5 4 3 0 1 2,138,0-1:25 1-2:42 2-3:36 3-4:22 4-5:13
+expanded_round1,85,circuit-211,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,86,circuit-213,0 1 2 3 4 5,0,
+expanded_round1,87,circuit-215,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,88,circuit-217,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,89,circuit-219,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,90,circuit-221,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,91,circuit-223,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,92,circuit-225,0 1 2 3 4 5,0,
+expanded_round1,93,circuit-227,0 2 1 5 3 4 6 7,51,0-1:12 1-2:11 2-3:12 3-4:13 4-5:3
+expanded_round1,94,circuit-229,0 2 1 4 3 5 6 7,10,0-1:2 1-2:3 3-4:3 4-5:2
+expanded_round1,95,circuit-231,0 1 2 3 4 5 6 7,0,
+expanded_round1,96,circuit-233,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,97,circuit-235,5 1 0 3 4 7 2 6,40,0-1:3 1-2:8 2-3:7 3-4:6 4-5:6 5-6:5 6-7:5
+expanded_round1,98,circuit-237,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,99,circuit-239,0 1 2 3 4 5 6 7,0,
+expanded_round1,100,circuit-241,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,101,circuit-243,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,102,circuit-245,0 1 2 3 4 5 6 7,0,
+expanded_round1,103,circuit-247,0 7 1 3 2 6 4 5,47,1-2:5 2-3:6 3-4:9 4-5:16 5-6:8 6-7:3
+expanded_round1,104,circuit-249,0 1 2 3 4 5 6 7,0,
+expanded_round1,105,circuit-251,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,106,circuit-253,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,107,circuit-255,1 0 3 4 2 5 6 7,13,0-1:3 1-2:2 2-3:5 3-4:3
+expanded_round1,108,circuit-257,0 1 4 2 3 6 7 5,18,1-2:2 2-3:3 3-4:3 4-5:2 5-6:5 6-7:3
+expanded_round1,109,circuit-259,0 1 2 3 4 5 6 7,0,
+expanded_round1,110,circuit-261,1 0 5 3 2 4 6 7,67,0-1:3 1-2:8 2-3:21 3-4:18 4-5:13 5-6:4
+expanded_round1,111,circuit-263,0 1 2 3 4 5,0,
+expanded_round1,112,circuit-265,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,113,circuit-267,5 4 3 0 1 2,146,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13
+expanded_round1,114,circuit-269,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,115,circuit-271,0 1 2 3 4 5 6 7,0,
+expanded_round1,116,circuit-273,4 5 0 3 1 2,78,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5
+expanded_round1,117,circuit-275,0 2 1 6 4 3 7 5,68,0-1:12 1-2:11 2-3:16 3-4:16 4-5:7 5-6:3 6-7:3
+expanded_round1,118,circuit-277,0 1 2 3 4 5,0,
+expanded_round1,119,circuit-279,0 1 2 3 4 5,0,

@@ -1,0 +1,15 @@
+{
+  "parent_protocol_sha256": "9bac19eeba94099b9ca0aa5df1abe5291b8755a0cfc3c2eb6e0434c0c677ef86",
+  "created_utc": "2026-11-08T21:48:49.905911+00:00",
+  "policies": [
+    "frozen",
+    "periodic5",
+    "drift20pct",
+    "always"
+  ],
+  "drift_definition": "Relative Frobenius change in pair weights >=0.2 since last training",
+  "mobility": "Bounded continuous XY motion. Shadowing events at windows 7 and 14.",
+  "qos": "Exact enumeration of service-constrained assignments in each 8-link window; thresholds .95 overall and .95 critical.",
+  "sample_budget": 256,
+  "source_sha256": "5e6722fa61eb680ded690003f5bd5d2384a3c3593fe7dadac4b1b019621b9a62"
+}

@@ -1,0 +1,11 @@
+instance,problem,depth,method,factors,readout,ci_coverage_of_ideal,experiments,boot
+channels_clustered_6_9601604,channels,1,none,1,rem,0.0,50,200
+channels_clustered_6_9601604,channels,1,linear,135,rem,0.4,50,200
+channels_clustered_6_9601604,channels,1,richardson,135,rem,0.78,50,200
+channels_clustered_6_9601604,channels,1,linear,1357,rem,0.2,50,200
+channels_clustered_6_9601604,channels,1,richardson,1357,rem,0.84,50,200
+offloading_8_9600800,offloading,1,none,1,rem,0.86,50,200
+offloading_8_9600800,offloading,1,linear,135,rem,0.96,50,200
+offloading_8_9600800,offloading,1,richardson,135,rem,0.94,50,200
+offloading_8_9600800,offloading,1,linear,1357,rem,0.96,50,200
+offloading_8_9600800,offloading,1,richardson,1357,rem,0.92,50,200

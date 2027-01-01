@@ -1,0 +1,6 @@
+ok test_c1_adapter_reproduces_c1
+ok test_lns_reproduces_c1_smoke_history
+ok test_two_local_exact_on_c1_and_consistent_on_ext
+ok test_penalised_delta_matches_recompute
+ok test_greedy_feasible_and_generator_deterministic
+ok test_hpc_contract_smoke_task

@@ -1,0 +1,156 @@
+campaign,circuit,plan_id,kind,depth_p,isa_qubits,measured_physical,touched_physical,couplers,two_qubit_gates,physical_depth,invalid_qubits,invalid_couplers,invalid
+pilot_offloading,0,tiny_exact_0_2q,independent_pairs,1,156,144 143,143 144,143-144:2,2,16,,,False
+pilot_offloading,1,tiny_exact_0_2q,independent_pairs,2,156,143 144,143 144,143-144:2,2,16,,,False
+pilot_offloading,2,tiny_exact_0_2q,independent_pairs,3,156,143 144,143 144,143-144:3,3,20,,,False
+pilot_offloading,3,small_medium_0_4q,independent_pairs,1,156,143 144 23 22,22 23 143 144,22-23:2 143-144:2,4,16,,,False
+pilot_offloading,4,small_medium_0_4q,independent_pairs,2,156,23 22 144 143,22 23 143 144,22-23:2 143-144:2,4,16,,,False
+pilot_offloading,5,small_medium_0_4q,independent_pairs,3,156,23 22 144 143,22 23 143 144,22-23:3 143-144:3,6,20,,,False
+pilot_offloading,6,medium_high_0_6q,independent_pairs,1,156,71 58 22 23 143 144,22 23 58 71 143 144,22-23:2 58-71:2 143-144:2,6,16,,,False
+pilot_offloading,7,medium_high_0_6q,independent_pairs,2,156,23 22 58 71 143 144,22 23 58 71 143 144,22-23:2 58-71:2 143-144:2,6,16,,,False
+pilot_offloading,8,medium_high_0_6q,independent_pairs,3,156,23 22 143 144 71 58,22 23 58 71 143 144,22-23:3 58-71:3 143-144:3,9,20,,,False
+pilot_offloading,9,larger_high_0_8q,independent_pairs,1,156,23 22 71 58 147 146 143 144,22 23 58 71 143 144 146 147,22-23:2 58-71:2 143-144:2 146-147:2,8,16,,,False
+pilot_offloading,10,larger_high_0_8q,independent_pairs,2,156,23 22 143 144 58 71 146 147,22 23 58 71 143 144 146 147,22-23:2 58-71:2 143-144:2 146-147:2,8,16,,,False
+pilot_offloading,11,larger_high_0_8q,independent_pairs,3,156,4 5 23 22 58 71 144 143,4 5 22 23 58 71 143 144,4-5:3 22-23:3 58-71:3 143-144:3,12,20,,,False
+replication,0,coupled_8_4000801,coupled_v2,2,156,109 110 143 144 112 98 147 111,98 109 110 111 112 143 144 147,98-111:9 109-110:11 110-111:8 111-112:9 143-144:2,39,125,,,False
+replication,1,tiny_exact_0_2q,independent_pairs,1,156,144 143,143 144,143-144:2,2,16,,,False
+replication,2,coupled_8_4000802,coupled_v2,2,156,6 132 58 142 143 71 144 4,4 6 58 71 132 142 143 144,58-71:2 142-143:4 143-144:4,10,39,,,False
+replication,3,medium_high_0_6q,independent_pairs,1,156,71 58 22 23 143 144,22 23 58 71 143 144,22-23:2 58-71:2 143-144:2,6,16,,,False
+replication,4,larger_high_0_8q,independent_pairs,2,156,23 22 144 143 58 71 146 147,22 23 58 71 143 144 146 147,22-23:2 58-71:2 143-144:2 146-147:2,8,16,,,False
+replication,5,coupled_8_4000800,coupled_v2,1,156,21 16 144 22 146 23 145 143,16 21 22 23 143 144 145 146,16-23:7 21-22:3 22-23:9 143-144:2 144-145:4 145-146:5,30,63,,,False
+replication,6,coupled_8_4000800,coupled_v2,2,156,24 16 144 22 146 23 145 143,16 22 23 24 143 144 145 146,16-23:11 22-23:11 23-24:11 143-144:4 144-145:9 145-146:9,55,125,,,False
+replication,7,tiny_exact_0_2q,independent_pairs,3,156,143 144,143 144,143-144:3,3,20,,,False
+replication,8,small_medium_0_4q,independent_pairs,2,156,23 22 143 144,22 23 143 144,22-23:2 143-144:2,4,16,,,False
+replication,9,medium_high_0_6q,independent_pairs,3,156,23 22 71 58 143 144,22 23 58 71 143 144,22-23:3 58-71:3 143-144:3,9,20,,,False
+replication,10,small_medium_0_4q,independent_pairs,3,156,23 22 144 143,22 23 143 144,22-23:3 143-144:3,6,20,,,False
+replication,11,coupled_8_4000802,coupled_v2,1,156,6 132 58 144 143 71 142 4,4 6 58 71 132 142 143 144,58-71:2 142-143:2 143-144:2,6,22,,,False
+replication,12,larger_high_0_8q,independent_pairs,1,156,23 22 71 58 147 146 143 144,22 23 58 71 143 144 146 147,22-23:2 58-71:2 143-144:2 146-147:2,8,16,,,False
+replication,13,coupled_8_4000801,coupled_v2,1,156,144 142 22 23 143 123 147 136,22 23 123 136 142 143 144 147,22-23:2 123-136:5 136-143:4 142-143:4 143-144:3,18,61,,,False
+replication,14,tiny_exact_0_2q,independent_pairs,2,156,143 144,143 144,143-144:2,2,16,,,False
+replication,15,coupled_8_4000800,coupled_v2,3,156,21 16 110 23 112 22 111 98,16 21 22 23 98 110 111 112,16-23:21 21-22:17 22-23:29 98-111:6 110-111:13 111-112:16,102,197,,,False
+replication,16,coupled_8_4000801,coupled_v2,3,156,109 110 143 144 98 112 147 111,98 109 110 111 112 143 144 147,98-111:13 109-110:17 110-111:12 111-112:17 143-144:3,62,185,,,False
+replication,17,larger_high_0_8q,independent_pairs,3,156,4 5 23 22 58 71 144 143,4 5 22 23 58 71 143 144,4-5:3 22-23:3 58-71:3 143-144:3,12,20,,,False
+replication,18,small_medium_0_4q,independent_pairs,1,156,22 23 143 144,22 23 143 144,22-23:2 143-144:2,4,16,,,False
+replication,19,coupled_8_4000802,coupled_v2,3,156,6 132 58 142 143 71 144 4,4 6 58 71 132 142 143 144,58-71:3 142-143:6 143-144:6,15,55,,,False
+replication,20,medium_high_0_6q,independent_pairs,2,156,23 22 58 71 143 144,22 23 58 71 143 144,22-23:2 58-71:2 143-144:2,6,16,,,False
+channel_pilot4,0,spread_4_8000400_t1_standard_p1_resource_pilot,channels,1,4,0 3 1 2,0 1 2 3,0-1:6 1-2:13 2-3:5,24,85,,,False
+channel_pilot4,1,spread_4_8000400_t1_warm_p1_resource_pilot,channels,1,4,0 3 1 2,0 1 2 3,0-1:6 1-2:13 2-3:5,24,80,,,False
+expanded_round1,0,offloading_8_9600802_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,1,channels_clustered_6_9601602_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,2,channels_clustered_6_9601600_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,202,,,False
+expanded_round1,3,channels_spread_6_9600601_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,4,channels_spread_6_9600601_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,5,channels_spread_6_9600602_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,193,,,False
+expanded_round1,6,channels_clustered_6_9601603_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,195,,,False
+expanded_round1,7,offloading_8_9600803_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,8,offloading_8_9600803_warm_p2,offloading,2,8,0 3 2 7 1 4 5 6,0 1 2 3 4 5 6 7,1-2:10 2-3:14 3-4:14 4-5:24 5-6:20 6-7:11,93,195,,,False
+expanded_round1,9,channels_spread_6_9600601_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:25 1-2:42 2-3:36 3-4:22 4-5:13,138,273,,,False
+expanded_round1,10,offloading_8_9600805_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,11,offloading_8_9600805_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,12,offloading_8_9600804_standard_p2,offloading,2,8,4 1 0 2 7 6 3 5,0 1 2 3 4 5 6 7,0-1:3 1-2:14 2-3:19 3-4:13 4-5:7 5-6:10 6-7:6,72,132,,,False
+expanded_round1,13,offloading_8_9600809_warm_p1,offloading,1,8,1 0 3 4 2 5 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:2 2-3:5 3-4:3,13,39,,,False
+expanded_round1,14,channels_spread_6_9600604_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,15,offloading_8_9600801_warm_p1,offloading,1,8,0 2 1 6 4 3 7 5,0 1 2 3 4 5 6 7,0-1:6 1-2:7 2-3:8 3-4:8 4-5:5 5-6:3 6-7:3,40,78,,,False
+expanded_round1,16,offloading_8_9600806_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,17,channels_clustered_6_9601601_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,203,,,False
+expanded_round1,18,offloading_8_9600808_standard_p1,offloading,1,8,0 2 1 4 3 5 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 3-4:3 4-5:2,10,22,,,False
+expanded_round1,19,offloading_8_9600809_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,20,offloading_8_9600808_standard_p2,offloading,2,8,0 2 1 4 3 5 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 3-4:3 4-5:2,10,25,,,False
+expanded_round1,21,offloading_8_9600802_warm_p2,offloading,2,8,0 2 1 5 3 4 6 7,0 1 2 3 4 5 6 7,0-1:12 1-2:11 2-3:12 3-4:13 4-5:3,51,111,,,False
+expanded_round1,22,channels_spread_6_9600600_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,23,offloading_8_9600804_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,24,offloading_8_9600800_warm_p1,offloading,1,8,0 1 3 2 5 4 6 7,0 1 2 3 4 5 6 7,1-2:2 2-3:3 4-5:3 5-6:2,10,24,,,False
+expanded_round1,25,channels_spread_6_9600604_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,313,,,False
+expanded_round1,26,channels_spread_6_9600603_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,320,,,False
+expanded_round1,27,offloading_8_9600801_standard_p1,offloading,1,8,0 2 1 6 4 3 7 5,0 1 2 3 4 5 6 7,0-1:6 1-2:7 2-3:8 3-4:8 4-5:5 5-6:3 6-7:3,40,73,,,False
+expanded_round1,28,offloading_8_9600808_warm_p2,offloading,2,8,0 2 1 4 3 5 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 3-4:3 4-5:2,10,25,,,False
+expanded_round1,29,channels_clustered_6_9601600_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,318,,,False
+expanded_round1,30,channels_spread_6_9600604_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,320,,,False
+expanded_round1,31,offloading_8_9600802_standard_p1,offloading,1,8,0 2 1 5 3 4 6 7,0 1 2 3 4 5 6 7,0-1:6 1-2:7 2-3:8 3-4:7 4-5:3,31,65,,,False
+expanded_round1,32,channels_spread_6_9600602_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,322,,,False
+expanded_round1,33,channels_clustered_6_9601601_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,34,channels_spread_6_9600601_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,207,,,False
+expanded_round1,35,channels_clustered_6_9601604_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,320,,,False
+expanded_round1,36,offloading_8_9600805_warm_p1,offloading,1,8,1 0 5 2 4 3 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:4 2-3:15 3-4:8 4-5:9 5-6:2,41,100,,,False
+expanded_round1,37,offloading_8_9600807_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,38,channels_spread_6_9600602_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,39,offloading_8_9600805_standard_p1,offloading,1,8,1 0 5 2 4 3 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:4 2-3:15 3-4:8 4-5:9 5-6:2,41,94,,,False
+expanded_round1,40,offloading_8_9600805_warm_p2,offloading,2,8,1 0 5 3 2 4 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:8 2-3:21 3-4:18 4-5:13 5-6:4,67,170,,,False
+expanded_round1,41,channels_clustered_6_9601600_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,42,channels_clustered_6_9601604_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,43,offloading_8_9600801_standard_p2,offloading,2,8,0 2 1 6 4 3 7 5,0 1 2 3 4 5 6 7,0-1:12 1-2:11 2-3:16 3-4:16 4-5:7 5-6:3 6-7:3,68,144,,,False
+expanded_round1,44,channels_clustered_6_9601602_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,319,,,False
+expanded_round1,45,offloading_8_9600809_standard_p2,offloading,2,8,1 0 3 4 2 5 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:2 2-3:5 3-4:3,13,37,,,False
+expanded_round1,46,offloading_8_9600800_warm_p2,offloading,2,8,0 2 1 3 5 4 6 7,0 1 2 3 4 5 6 7,1-2:3 2-3:2 4-5:5 5-6:4,14,40,,,False
+expanded_round1,47,offloading_8_9600806_warm_p1,offloading,1,8,0 1 4 2 3 6 7 5,0 1 2 3 4 5 6 7,1-2:2 2-3:3 3-4:3 4-5:2 5-6:5 6-7:3,18,43,,,False
+expanded_round1,48,channels_clustered_6_9601601_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,321,,,False
+expanded_round1,49,offloading_8_9600809_warm_p2,offloading,2,8,1 0 3 4 2 5 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:2 2-3:5 3-4:3,13,38,,,False
+expanded_round1,50,channels_clustered_6_9601604_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,321,,,False
+expanded_round1,51,channels_spread_6_9600600_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,52,channels_spread_6_9600603_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,53,offloading_8_9600800_standard_p1,offloading,1,8,0 1 3 2 5 4 6 7,0 1 2 3 4 5 6 7,1-2:2 2-3:3 4-5:3 5-6:2,10,22,,,False
+expanded_round1,54,offloading_8_9600807_warm_p2,offloading,2,8,0 2 4 1 5 3 6 7,0 1 2 3 4 5 6 7,0-1:8 1-2:7 2-3:7 3-4:5 4-5:3,30,82,,,False
+expanded_round1,55,offloading_8_9600800_standard_p2,offloading,2,8,0 2 1 3 5 4 6 7,0 1 2 3 4 5 6 7,1-2:3 2-3:2 4-5:5 5-6:4,14,40,,,False
+expanded_round1,56,offloading_8_9600801_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,57,offloading_8_9600802_warm_p1,offloading,1,8,0 2 1 5 3 4 6 7,0 1 2 3 4 5 6 7,0-1:6 1-2:7 2-3:8 3-4:7 4-5:3,31,67,,,False
+expanded_round1,58,channels_clustered_6_9601601_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,59,channels_clustered_6_9601604_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,208,,,False
+expanded_round1,60,offloading_8_9600804_standard_p1,offloading,1,8,5 1 0 3 4 7 2 6,0 1 2 3 4 5 6 7,0-1:3 1-2:8 2-3:7 3-4:6 4-5:6 5-6:5 6-7:5,40,68,,,False
+expanded_round1,61,channels_clustered_6_9601602_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,203,,,False
+expanded_round1,62,offloading_8_9600807_standard_p1,offloading,1,8,0 3 2 1 5 4 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 2-3:6 3-4:4 4-5:3,18,42,,,False
+expanded_round1,63,offloading_8_9600803_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,64,offloading_8_9600800_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,65,offloading_8_9600804_warm_p2,offloading,2,8,4 1 0 2 7 6 3 5,0 1 2 3 4 5 6 7,0-1:3 1-2:14 2-3:19 3-4:13 4-5:7 5-6:10 6-7:6,72,135,,,False
+expanded_round1,66,offloading_8_9600803_warm_p1,offloading,1,8,0 7 1 3 2 6 4 5,0 1 2 3 4 5 6 7,1-2:5 2-3:6 3-4:9 4-5:16 5-6:8 6-7:3,47,126,,,False
+expanded_round1,67,channels_clustered_6_9601603_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,68,channels_clustered_6_9601600_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,320,,,False
+expanded_round1,69,offloading_8_9600803_standard_p2,offloading,2,8,0 3 2 7 1 4 5 6,0 1 2 3 4 5 6 7,1-2:10 2-3:14 3-4:14 4-5:24 5-6:20 6-7:11,93,193,,,False
+expanded_round1,70,offloading_8_9600807_warm_p1,offloading,1,8,0 3 2 1 5 4 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 2-3:6 3-4:4 4-5:3,18,43,,,False
+expanded_round1,71,channels_clustered_6_9601604_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,193,,,False
+expanded_round1,72,offloading_8_9600809_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,73,offloading_8_9600807_standard_p2,offloading,2,8,0 2 4 1 5 3 6 7,0 1 2 3 4 5 6 7,0-1:8 1-2:7 2-3:7 3-4:5 4-5:3,30,81,,,False
+expanded_round1,74,offloading_8_9600806_warm_p2,offloading,2,8,0 1 2 4 5 6 7 3,0 1 2 3 4 5 6 7,1-2:4 2-3:4 3-4:3 4-5:3 5-6:5 6-7:3,22,75,,,False
+expanded_round1,75,offloading_8_9600806_standard_p2,offloading,2,8,0 1 2 4 5 6 7 3,0 1 2 3 4 5 6 7,1-2:4 2-3:4 3-4:3 4-5:3 5-6:5 6-7:3,22,75,,,False
+expanded_round1,76,channels_clustered_6_9601602_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,77,channels_spread_6_9600600_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,196,,,False
+expanded_round1,78,channels_spread_6_9600600_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,318,,,False
+expanded_round1,79,offloading_8_9600801_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,80,offloading_8_9600800_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,81,channels_spread_6_9600602_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,201,,,False
+expanded_round1,82,channels_spread_6_9600604_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,208,,,False
+expanded_round1,83,channels_clustered_6_9601603_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,84,channels_spread_6_9600600_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:25 1-2:42 2-3:36 3-4:22 4-5:13,138,272,,,False
+expanded_round1,85,channels_spread_6_9600603_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,203,,,False
+expanded_round1,86,channels_spread_6_9600603_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,87,channels_spread_6_9600603_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,323,,,False
+expanded_round1,88,channels_clustered_6_9601603_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,312,,,False
+expanded_round1,89,channels_clustered_6_9601602_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,209,,,False
+expanded_round1,90,channels_spread_6_9600604_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,194,,,False
+expanded_round1,91,channels_clustered_6_9601601_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,322,,,False
+expanded_round1,92,channels_clustered_6_9601600_warm_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,5,,,False
+expanded_round1,93,offloading_8_9600802_standard_p2,offloading,2,8,0 2 1 5 3 4 6 7,0 1 2 3 4 5 6 7,0-1:12 1-2:11 2-3:12 3-4:13 4-5:3,51,100,,,False
+expanded_round1,94,offloading_8_9600808_warm_p1,offloading,1,8,0 2 1 4 3 5 6 7,0 1 2 3 4 5 6 7,0-1:2 1-2:3 3-4:3 4-5:2,10,25,,,False
+expanded_round1,95,offloading_8_9600804_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,96,channels_spread_6_9600603_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,208,,,False
+expanded_round1,97,offloading_8_9600804_warm_p1,offloading,1,8,5 1 0 3 4 7 2 6,0 1 2 3 4 5 6 7,0-1:3 1-2:8 2-3:7 3-4:6 4-5:6 5-6:5 6-7:5,40,72,,,False
+expanded_round1,98,channels_spread_6_9600601_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,319,,,False
+expanded_round1,99,offloading_8_9600806_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,100,channels_clustered_6_9601603_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,193,,,False
+expanded_round1,101,channels_spread_6_9600600_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,207,,,False
+expanded_round1,102,offloading_8_9600808_standard_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,4,,,False
+expanded_round1,103,offloading_8_9600803_standard_p1,offloading,1,8,0 7 1 3 2 6 4 5,0 1 2 3 4 5 6 7,1-2:5 2-3:6 3-4:9 4-5:16 5-6:8 6-7:3,47,121,,,False
+expanded_round1,104,offloading_8_9600807_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,105,channels_spread_6_9600602_standard_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,313,,,False
+expanded_round1,106,channels_spread_6_9600601_warm_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,193,,,False
+expanded_round1,107,offloading_8_9600809_standard_p1,offloading,1,8,1 0 3 4 2 5 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:2 2-3:5 3-4:3,13,39,,,False
+expanded_round1,108,offloading_8_9600806_standard_p1,offloading,1,8,0 1 4 2 3 6 7 5,0 1 2 3 4 5 6 7,1-2:2 2-3:3 3-4:3 4-5:2 5-6:5 6-7:3,18,38,,,False
+expanded_round1,109,offloading_8_9600808_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,110,offloading_8_9600805_standard_p2,offloading,2,8,1 0 5 3 2 4 6 7,0 1 2 3 4 5 6 7,0-1:3 1-2:8 2-3:21 3-4:18 4-5:13 5-6:4,67,168,,,False
+expanded_round1,111,channels_spread_6_9600604_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,112,channels_clustered_6_9601603_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,311,,,False
+expanded_round1,113,channels_clustered_6_9601602_warm_p2,channels,2,6,5 4 3 0 1 2,0 1 2 3 4 5,0-1:27 1-2:46 2-3:36 3-4:24 4-5:13,146,320,,,False
+expanded_round1,114,channels_clustered_6_9601600_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,208,,,False
+expanded_round1,115,offloading_8_9600802_warm_p0,offloading,0,8,0 1 2 3 4 5 6 7,0 1 2 3 4 5 6 7,,0,5,,,False
+expanded_round1,116,channels_clustered_6_9601601_standard_p1,channels,1,6,4 5 0 3 1 2,0 1 2 3 4 5,0-1:13 1-2:28 2-3:22 3-4:10 4-5:5,78,194,,,False
+expanded_round1,117,offloading_8_9600801_warm_p2,offloading,2,8,0 2 1 6 4 3 7 5,0 1 2 3 4 5 6 7,0-1:12 1-2:11 2-3:16 3-4:16 4-5:7 5-6:3 6-7:3,68,147,,,False
+expanded_round1,118,channels_clustered_6_9601604_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False
+expanded_round1,119,channels_spread_6_9600602_standard_p0,channels,0,6,0 1 2 3 4 5,0 1 2 3 4 5,,0,4,,,False

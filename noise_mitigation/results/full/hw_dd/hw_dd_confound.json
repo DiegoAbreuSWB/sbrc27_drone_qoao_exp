@@ -1,0 +1,31 @@
+{
+  "excluded_independent_pairs_circuits": 12,
+  "execution_order": [
+    {
+      "job": "round1_basic",
+      "span_start_utc": "2026-11-08 07:32:35",
+      "span_stop_utc": "2026-11-08 07:32:47",
+      "span_type": "DoubleSliceSpan"
+    },
+    {
+      "job": "round1_suppressed",
+      "span_start_utc": "2026-11-08 07:32:51",
+      "span_stop_utc": "2026-11-08 07:33:03",
+      "span_type": "TwirledSliceSpanV2"
+    },
+    {
+      "job": "round2_basic",
+      "span_start_utc": "2026-11-08 07:49:52",
+      "span_stop_utc": "2026-11-08 07:50:04",
+      "span_type": "DoubleSliceSpan"
+    },
+    {
+      "job": "round2_suppressed",
+      "span_start_utc": "2026-11-08 07:50:04",
+      "span_stop_utc": "2026-11-08 07:50:17",
+      "span_type": "TwirledSliceSpanV2"
+    }
+  ],
+  "basic_before_suppressed_in_both_rounds": true,
+  "statement": "Execution-order confound: in BOTH rounds the basic job executed before the suppressed job (execution spans), although submission order was inverted in round 2. Both rounds ran in the same calibration window. DD and gate twirling were enabled together and the DD sequence was not recorded. Any suppressed-basic difference is therefore confounded with execution order/time-within-window and cannot be attributed to DD or to twirling separately."
+}

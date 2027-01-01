@@ -1,0 +1,19 @@
+{
+ "selector": "sel_esp",
+ "rule": "maximise log ESP (gates + readout, calibrated errors of the day); ties -> fewer two-qubit gates",
+ "allow_fractional": false,
+ "allow_fractional_reason": "E2 runs on the backend without fractional gates (use_fractional_gates=False), the same mode as R1, so that every E2 arm (including DD/twirling) uses the same native gate set; design choice, not a result",
+ "candidate_pool": "transpilation_study_v3.candidate_thunks (presets opt0-3, opt3 trivial/dense/sabre, true CZ swap networks on the 3 best lines, S0 executed); inoperable elements removed by swapnet.build_targets on the day calibration",
+ "decided_by": "pre-registered rule (results/v3/preregistration.json T09.decision and docs/03_execution_plan.md T09: if the fitted noise model fails acceptance, C3 uses only the ESP ranking). T09 acceptance FAILED (offloading bias CI excludes 0; noise_fit.json).",
+ "decided_before_results": "frozen while transpilation_study_v3 phase 1 was running (87/240 tasks, only progress lines read); no transpilation_v3_selection/candidates CSV existed",
+ "frozen_utc": "2026-12-14T03:01:31+00:00",
+ "code_sha256": {
+  "c3_select.py": "f1536551efc61323e7e679fd220a4aaa2bb8bed0f827e62a07c2b4ebb5548f58",
+  "transpilation_study_v3.py": "90cd11afe15b8d5fcf9f8dd9e8cdd900d344a27f9e873bd8d07137b8843bc183",
+  "swapnet.py": "a5b2ea283c6a054c57814f95627b6449e1b9981bb055592800098bc1904be488",
+  "common.py": "93e9f36565dd803e10dc7e446541894e3d918cae9df436e7d6326c9231467c77",
+  "transpilation_study.py": "a27336a79a7e5942c3209ff3a724d2ea5703eedd68bc5baab243dde5c23abb29"
+ },
+ "mo_weights": null,
+ "note": "selector for E2 arm S_CA; the offline C3 evaluation (all selectors) is reported regardless of this choice"
+}

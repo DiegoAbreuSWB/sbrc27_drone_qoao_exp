@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-08T22:15:07.066310+00:00",
+  "selection": "All 24/32/48/64-link cases already generated, no replacement.",
+  "rationale": "Supplementary ablation after observing poor one-pass weak-start block results. Explicit exploratory sensitivity test, not part of the original preregistered confirmatory comparisons.",
+  "initialization": "16-start classical local search; no exact-solver initialization.",
+  "block_size": 8,
+  "blocks_per_case": 1,
+  "depth": 2,
+  "candidate_selection": "No baseline injection. Evaluate full original cost of sampled/refined subproblem candidates, then report incumbent retention separately.",
+  "reference": "Best known classical solution, not an optimum unless separately certified.",
+  "source_sha256": "3ef1a54445f26144f9f25b1bb1c85d6eca2f15993c0c0dbfd3c114311370bafa"
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "spread_6_8000600_t1_standard_p1",
+    "ansatz": "standard",
+    "depth_p": 1,
+    "compiled_depth": 191,
+    "operations": {
+      "sx": 171,
+      "rz": 90,
+      "cz": 78,
+      "measure": 6,
+      "x": 4,
+      "barrier": 1
+    },
+    "two_qubit_gates": 78,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  },
+  {
+    "id": "spread_6_8000600_t1_standard_p2",
+    "ansatz": "standard",
+    "depth_p": 2,
+    "compiled_depth": 336,
+    "operations": {
+      "sx": 316,
+      "rz": 176,
+      "cz": 150,
+      "x": 11,
+      "measure": 6,
+      "barrier": 1
+    },
+    "two_qubit_gates": 150,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  },
+  {
+    "id": "spread_6_8000600_t1_standard_p3",
+    "ansatz": "standard",
+    "depth_p": 3,
+    "compiled_depth": 383,
+    "operations": {
+      "sx": 415,
+      "rz": 259,
+      "cz": 188,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    },
+    "two_qubit_gates": 188,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  },
+  {
+    "id": "spread_6_8000600_t1_warm_p1",
+    "ansatz": "warm",
+    "depth_p": 1,
+    "compiled_depth": 188,
+    "operations": {
+      "sx": 170,
+      "rz": 97,
+      "cz": 78,
+      "x": 10,
+      "measure": 6,
+      "barrier": 1
+    },
+    "two_qubit_gates": 78,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  },
+  {
+    "id": "spread_6_8000600_t1_warm_p2",
+    "ansatz": "warm",
+    "depth_p": 2,
+    "compiled_depth": 335,
+    "operations": {
+      "sx": 316,
+      "rz": 182,
+      "cz": 150,
+      "x": 16,
+      "measure": 6,
+      "barrier": 1
+    },
+    "two_qubit_gates": 150,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  },
+  {
+    "id": "spread_6_8000600_t1_warm_p3",
+    "ansatz": "warm",
+    "depth_p": 3,
+    "compiled_depth": 390,
+    "operations": {
+      "sx": 414,
+      "rz": 267,
+      "cz": 188,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    },
+    "two_qubit_gates": 188,
+    "meaning": "Snapshot FakeFez physical qubits 0..5; recompile to live target at submission."
+  }
+]

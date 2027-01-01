@@ -1,0 +1,34 @@
+{
+ "channels": {
+  "circuits": 40,
+  "spearman_rho": 0.9537480105768925,
+  "spearman_p": 1.9618498532604566e-21,
+  "mean_sim": 0.19428360227725971,
+  "mean_ibm": 0.1075927734375,
+  "mean_ideal": 0.29400840206373535,
+  "sim_overestimates_ibm": 36,
+  "mean_tv_sim_vs_ibm": 0.26831192019129607
+ },
+ "offloading": {
+  "circuits": 40,
+  "spearman_rho": 0.9807656393360005,
+  "spearman_p": 1.4272604853217546e-28,
+  "mean_sim": 0.2777446692748808,
+  "mean_ibm": 0.241650390625,
+  "mean_ideal": 0.3286389301140151,
+  "sim_overestimates_ibm": 27,
+  "mean_tv_sim_vs_ibm": 0.17351252224115482
+ },
+ "esp_selector_choices": {
+  "S6_frac_noise_aware": 80
+ },
+ "esp_selector": {
+  "mean_two_qubit": 38.1375,
+  "s0_two_qubit": 73.5,
+  "mean_tv": 0.0627321482843223,
+  "s0_tv": 0.15422683823761957,
+  "tv_better": 80,
+  "n": 80
+ },
+ "esp_vs_tv_spearman": 0.8415195832994439
+}

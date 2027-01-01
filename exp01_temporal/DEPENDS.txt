@@ -1,0 +1,35 @@
+EXP-01 / HPC-01 - repository code imported at run time (all read-only; paths relative to the repo root,
+located from exp01_temporal/ via Path(__file__)). The repo root must be importable (sys.path) and the
+folder layout below must be preserved in the container image.
+
+Packages / modules imported by the run path (hpc_module.run_task / calibrate / analyze):
+  qaoa_core/                    (package; __init__, problem, sim, backend, train, variants, metrics, stats)
+      used: Problem, bits_table, index_of_bits, SamplingBackend, CostOracle, TrainConfig, train, make_starts,
+            linear_ramp, variants.select_lr_delta, metrics.evaluate_distribution, stats.{paired_test, bootstrap_ci, holm}
+  uav_channel_reconfiguration/model.py      (imported as module `model`; channel scenario, build_model,
+                                             received_powers, all_energies, local_search, local_refinement_map)
+  complexity_study/models.py                (imported as module `models`; coupled_instance, cells)
+      -> which imports ibm_quantum/article_model/run_article_extended_experiments.py (as `base`:
+         Task, assignment_cost, greedy_arrival, ... ; shared offloading cost model, import has no side effects)
+
+Imported only by the consistency test exp01_temporal/test_exp01.py (not by the HPC run path):
+  effectiveness_study/channels.py (long_trajectory)  -> effectiveness_study/campaign.py (creates
+      effectiveness_study/results/ if missing: do not run the test inside a read-only image)
+  temporal_adaptive/run_temporal_adaptive.py (build_windows, C2 QUBO sequence)
+
+Third-party: numpy, scipy (>= 1.12 for optimize.isotonic_regression; stats.spearmanr, wilcoxon),
+pandas, matplotlib (analysis only). Qiskit is NOT needed (qaoa_core simulates with numpy).
+Verified with: Python 3.12.14, numpy 2.5.0, scipy 1.18.0, pandas 3.1.1, matplotlib 3.11.2.
+
+Environment: OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, MKL_NUM_THREADS=1, RAYON_NUM_THREADS=1
+(set by run_local.py; one task is single-threaded, ~15-60 s, < 300 MB).
+
+Files of this experiment:
+  exp01_scenarios.py   scenario generators S0-S7 (+ extended intensity variants), per-window QUBOs
+  exp01_core.py        indicators, evaluator, shot-based trainer, policies, pair study, LR calibration
+  hpc_module.py        HPC contract (EXPERIMENT_ID, list_tasks, run_task, calibrate, analyze)
+  exp01_analysis.py    tables / statistics / figures
+  profiles.py          PROFILES = {smoke, standard, extended}
+  run_local.py         local driver (atomic per-task JSON, resume, stages, analyze)
+  prereg.py            writes preregistration.json
+  calibration/standard.json   frozen DEV calibration of the standard run (input of the extended profile)

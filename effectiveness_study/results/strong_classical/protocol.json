@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-08T22:07:20.132487+00:00",
+  "selection": "All 84 new channel scale instances for CP-SAT; first seed per geometry at 32/48/64 for SDP.",
+  "cp_time_limit_s": 3.0,
+  "workers": 1,
+  "coefficient_scale": 1000000,
+  "cp_rounding_bound": "Sum of absolute coefficient rounding errors. Original optimum lower bound = noise + CP bound / scale - rounding_error. Exact CP status is not labeled exact for original real-valued model.",
+  "sdp": "Numerical SDP objective is not certified. Only rounded assignments are used as primal candidates.",
+  "source_sha256": "d69a9c8e020c5da0f07e96ae14eeb38a869065b726351c62f3dcbd0cae3862ea"
+}

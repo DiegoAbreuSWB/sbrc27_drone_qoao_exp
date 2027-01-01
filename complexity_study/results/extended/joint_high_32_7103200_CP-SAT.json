@@ -1,0 +1,255 @@
+{
+  "case": {
+    "id": "joint_high_32_7103200",
+    "family": "joint",
+    "n": 32,
+    "seed": 7103200,
+    "level": "high"
+  },
+  "solver": "CP-SAT",
+  "metadata": {
+    "status": "OPTIMAL",
+    "nodes": 2071,
+    "runtime_s": 0.34385049995034933
+  },
+  "events": [
+    {
+      "time_s": 0.0006092999828979373,
+      "cost": null,
+      "bound": 357.0,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.003113799961283803,
+      "cost": 1917.5,
+      "bound": 357.0,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.16800920001696795,
+      "cost": 1917.5,
+      "bound": 1400.5,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.18830200005322695,
+      "cost": 1915.5,
+      "bound": 1400.5,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.19335580000188202,
+      "cost": 1915.5,
+      "bound": 1506.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.20551200001500547,
+      "cost": 1619.5,
+      "bound": 1506.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.2178449999773875,
+      "cost": 1619.5,
+      "bound": 1513.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.25688909995369613,
+      "cost": 1613.0,
+      "bound": 1513.0,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.2619782000547275,
+      "cost": 1613.0,
+      "bound": 1523.5,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.280689200037159,
+      "cost": 1578.0,
+      "bound": 1523.5,
+      "label": "cp_incumbent"
+    },
+    {
+      "time_s": 0.2896082999650389,
+      "cost": 1578.0,
+      "bound": 1525.5,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.29108869994524866,
+      "cost": 1578.0,
+      "bound": 1528.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.29774629999883473,
+      "cost": 1578.0,
+      "bound": 1533.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.30738040001597255,
+      "cost": 1578.0,
+      "bound": 1537.5,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.31415029999334365,
+      "cost": 1578.0,
+      "bound": 1538.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.3203726999927312,
+      "cost": 1578.0,
+      "bound": 1563.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.32714129996020347,
+      "cost": 1578.0,
+      "bound": 1568.0,
+      "label": "cp_bound"
+    },
+    {
+      "time_s": 0.33991850004531443,
+      "cost": 1568.0,
+      "bound": 1568.0,
+      "label": "cp_incumbent"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_1",
+      2
+    ],
+    "1": [
+      "local",
+      0
+    ],
+    "2": [
+      "local",
+      2
+    ],
+    "3": [
+      "edge_0",
+      0
+    ],
+    "4": [
+      "local",
+      1
+    ],
+    "5": [
+      "local",
+      3
+    ],
+    "6": [
+      "edge_1",
+      1
+    ],
+    "7": [
+      "local",
+      0
+    ],
+    "8": [
+      "edge_0",
+      5
+    ],
+    "9": [
+      "edge_1",
+      2
+    ],
+    "10": [
+      "local",
+      0
+    ],
+    "11": [
+      "local",
+      1
+    ],
+    "12": [
+      "edge_0",
+      4
+    ],
+    "13": [
+      "edge_0",
+      4
+    ],
+    "14": [
+      "cloud",
+      1
+    ],
+    "15": [
+      "edge_1",
+      0
+    ],
+    "16": [
+      "edge_1",
+      3
+    ],
+    "17": [
+      "local",
+      2
+    ],
+    "18": [
+      "edge_0",
+      2
+    ],
+    "19": [
+      "edge_1",
+      1
+    ],
+    "20": [
+      "local",
+      2
+    ],
+    "21": [
+      "edge_0",
+      3
+    ],
+    "22": [
+      "local",
+      0
+    ],
+    "23": [
+      "edge_0",
+      2
+    ],
+    "24": [
+      "edge_1",
+      4
+    ],
+    "25": [
+      "local",
+      1
+    ],
+    "26": [
+      "local",
+      2
+    ],
+    "27": [
+      "cloud",
+      0
+    ],
+    "28": [
+      "local",
+      2
+    ],
+    "29": [
+      "local",
+      0
+    ],
+    "30": [
+      "cloud",
+      0
+    ],
+    "31": [
+      "local",
+      3
+    ]
+  }
+}

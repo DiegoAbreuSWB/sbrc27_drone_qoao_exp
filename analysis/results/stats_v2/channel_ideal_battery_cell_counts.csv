@@ -1,0 +1,5 @@
+family,cells,cells_qaoa_mean_above_p0,cells_qaoa_mean_below_p0,cells_significant_qaoa_better,cells_significant_qaoa_worse,cells_qaoa_above_p0_at_snapshot0,type_label
+CI-cell-p_opt-raw,54,52,2,43,0,18,SIM-ID
+CI-cell-p_opt-refined,54,2,52,0,10,2,SIM-ID
+CI-cell-p_q5-raw,36,34,2,26,0,0,SIM-ID
+CI-cell-p_q5-refined,36,0,36,0,7,0,SIM-ID

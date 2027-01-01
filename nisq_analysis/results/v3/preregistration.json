@@ -1,0 +1,117 @@
+{
+  "track": "TA2_compilation_v3 (T03 + T09 + offline core of C3)",
+  "written_utc": "2026-12-13T23:01:59.707806+00:00",
+  "status": "written BEFORE any full run of noise_calibration.py, transpilation_study_v3.py, calibration_aware.py and resource_scaling_v3.py; only --smoke runs of noise_calibration.py had been executed",
+  "script_sha256_at_registration": {
+    "common.py": "93e9f36565dd803e10dc7e446541894e3d918cae9df436e7d6326c9231467c77",
+    "error_maps.py": "c8be6e975b2c4b07325ce0b9192e171c78202111ae98b18fa4ec963f430fd06a",
+    "fetch_calibration_history.py": "3dd207b97eee6813c38d413cf6f276ad97534215b3793e96eda268c27c2e02d5",
+    "maps.py": "d4a6836df7b0295ac81a7191fee7aa6cb290c7e7e9180da6f54dd1bd7207ef34",
+    "noise_calibration.py": "89c19080339911a3721458c9406d65fc9d3ce32337f57ff5cfa1c0db39cd9954",
+    "readout_mitigation.py": "f8d22bedae8d653916240ba18e45723b8bad9aa40d44aec0789d4f590344ac9f",
+    "resource_scaling.py": "0ca49825102dd93446403feafe783c098aa2db51944d050456afc13c3b36397f",
+    "summarize.py": "813cabb858904d4be984354090f16d195d96954cc2cbd114ebeac5ba80396545",
+    "swapnet.py": "89cde09b471d463ef43481fb15c07411181939b779eae132ac0a9a4f3452bdb3",
+    "transpilation_study.py": "a27336a79a7e5942c3209ff3a724d2ea5703eedd68bc5baab243dde5c23abb29"
+  },
+  "scripts_not_yet_written": [
+    "transpilation_study_v3.py",
+    "calibration_aware.py",
+    "resource_scaling_v3.py",
+    "../tests/test_swapnet.py"
+  ],
+  "labels": {
+    "[HW]": "hardware measured (round 1, read-only)",
+    "[SIM-ID]": "ideal simulation",
+    "[SIM-R]": "noisy density-matrix simulation",
+    "[COMP]": "compile-only metric",
+    "[PROJ]": "projection (errors x lambda)",
+    "[HIP]": "hypothesis"
+  },
+  "statistics": {
+    "unit": "instance (circuit-level values are averaged per instance before tests; shots are never the unit)",
+    "tests": "two-sided paired Wilcoxon signed-rank on instance means; Holm correction within each declared family",
+    "ci": "percentile bootstrap 95% (2000 resamples), resampling instances (cluster bootstrap)",
+    "effect_size": "rank-biserial correlation and median paired difference"
+  },
+  "instance_split": {
+    "seed": 20261214,
+    "rule": "stratified by problem/family: offloading 5/5, channels spread 3/2, clustered 2/3 (dev/test)",
+    "dev_train": [
+      "channels_clustered_6_9601602",
+      "channels_clustered_6_9601603",
+      "channels_spread_6_9600600",
+      "channels_spread_6_9600602",
+      "channels_spread_6_9600604",
+      "offloading_8_9600801",
+      "offloading_8_9600804",
+      "offloading_8_9600805",
+      "offloading_8_9600806",
+      "offloading_8_9600807"
+    ],
+    "test": [
+      "channels_clustered_6_9601600",
+      "channels_clustered_6_9601601",
+      "channels_clustered_6_9601604",
+      "channels_spread_6_9600601",
+      "channels_spread_6_9600603",
+      "offloading_8_9600800",
+      "offloading_8_9600802",
+      "offloading_8_9600803",
+      "offloading_8_9600808",
+      "offloading_8_9600809"
+    ],
+    "use": "T09 trains on dev and is evaluated on test; C3 fits selector weights on dev (window W3=S5) and evaluates on test (W3) and on held-out windows W1 (S2) and W2 (S3)"
+  },
+  "T03_acceptance": {
+    "a": "exact swap networks (modes cz, frac_naive, frac_merged): compiled two-qubit count == theoretical count in 100% of compiled networks (assert); o3 recipe: count <= theory (assert)",
+    "b": "no network uses a qubit or two-qubit edge outside its line (assert)",
+    "c": "noiseless TV to the logical circuit <= 1e-5 for every compiled candidate (assert)",
+    "d": "no ESP = -inf outside R0 (prefix opt1 reproduction) in resource_scaling_v3; no candidate uses an inoperable element (CZ 32-33, qubits 72/148, error >= 0.5)",
+    "e": "auditor diagnostic (A7 table, opt3 without ElidePermutations on the v2 good_line): n=64 p=1 true network 6047 2q / log10 ESP -18.32, fractional -24.52, R2 noise-aware -31.29 (v2 target); reproduced within +-1% or the difference explained"
+  },
+  "T09": {
+    "model_family": "snapshot S5 NoiseModel.from_backend + analytic readout; knobs s2, s1, sro, sT and idle relaxation on/off",
+    "objective": "NLL per shot of round-1 counts on the 60 training circuits (dev instances)",
+    "H_T09a": "out-of-sample (test instances, p>0, per problem) mean bias sim-HW of p_quality5 has a 95% CI containing 0 [HIP]",
+    "H_T09b": "out-of-sample Spearman(sim, HW) of p_quality5 > Spearman(ideal, HW) on the same circuits, per problem [HIP]",
+    "expectation": "the unfitted model is optimistic (A7 F3), so s2 > 1 and/or sro > 1 [HIP]",
+    "decision": "If H_T09a and H_T09b hold for both problems, the primary C3 evaluation world is the fitted model; otherwise the primary world is the unfitted snapshot model (v2 compatible) and the failure is reported; both worlds are reported in any case"
+  },
+  "C3_offline": {
+    "pool": "per circuit and calibration window: S0 executed; presets opt0..3 default layout; opt3 with trivial/dense/sabre layout; fractional noise-aware opt3; each with 20 transpiler seeds; true swap networks (CZ exact on top-3 lines and on the prefix, CZ o3 recipe, CZ with problem-aware logical order, fractional naive/merged/o3)",
+    "windows": {
+      "W1": "S2 (S1==S2)",
+      "W2": "S3",
+      "W3": "S5 (S4==S5; round-1 execution window; dev window)"
+    },
+    "selectors": [
+      "max ESP",
+      "max duration-aware ESP",
+      "multiobjective S=a*N2q+b*D2q+c*E+d*T (pool-normalised, weights on the simplex, fit on dev/W3 by minimum mean regret)"
+    ],
+    "primary_outcome": "instance mean of regret = simulated TV-to-ideal of the selected candidate minus the best simulated TV in its pool, test instances, W3, p>0 circuits",
+    "secondary_outcomes": [
+      "same on W1 and W2 (held-out calibration windows)",
+      "p_quality5 of the selected candidate",
+      "fraction of circuits where the selector picks the pool best (and within 0.005 TV)",
+      "Spearman within pools between each compile metric and simulated TV"
+    ],
+    "H_C3a": "ESP selection beats the executed S0 (lower simulated TV) on test instances (paired Wilcoxon) [HIP]",
+    "H_C3b": "the multiobjective selector is NOT significantly better than ESP selection on test instances (null expectation) [HIP]",
+    "H_C3c": "duration-aware ESP selection has regret <= ESP selection [HIP, directional]",
+    "H_C3d": "structure: for sparse offloading (n=8) the pool-best candidate is a routed/noise-aware compilation in >= 80% of p>0 circuits; for dense channels at n=6 routed compilations also win (A7), while at n >= 32 (compile-only) the true CZ swap network has higher ESP than noise-aware routing [HIP]",
+    "H_C3e": "within-pool Spearman(-log ESP, simulated TV) > Spearman(two-qubit count, simulated TV) [HIP, directional]",
+    "families_for_holm": [
+      "selector comparisons per window (ESP vs S0, MO vs ESP, durESP vs ESP, ESP vs preset-opt3-seed0)"
+    ]
+  },
+  "scaling": {
+    "instances": "v2: channels spread n=8,12,16,24,32,48,64 (seed 9400000+n), previous=alternating, gamma=.7, beta=.3, p=1,2; plus a sparse offloading coupled_v2 family (n=8,16,32,64, seeds 9620000+n) and a channel pruning density sweep (retain 1.0/0.95/0.9/0.7 at n=16,32) [COMP]",
+    "H_S1": "true CZ swap network has higher log10 ESP than noise-aware opt3 routing (best of seeds) for complete channel QUBOs at n >= 32 [HIP]",
+    "H_S2": "the naive fractional network (RZZ + SWAP) has lower ESP than the CZ network at n=64 (A7) [HIP]",
+    "H_S3": "for the sparse offloading family noise-aware routing has higher ESP than the true swap network at every n [HIP]",
+    "projections": "lambda in {1, 0.5, 0.2, 0.1}, labelled [PROJ]; inoperable -> -inf with count"
+  },
+  "integrity": "no result is tuned to favour QAOA or any compilation strategy; negative and null results are reported; hardware data are read-only; no IBM contact"
+}

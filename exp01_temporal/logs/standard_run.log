@@ -1,0 +1,636 @@
+[2026-12-14T13:16:31.935811+00:00] stage dev: 168 tasks, 0 already complete, 168 to run
+[2026-12-14T13:16:40.888119+00:00] dev 1/168 dev__channels__S0__spread__dev000__71000000 task_wall=7.9s elapsed=0.1min eta=24.9min
+[2026-12-14T13:16:40.991233+00:00] dev 2/168 dev__channels__S0__spread__dev002__71000002 task_wall=8.0s elapsed=0.2min eta=12.5min
+[2026-12-14T13:16:41.074584+00:00] dev 3/168 dev__channels__S0__clustered__dev000__71001000 task_wall=8.0s elapsed=0.2min eta=8.4min
+[2026-12-14T13:16:41.312768+00:00] dev 4/168 dev__channels__S0__spread__dev001__71000001 task_wall=8.3s elapsed=0.2min eta=6.4min
+[2026-12-14T13:16:47.588527+00:00] dev 5/168 dev__channels__S0__clustered__dev001__71001001 task_wall=6.7s elapsed=0.3min eta=8.5min
+[2026-12-14T13:16:47.595813+00:00] dev 6/168 dev__channels__S0__clustered__dev002__71001002 task_wall=6.6s elapsed=0.3min eta=7.0min
+[2026-12-14T13:16:47.654107+00:00] dev 7/168 dev__channels__S0__corridor__dev000__71002000 task_wall=6.6s elapsed=0.3min eta=6.0min
+[2026-12-14T13:16:47.807331+00:00] dev 8/168 dev__channels__S0__corridor__dev001__71002001 task_wall=6.5s elapsed=0.3min eta=5.3min
+[2026-12-14T13:16:53.623761+00:00] dev 9/168 dev__channels__S0__corridor__dev002__71002002 task_wall=6.0s elapsed=0.4min eta=6.4min
+[2026-12-14T13:16:53.734932+00:00] dev 10/168 dev__channels__S0__crossing__dev000__71003000 task_wall=6.1s elapsed=0.4min eta=5.7min
+[2026-12-14T13:16:53.826532+00:00] dev 11/168 dev__channels__S0__crossing__dev001__71003001 task_wall=6.2s elapsed=0.4min eta=5.2min
+[2026-12-14T13:16:53.910724+00:00] dev 12/168 dev__channels__S0__crossing__dev002__71003002 task_wall=6.1s elapsed=0.4min eta=4.8min
+[2026-12-14T13:17:01.818699+00:00] dev 13/168 dev__channels__S1__spread__dev000__71010000 task_wall=8.2s elapsed=0.5min eta=5.9min
+[2026-12-14T13:17:02.064698+00:00] dev 14/168 dev__channels__S1__spread__dev002__71010002 task_wall=8.2s elapsed=0.5min eta=5.5min
+[2026-12-14T13:17:02.143577+00:00] dev 15/168 dev__channels__S1__clustered__dev000__71011000 task_wall=8.2s elapsed=0.5min eta=5.1min
+[2026-12-14T13:17:02.284333+00:00] dev 16/168 dev__channels__S1__spread__dev001__71010001 task_wall=8.5s elapsed=0.5min eta=4.8min
+[2026-12-14T13:17:08.764519+00:00] dev 17/168 dev__channels__S1__clustered__dev001__71011001 task_wall=6.9s elapsed=0.6min eta=5.5min
+[2026-12-14T13:17:09.052177+00:00] dev 18/168 dev__channels__S1__clustered__dev002__71011002 task_wall=7.0s elapsed=0.6min eta=5.2min
+[2026-12-14T13:17:09.362473+00:00] dev 19/168 dev__channels__S1__corridor__dev001__71012001 task_wall=7.1s elapsed=0.6min eta=4.9min
+[2026-12-14T13:17:09.427633+00:00] dev 20/168 dev__channels__S1__corridor__dev000__71012000 task_wall=7.3s elapsed=0.6min eta=4.6min
+[2026-12-14T13:17:24.761778+00:00] dev 21/168 dev__channels__S1__corridor__dev002__71012002 task_wall=16.0s elapsed=0.9min eta=6.2min
+[2026-12-14T13:17:25.505150+00:00] dev 22/168 dev__channels__S1__crossing__dev000__71013000 task_wall=16.4s elapsed=0.9min eta=5.9min
+[2026-12-14T13:17:26.148271+00:00] dev 23/168 dev__channels__S1__crossing__dev002__71013002 task_wall=16.7s elapsed=0.9min eta=5.7min
+[2026-12-14T13:17:26.165277+00:00] dev 24/168 dev__channels__S1__crossing__dev001__71013001 task_wall=16.8s elapsed=0.9min eta=5.4min
+[2026-12-14T13:17:42.258998+00:00] dev 25/168 dev__channels__S2__spread__dev000__71020000 task_wall=17.5s elapsed=1.2min eta=6.7min
+[2026-12-14T13:17:42.680309+00:00] dev 26/168 dev__channels__S2__spread__dev001__71020001 task_wall=17.2s elapsed=1.2min eta=6.4min
+[2026-12-14T13:17:43.343279+00:00] dev 27/168 dev__channels__S2__clustered__dev000__71021000 task_wall=17.2s elapsed=1.2min eta=6.2min
+[2026-12-14T13:17:43.551588+00:00] dev 28/168 dev__channels__S2__spread__dev002__71020002 task_wall=17.4s elapsed=1.2min eta=6.0min
+[2026-12-14T13:18:00.947429+00:00] dev 29/168 dev__channels__S2__clustered__dev001__71021001 task_wall=18.7s elapsed=1.5min eta=7.1min
+[2026-12-14T13:18:01.502676+00:00] dev 30/168 dev__channels__S2__clustered__dev002__71021002 task_wall=18.8s elapsed=1.5min eta=6.9min
+[2026-12-14T13:18:02.141860+00:00] dev 31/168 dev__channels__S2__corridor__dev000__71022000 task_wall=18.8s elapsed=1.5min eta=6.6min
+[2026-12-14T13:18:02.294575+00:00] dev 32/168 dev__channels__S2__corridor__dev001__71022001 task_wall=18.7s elapsed=1.5min eta=6.4min
+[2026-12-14T13:18:18.363006+00:00] dev 33/168 dev__channels__S2__corridor__dev002__71022002 task_wall=17.4s elapsed=1.8min eta=7.3min
+[2026-12-14T13:18:18.744249+00:00] dev 34/168 dev__channels__S2__crossing__dev000__71023000 task_wall=17.2s elapsed=1.8min eta=7.0min
+[2026-12-14T13:18:19.311609+00:00] dev 35/168 dev__channels__S2__crossing__dev001__71023001 task_wall=17.2s elapsed=1.8min eta=6.8min
+[2026-12-14T13:18:19.441490+00:00] dev 36/168 dev__channels__S2__crossing__dev002__71023002 task_wall=17.1s elapsed=1.8min eta=6.6min
+[2026-12-14T13:18:33.932754+00:00] dev 37/168 dev__channels__S3__spread__dev000__71030000 task_wall=15.6s elapsed=2.0min eta=7.2min
+[2026-12-14T13:18:34.182571+00:00] dev 38/168 dev__channels__S3__spread__dev001__71030001 task_wall=15.4s elapsed=2.0min eta=7.0min
+[2026-12-14T13:18:34.945907+00:00] dev 39/168 dev__channels__S3__spread__dev002__71030002 task_wall=15.6s elapsed=2.1min eta=6.8min
+[2026-12-14T13:18:35.177203+00:00] dev 40/168 dev__channels__S3__clustered__dev000__71031000 task_wall=15.7s elapsed=2.1min eta=6.6min
+[2026-12-14T13:18:49.991640+00:00] dev 41/168 dev__channels__S3__clustered__dev001__71031001 task_wall=16.0s elapsed=2.3min eta=7.1min
+[2026-12-14T13:18:50.374639+00:00] dev 42/168 dev__channels__S3__clustered__dev002__71031002 task_wall=16.2s elapsed=2.3min eta=6.9min
+[2026-12-14T13:18:51.183594+00:00] dev 43/168 dev__channels__S3__corridor__dev000__71032000 task_wall=16.2s elapsed=2.3min eta=6.7min
+[2026-12-14T13:18:51.300806+00:00] dev 44/168 dev__channels__S3__corridor__dev001__71032001 task_wall=16.1s elapsed=2.3min eta=6.5min
+[2026-12-14T13:19:06.917370+00:00] dev 45/168 dev__channels__S3__corridor__dev002__71032002 task_wall=16.9s elapsed=2.6min eta=7.1min
+[2026-12-14T13:19:07.359120+00:00] dev 46/168 dev__channels__S3__crossing__dev000__71033000 task_wall=17.0s elapsed=2.6min eta=6.9min
+[2026-12-14T13:19:08.066913+00:00] dev 47/168 dev__channels__S3__crossing__dev001__71033001 task_wall=16.9s elapsed=2.6min eta=6.7min
+[2026-12-14T13:19:08.095963+00:00] dev 48/168 dev__channels__S3__crossing__dev002__71033002 task_wall=16.8s elapsed=2.6min eta=6.5min
+[2026-12-14T13:19:22.512172+00:00] dev 49/168 dev__channels__S4__spread__dev000__71040000 task_wall=15.6s elapsed=2.8min eta=6.9min
+[2026-12-14T13:19:22.939523+00:00] dev 50/168 dev__channels__S4__spread__dev001__71040001 task_wall=15.6s elapsed=2.9min eta=6.7min
+[2026-12-14T13:19:23.735418+00:00] dev 51/168 dev__channels__S4__spread__dev002__71040002 task_wall=15.7s elapsed=2.9min eta=6.6min
+[2026-12-14T13:19:23.799021+00:00] dev 52/168 dev__channels__S4__clustered__dev000__71041000 task_wall=15.7s elapsed=2.9min eta=6.4min
+[2026-12-14T13:19:37.914509+00:00] dev 53/168 dev__channels__S4__clustered__dev001__71041001 task_wall=15.4s elapsed=3.1min eta=6.7min
+[2026-12-14T13:19:38.318266+00:00] dev 54/168 dev__channels__S4__clustered__dev002__71041002 task_wall=15.4s elapsed=3.1min eta=6.6min
+[2026-12-14T13:19:39.147661+00:00] dev 55/168 dev__channels__S4__corridor__dev001__71042001 task_wall=15.3s elapsed=3.1min eta=6.4min
+[2026-12-14T13:19:39.187873+00:00] dev 56/168 dev__channels__S4__corridor__dev000__71042000 task_wall=15.4s elapsed=3.1min eta=6.2min
+[2026-12-14T13:19:54.882861+00:00] dev 57/168 dev__channels__S4__corridor__dev002__71042002 task_wall=17.0s elapsed=3.4min eta=6.6min
+[2026-12-14T13:19:55.334030+00:00] dev 58/168 dev__channels__S4__crossing__dev000__71043000 task_wall=17.0s elapsed=3.4min eta=6.4min
+[2026-12-14T13:19:56.083666+00:00] dev 59/168 dev__channels__S4__crossing__dev001__71043001 task_wall=16.9s elapsed=3.4min eta=6.3min
+[2026-12-14T13:19:56.224854+00:00] dev 60/168 dev__channels__S4__crossing__dev002__71043002 task_wall=17.0s elapsed=3.4min eta=6.1min
+[2026-12-14T13:20:11.500730+00:00] dev 61/168 dev__channels__S5__spread__dev000__71050000 task_wall=16.6s elapsed=3.7min eta=6.4min
+[2026-12-14T13:20:11.867767+00:00] dev 62/168 dev__channels__S5__spread__dev001__71050001 task_wall=16.5s elapsed=3.7min eta=6.3min
+[2026-12-14T13:20:12.680132+00:00] dev 63/168 dev__channels__S5__spread__dev002__71050002 task_wall=16.6s elapsed=3.7min eta=6.1min
+[2026-12-14T13:20:12.912903+00:00] dev 64/168 dev__channels__S5__clustered__dev000__71051000 task_wall=16.7s elapsed=3.7min eta=6.0min
+[2026-12-14T13:20:28.334943+00:00] dev 65/168 dev__channels__S5__clustered__dev001__71051001 task_wall=16.8s elapsed=3.9min eta=6.2min
+[2026-12-14T13:20:28.736120+00:00] dev 66/168 dev__channels__S5__clustered__dev002__71051002 task_wall=16.9s elapsed=3.9min eta=6.1min
+[2026-12-14T13:20:29.469272+00:00] dev 67/168 dev__channels__S5__corridor__dev000__71052000 task_wall=16.8s elapsed=4.0min eta=6.0min
+[2026-12-14T13:20:29.802367+00:00] dev 68/168 dev__channels__S5__corridor__dev001__71052001 task_wall=16.9s elapsed=4.0min eta=5.8min
+[2026-12-14T13:20:45.147552+00:00] dev 69/168 dev__channels__S5__corridor__dev002__71052002 task_wall=16.8s elapsed=4.2min eta=6.1min
+[2026-12-14T13:20:45.493823+00:00] dev 70/168 dev__channels__S5__crossing__dev000__71053000 task_wall=16.7s elapsed=4.2min eta=5.9min
+[2026-12-14T13:20:46.578821+00:00] dev 71/168 dev__channels__S5__crossing__dev001__71053001 task_wall=17.1s elapsed=4.2min eta=5.8min
+[2026-12-14T13:20:46.842657+00:00] dev 72/168 dev__channels__S5__crossing__dev002__71053002 task_wall=17.0s elapsed=4.2min eta=5.7min
+[2026-12-14T13:21:01.867153+00:00] dev 73/168 dev__channels__S6__spread__dev000__71060000 task_wall=16.7s elapsed=4.5min eta=5.9min
+[2026-12-14T13:21:01.999703+00:00] dev 74/168 dev__channels__S6__spread__dev001__71060001 task_wall=16.5s elapsed=4.5min eta=5.7min
+[2026-12-14T13:21:03.027551+00:00] dev 75/168 dev__channels__S6__spread__dev002__71060002 task_wall=16.4s elapsed=4.5min eta=5.6min
+[2026-12-14T13:21:03.195513+00:00] dev 76/168 dev__channels__S6__clustered__dev000__71061000 task_wall=16.3s elapsed=4.5min eta=5.5min
+[2026-12-14T13:21:21.416227+00:00] dev 77/168 dev__channels__S6__clustered__dev001__71061001 task_wall=19.5s elapsed=4.8min eta=5.7min
+[2026-12-14T13:21:21.670884+00:00] dev 78/168 dev__channels__S6__clustered__dev002__71061002 task_wall=19.6s elapsed=4.8min eta=5.6min
+[2026-12-14T13:21:23.076738+00:00] dev 79/168 dev__channels__S6__corridor__dev000__71062000 task_wall=20.0s elapsed=4.9min eta=5.5min
+[2026-12-14T13:21:23.153723+00:00] dev 80/168 dev__channels__S6__corridor__dev001__71062001 task_wall=19.9s elapsed=4.9min eta=5.3min
+[2026-12-14T13:21:39.800077+00:00] dev 81/168 dev__channels__S6__corridor__dev002__71062002 task_wall=18.4s elapsed=5.1min eta=5.5min
+[2026-12-14T13:21:39.936638+00:00] dev 82/168 dev__channels__S6__crossing__dev000__71063000 task_wall=18.3s elapsed=5.1min eta=5.4min
+[2026-12-14T13:21:41.392701+00:00] dev 83/168 dev__channels__S6__crossing__dev001__71063001 task_wall=18.3s elapsed=5.2min eta=5.3min
+[2026-12-14T13:21:41.411256+00:00] dev 84/168 dev__channels__S6__crossing__dev002__71063002 task_wall=18.2s elapsed=5.2min eta=5.2min
+[2026-12-14T13:22:09.163635+00:00] dev 85/168 dev__offloading__S0__off__dev000__81000000 task_wall=29.4s elapsed=5.6min eta=5.5min
+[2026-12-14T13:22:09.358502+00:00] dev 86/168 dev__offloading__S0__off__dev001__81000001 task_wall=29.4s elapsed=5.6min eta=5.4min
+[2026-12-14T13:22:11.145172+00:00] dev 87/168 dev__offloading__S0__off__dev002__81000002 task_wall=29.7s elapsed=5.7min eta=5.3min
+[2026-12-14T13:22:11.296294+00:00] dev 88/168 dev__offloading__S0__off__dev003__81000003 task_wall=29.9s elapsed=5.7min eta=5.1min
+[2026-12-14T13:22:29.878713+00:00] dev 89/168 dev__offloading__S0__off__dev004__81000004 task_wall=20.7s elapsed=6.0min eta=5.3min
+[2026-12-14T13:22:29.968791+00:00] dev 90/168 dev__offloading__S0__off__dev005__81000005 task_wall=20.6s elapsed=6.0min eta=5.2min
+[2026-12-14T13:22:31.123620+00:00] dev 91/168 dev__offloading__S0__off__dev006__81000006 task_wall=20.0s elapsed=6.0min eta=5.1min
+[2026-12-14T13:22:31.302913+00:00] dev 92/168 dev__offloading__S0__off__dev007__81000007 task_wall=20.0s elapsed=6.0min eta=4.9min
+[2026-12-14T13:22:49.394521+00:00] dev 93/168 dev__offloading__S0__off__dev008__81000008 task_wall=19.5s elapsed=6.3min eta=5.1min
+[2026-12-14T13:22:49.515722+00:00] dev 94/168 dev__offloading__S0__off__dev009__81000009 task_wall=19.5s elapsed=6.3min eta=5.0min
+[2026-12-14T13:22:50.879820+00:00] dev 95/168 dev__offloading__S0__off__dev010__81000010 task_wall=19.7s elapsed=6.3min eta=4.9min
+[2026-12-14T13:22:50.979080+00:00] dev 96/168 dev__offloading__S0__off__dev011__81000011 task_wall=19.7s elapsed=6.3min eta=4.7min
+[2026-12-14T13:23:10.794813+00:00] dev 97/168 dev__offloading__S1__off__dev000__81010000 task_wall=21.3s elapsed=6.6min eta=4.9min
+[2026-12-14T13:23:10.938667+00:00] dev 98/168 dev__offloading__S1__off__dev001__81010001 task_wall=21.4s elapsed=6.7min eta=4.8min
+[2026-12-14T13:23:12.824228+00:00] dev 99/168 dev__offloading__S1__off__dev003__81010003 task_wall=21.8s elapsed=6.7min eta=4.7min
+[2026-12-14T13:23:12.874746+00:00] dev 100/168 dev__offloading__S1__off__dev002__81010002 task_wall=22.0s elapsed=6.7min eta=4.5min
+[2026-12-14T13:23:32.284515+00:00] dev 101/168 dev__offloading__S1__off__dev004__81010004 task_wall=21.5s elapsed=7.0min eta=4.6min
+[2026-12-14T13:23:32.508642+00:00] dev 102/168 dev__offloading__S1__off__dev005__81010005 task_wall=21.5s elapsed=7.0min eta=4.5min
+[2026-12-14T13:23:34.745650+00:00] dev 103/168 dev__offloading__S1__off__dev006__81010006 task_wall=21.9s elapsed=7.0min eta=4.4min
+[2026-12-14T13:23:34.824614+00:00] dev 104/168 dev__offloading__S1__off__dev007__81010007 task_wall=21.9s elapsed=7.0min eta=4.3min
+[2026-12-14T13:23:53.320648+00:00] dev 105/168 dev__offloading__S1__off__dev008__81010008 task_wall=21.0s elapsed=7.4min eta=4.4min
+[2026-12-14T13:23:53.384786+00:00] dev 106/168 dev__offloading__S1__off__dev009__81010009 task_wall=20.9s elapsed=7.4min eta=4.3min
+[2026-12-14T13:23:54.745012+00:00] dev 107/168 dev__offloading__S1__off__dev010__81010010 task_wall=20.0s elapsed=7.4min eta=4.2min
+[2026-12-14T13:23:54.945617+00:00] dev 108/168 dev__offloading__S1__off__dev011__81010011 task_wall=20.1s elapsed=7.4min eta=4.1min
+[2026-12-14T13:24:15.939271+00:00] dev 109/168 dev__offloading__S2__off__dev000__81020000 task_wall=22.6s elapsed=7.7min eta=4.2min
+[2026-12-14T13:24:16.070075+00:00] dev 110/168 dev__offloading__S2__off__dev001__81020001 task_wall=22.7s elapsed=7.7min eta=4.1min
+[2026-12-14T13:24:17.473817+00:00] dev 111/168 dev__offloading__S2__off__dev002__81020002 task_wall=22.7s elapsed=7.8min eta=4.0min
+[2026-12-14T13:24:17.527008+00:00] dev 112/168 dev__offloading__S2__off__dev003__81020003 task_wall=22.6s elapsed=7.8min eta=3.9min
+[2026-12-14T13:24:36.522084+00:00] dev 113/168 dev__offloading__S2__off__dev004__81020004 task_wall=20.5s elapsed=8.1min eta=3.9min
+[2026-12-14T13:24:36.820126+00:00] dev 114/168 dev__offloading__S2__off__dev005__81020005 task_wall=20.7s elapsed=8.1min eta=3.8min
+[2026-12-14T13:24:37.997339+00:00] dev 115/168 dev__offloading__S2__off__dev006__81020006 task_wall=20.5s elapsed=8.1min eta=3.7min
+[2026-12-14T13:24:38.195663+00:00] dev 116/168 dev__offloading__S2__off__dev007__81020007 task_wall=20.7s elapsed=8.1min eta=3.6min
+[2026-12-14T13:24:53.379421+00:00] dev 117/168 dev__offloading__S2__off__dev008__81020008 task_wall=16.9s elapsed=8.4min eta=3.6min
+[2026-12-14T13:24:53.524303+00:00] dev 118/168 dev__offloading__S2__off__dev009__81020009 task_wall=16.7s elapsed=8.4min eta=3.5min
+[2026-12-14T13:24:55.219502+00:00] dev 119/168 dev__offloading__S2__off__dev010__81020010 task_wall=17.2s elapsed=8.4min eta=3.5min
+[2026-12-14T13:24:55.565715+00:00] dev 120/168 dev__offloading__S2__off__dev011__81020011 task_wall=17.3s elapsed=8.4min eta=3.4min
+[2026-12-14T13:25:13.471786+00:00] dev 121/168 dev__offloading__S3__off__dev000__81030000 task_wall=20.1s elapsed=8.7min eta=3.4min
+[2026-12-14T13:25:13.714389+00:00] dev 122/168 dev__offloading__S3__off__dev001__81030001 task_wall=20.2s elapsed=8.7min eta=3.3min
+[2026-12-14T13:25:14.863578+00:00] dev 123/168 dev__offloading__S3__off__dev002__81030002 task_wall=19.6s elapsed=8.7min eta=3.2min
+[2026-12-14T13:25:15.240653+00:00] dev 124/168 dev__offloading__S3__off__dev003__81030003 task_wall=19.7s elapsed=8.7min eta=3.1min
+[2026-12-14T13:25:33.316852+00:00] dev 125/168 dev__offloading__S3__off__dev004__81030004 task_wall=19.8s elapsed=9.0min eta=3.1min
+[2026-12-14T13:25:33.788345+00:00] dev 126/168 dev__offloading__S3__off__dev005__81030005 task_wall=20.1s elapsed=9.0min eta=3.0min
+[2026-12-14T13:25:34.852671+00:00] dev 127/168 dev__offloading__S3__off__dev006__81030006 task_wall=20.0s elapsed=9.0min eta=2.9min
+[2026-12-14T13:25:35.210985+00:00] dev 128/168 dev__offloading__S3__off__dev007__81030007 task_wall=20.0s elapsed=9.1min eta=2.8min
+[2026-12-14T13:25:53.311933+00:00] dev 129/168 dev__offloading__S3__off__dev008__81030008 task_wall=20.0s elapsed=9.4min eta=2.8min
+[2026-12-14T13:25:53.698368+00:00] dev 130/168 dev__offloading__S3__off__dev009__81030009 task_wall=19.9s elapsed=9.4min eta=2.7min
+[2026-12-14T13:25:55.383563+00:00] dev 131/168 dev__offloading__S3__off__dev010__81030010 task_wall=20.5s elapsed=9.4min eta=2.7min
+[2026-12-14T13:25:56.063589+00:00] dev 132/168 dev__offloading__S3__off__dev011__81030011 task_wall=20.8s elapsed=9.4min eta=2.6min
+[2026-12-14T13:26:16.761372+00:00] dev 133/168 dev__offloading__S4__off__dev000__81040000 task_wall=23.4s elapsed=9.7min eta=2.6min
+[2026-12-14T13:26:17.643887+00:00] dev 134/168 dev__offloading__S4__off__dev001__81040001 task_wall=23.9s elapsed=9.8min eta=2.5min
+[2026-12-14T13:26:18.765004+00:00] dev 135/168 dev__offloading__S4__off__dev002__81040002 task_wall=23.4s elapsed=9.8min eta=2.4min
+[2026-12-14T13:26:19.204131+00:00] dev 136/168 dev__offloading__S4__off__dev003__81040003 task_wall=23.1s elapsed=9.8min eta=2.3min
+[2026-12-14T13:26:39.781600+00:00] dev 137/168 dev__offloading__S4__off__dev004__81040004 task_wall=23.0s elapsed=10.1min eta=2.3min
+[2026-12-14T13:26:40.048553+00:00] dev 138/168 dev__offloading__S4__off__dev005__81040005 task_wall=22.4s elapsed=10.1min eta=2.2min
+[2026-12-14T13:26:40.978077+00:00] dev 139/168 dev__offloading__S4__off__dev006__81040006 task_wall=22.2s elapsed=10.2min eta=2.1min
+[2026-12-14T13:26:41.374637+00:00] dev 140/168 dev__offloading__S4__off__dev007__81040007 task_wall=22.2s elapsed=10.2min eta=2.0min
+[2026-12-14T13:27:00.839573+00:00] dev 141/168 dev__offloading__S4__off__dev008__81040008 task_wall=21.0s elapsed=10.5min eta=2.0min
+[2026-12-14T13:27:01.071291+00:00] dev 142/168 dev__offloading__S4__off__dev009__81040009 task_wall=21.0s elapsed=10.5min eta=1.9min
+[2026-12-14T13:27:01.971103+00:00] dev 143/168 dev__offloading__S4__off__dev010__81040010 task_wall=21.0s elapsed=10.5min eta=1.8min
+[2026-12-14T13:27:02.327680+00:00] dev 144/168 dev__offloading__S4__off__dev011__81040011 task_wall=20.9s elapsed=10.5min eta=1.8min
+[2026-12-14T13:27:21.361915+00:00] dev 145/168 dev__offloading__S5__off__dev000__81050000 task_wall=20.5s elapsed=10.8min eta=1.7min
+[2026-12-14T13:27:21.609975+00:00] dev 146/168 dev__offloading__S5__off__dev001__81050001 task_wall=20.5s elapsed=10.8min eta=1.6min
+[2026-12-14T13:27:22.530611+00:00] dev 147/168 dev__offloading__S5__off__dev002__81050002 task_wall=20.5s elapsed=10.8min eta=1.5min
+[2026-12-14T13:27:22.750938+00:00] dev 148/168 dev__offloading__S5__off__dev003__81050003 task_wall=20.4s elapsed=10.8min eta=1.5min
+[2026-12-14T13:27:42.769972+00:00] dev 149/168 dev__offloading__S5__off__dev004__81050004 task_wall=21.3s elapsed=11.2min eta=1.4min
+[2026-12-14T13:27:43.416824+00:00] dev 150/168 dev__offloading__S5__off__dev005__81050005 task_wall=21.8s elapsed=11.2min eta=1.3min
+[2026-12-14T13:27:44.823439+00:00] dev 151/168 dev__offloading__S5__off__dev006__81050006 task_wall=22.3s elapsed=11.2min eta=1.3min
+[2026-12-14T13:27:44.973784+00:00] dev 152/168 dev__offloading__S5__off__dev007__81050007 task_wall=22.2s elapsed=11.2min eta=1.2min
+[2026-12-14T13:28:06.093605+00:00] dev 153/168 dev__offloading__S5__off__dev008__81050008 task_wall=23.3s elapsed=11.6min eta=1.1min
+[2026-12-14T13:28:06.822008+00:00] dev 154/168 dev__offloading__S5__off__dev009__81050009 task_wall=23.4s elapsed=11.6min eta=1.1min
+[2026-12-14T13:28:08.228887+00:00] dev 155/168 dev__offloading__S5__off__dev010__81050010 task_wall=23.4s elapsed=11.6min eta=1.0min
+[2026-12-14T13:28:08.527991+00:00] dev 156/168 dev__offloading__S5__off__dev011__81050011 task_wall=23.5s elapsed=11.6min eta=0.9min
+[2026-12-14T13:28:33.211831+00:00] dev 157/168 dev__offloading__S6__off__dev000__81060000 task_wall=27.1s elapsed=12.0min eta=0.8min
+[2026-12-14T13:28:33.923893+00:00] dev 158/168 dev__offloading__S6__off__dev001__81060001 task_wall=27.1s elapsed=12.0min eta=0.8min
+[2026-12-14T13:28:34.688866+00:00] dev 159/168 dev__offloading__S6__off__dev003__81060003 task_wall=26.2s elapsed=12.0min eta=0.7min
+[2026-12-14T13:28:34.789326+00:00] dev 160/168 dev__offloading__S6__off__dev002__81060002 task_wall=26.6s elapsed=12.0min eta=0.6min
+[2026-12-14T13:28:53.505593+00:00] dev 161/168 dev__offloading__S6__off__dev004__81060004 task_wall=20.3s elapsed=12.4min eta=0.5min
+[2026-12-14T13:28:54.187124+00:00] dev 162/168 dev__offloading__S6__off__dev005__81060005 task_wall=20.3s elapsed=12.4min eta=0.5min
+[2026-12-14T13:28:54.930882+00:00] dev 163/168 dev__offloading__S6__off__dev006__81060006 task_wall=20.2s elapsed=12.4min eta=0.4min
+[2026-12-14T13:28:54.945989+00:00] dev 164/168 dev__offloading__S6__off__dev007__81060007 task_wall=20.1s elapsed=12.4min eta=0.3min
+[2026-12-14T13:29:18.026514+00:00] dev 165/168 dev__offloading__S6__off__dev008__81060008 task_wall=24.5s elapsed=12.8min eta=0.2min
+[2026-12-14T13:29:18.665144+00:00] dev 166/168 dev__offloading__S6__off__dev009__81060009 task_wall=24.4s elapsed=12.8min eta=0.2min
+[2026-12-14T13:29:19.815408+00:00] dev 167/168 dev__offloading__S6__off__dev010__81060010 task_wall=24.9s elapsed=12.8min eta=0.1min
+[2026-12-14T13:29:19.924871+00:00] dev 168/168 dev__offloading__S6__off__dev011__81060011 task_wall=25.0s elapsed=12.8min eta=0.0min
+[2026-12-14T13:29:28.175224+00:00] calibration written: {"channels": {"chosen": "operational", "thresholds": {"standard": [14.080071382255841, 14.269686703511562], "warm": [null, null]}}, "offloading": {"chosen": "degradation", "thresholds": {"standard": [0.12848670646155608, 0.1397469987313132], "warm": [10.324747760785037, null]}}}
+[2026-12-14T13:29:28.261873+00:00] stage val: 304 tasks, 0 already complete, 304 to run
+[2026-12-14T13:30:13.945189+00:00] val 1/304 val__channels__S0__spread__val002__72000002 task_wall=41.6s elapsed=0.8min eta=230.7min
+[2026-12-14T13:30:14.128172+00:00] val 2/304 val__channels__S0__spread__val003__72000003 task_wall=41.8s elapsed=0.8min eta=115.4min
+[2026-12-14T13:30:14.178697+00:00] val 3/304 val__channels__S0__spread__val001__72000001 task_wall=41.9s elapsed=0.8min eta=76.8min
+[2026-12-14T13:30:14.223516+00:00] val 4/304 val__channels__S0__spread__val000__72000000 task_wall=41.9s elapsed=0.8min eta=57.5min
+[2026-12-14T13:30:50.302263+00:00] val 5/304 val__channels__S0__clustered__val001__72001001 task_wall=36.1s elapsed=1.4min eta=81.8min
+[2026-12-14T13:30:50.389794+00:00] val 6/304 val__channels__S0__spread__val004__72000004 task_wall=36.4s elapsed=1.4min eta=68.0min
+[2026-12-14T13:30:50.438354+00:00] val 7/304 val__channels__S0__clustered__val002__72001002 task_wall=36.2s elapsed=1.4min eta=58.1min
+[2026-12-14T13:30:50.591805+00:00] val 8/304 val__channels__S0__clustered__val000__72001000 task_wall=36.4s elapsed=1.4min eta=50.8min
+[2026-12-14T13:31:26.366335+00:00] val 9/304 val__channels__S0__clustered__val004__72001004 task_wall=35.9s elapsed=2.0min eta=64.5min
+[2026-12-14T13:31:26.507635+00:00] val 10/304 val__channels__S0__clustered__val003__72001003 task_wall=36.2s elapsed=2.0min eta=57.9min
+[2026-12-14T13:31:26.579811+00:00] val 11/304 val__channels__S0__corridor__val001__72002001 task_wall=35.9s elapsed=2.0min eta=52.5min
+[2026-12-14T13:31:26.832830+00:00] val 12/304 val__channels__S0__corridor__val000__72002000 task_wall=36.3s elapsed=2.0min eta=48.1min
+[2026-12-14T13:31:55.413077+00:00] val 13/304 val__channels__S0__corridor__val002__72002002 task_wall=28.9s elapsed=2.5min eta=54.9min
+[2026-12-14T13:31:55.624530+00:00] val 14/304 val__channels__S0__corridor__val004__72002004 task_wall=29.0s elapsed=2.5min eta=50.9min
+[2026-12-14T13:31:56.152408+00:00] val 15/304 val__channels__S0__corridor__val003__72002003 task_wall=29.6s elapsed=2.5min eta=47.5min
+[2026-12-14T13:31:56.435859+00:00] val 16/304 val__channels__S0__crossing__val000__72003000 task_wall=29.6s elapsed=2.5min eta=44.5min
+[2026-12-14T13:32:20.764552+00:00] val 17/304 val__channels__S0__crossing__val001__72003001 task_wall=25.4s elapsed=2.9min eta=48.5min
+[2026-12-14T13:32:21.281447+00:00] val 18/304 val__channels__S0__crossing__val002__72003002 task_wall=25.6s elapsed=2.9min eta=45.8min
+[2026-12-14T13:32:21.315477+00:00] val 19/304 val__channels__S0__crossing__val003__72003003 task_wall=25.1s elapsed=2.9min eta=43.3min
+[2026-12-14T13:32:21.655312+00:00] val 20/304 val__channels__S0__crossing__val004__72003004 task_wall=25.2s elapsed=2.9min eta=41.0min
+[2026-12-14T13:32:48.577540+00:00] val 21/304 val__channels__S1__spread__val000__72010000 task_wall=27.8s elapsed=3.3min eta=45.0min
+[2026-12-14T13:32:48.981244+00:00] val 22/304 val__channels__S1__spread__val002__72010002 task_wall=27.6s elapsed=3.3min eta=42.9min
+[2026-12-14T13:32:49.006242+00:00] val 23/304 val__channels__S1__spread__val001__72010001 task_wall=27.7s elapsed=3.3min eta=40.9min
+[2026-12-14T13:32:49.287302+00:00] val 24/304 val__channels__S1__spread__val003__72010003 task_wall=27.6s elapsed=3.4min eta=39.1min
+[2026-12-14T13:33:11.610616+00:00] val 25/304 val__channels__S1__spread__val004__72010004 task_wall=23.0s elapsed=3.7min eta=41.5min
+[2026-12-14T13:33:12.077159+00:00] val 26/304 val__channels__S1__clustered__val001__72011001 task_wall=23.0s elapsed=3.7min eta=39.9min
+[2026-12-14T13:33:12.186885+00:00] val 27/304 val__channels__S1__clustered__val000__72011000 task_wall=23.2s elapsed=3.7min eta=38.3min
+[2026-12-14T13:33:12.421929+00:00] val 28/304 val__channels__S1__clustered__val002__72011002 task_wall=23.1s elapsed=3.7min eta=36.8min
+[2026-12-14T13:33:42.714515+00:00] val 29/304 val__channels__S1__clustered__val003__72011003 task_wall=31.0s elapsed=4.2min eta=40.2min
+[2026-12-14T13:33:43.744552+00:00] val 30/304 val__channels__S1__clustered__val004__72011004 task_wall=31.6s elapsed=4.3min eta=38.9min
+[2026-12-14T13:33:44.021574+00:00] val 31/304 val__channels__S1__corridor__val001__72012001 task_wall=31.5s elapsed=4.3min eta=37.5min
+[2026-12-14T13:33:44.141230+00:00] val 32/304 val__channels__S1__corridor__val000__72012000 task_wall=31.9s elapsed=4.3min eta=36.2min
+[2026-12-14T13:34:16.594658+00:00] val 33/304 val__channels__S1__corridor__val002__72012002 task_wall=33.8s elapsed=4.8min eta=39.5min
+[2026-12-14T13:34:17.279336+00:00] val 34/304 val__channels__S1__corridor__val003__72012003 task_wall=33.4s elapsed=4.8min eta=38.3min
+[2026-12-14T13:34:17.809049+00:00] val 35/304 val__channels__S1__corridor__val004__72012004 task_wall=33.7s elapsed=4.8min eta=37.1min
+[2026-12-14T13:34:17.919889+00:00] val 36/304 val__channels__S1__crossing__val000__72013000 task_wall=33.7s elapsed=4.8min eta=35.9min
+[2026-12-14T13:34:49.372529+00:00] val 37/304 val__channels__S1__crossing__val001__72013001 task_wall=32.5s elapsed=5.4min eta=38.6min
+[2026-12-14T13:34:51.569323+00:00] val 38/304 val__channels__S1__crossing__val002__72013002 task_wall=34.1s elapsed=5.4min eta=37.7min
+[2026-12-14T13:34:52.842273+00:00] val 39/304 val__channels__S1__crossing__val004__72013004 task_wall=34.8s elapsed=5.4min eta=36.8min
+[2026-12-14T13:34:52.896306+00:00] val 40/304 val__channels__S1__crossing__val003__72013003 task_wall=35.0s elapsed=5.4min eta=35.7min
+[2026-12-14T13:35:29.342154+00:00] val 41/304 val__channels__S2__spread__val000__72020000 task_wall=40.1s elapsed=6.0min eta=38.6min
+[2026-12-14T13:35:29.925831+00:00] val 42/304 val__channels__S2__spread__val001__72020001 task_wall=38.3s elapsed=6.0min eta=37.6min
+[2026-12-14T13:35:31.320502+00:00] val 43/304 val__channels__S2__spread__val002__72020002 task_wall=38.4s elapsed=6.1min eta=36.7min
+[2026-12-14T13:35:31.395753+00:00] val 44/304 val__channels__S2__spread__val003__72020003 task_wall=38.5s elapsed=6.1min eta=35.8min
+[2026-12-14T13:36:00.160388+00:00] val 45/304 val__channels__S2__spread__val004__72020004 task_wall=30.7s elapsed=6.5min eta=37.6min
+[2026-12-14T13:36:00.866924+00:00] val 46/304 val__channels__S2__clustered__val000__72021000 task_wall=30.9s elapsed=6.5min eta=36.7min
+[2026-12-14T13:36:04.219361+00:00] val 47/304 val__channels__S2__clustered__val001__72021001 task_wall=32.8s elapsed=6.6min eta=36.1min
+[2026-12-14T13:36:05.799809+00:00] val 48/304 val__channels__S2__clustered__val002__72021002 task_wall=33.0s elapsed=6.6min eta=35.3min
+[2026-12-14T13:36:34.359434+00:00] val 49/304 val__channels__S2__clustered__val003__72021003 task_wall=34.2s elapsed=7.1min eta=37.0min
+[2026-12-14T13:36:34.876638+00:00] val 50/304 val__channels__S2__clustered__val004__72021004 task_wall=33.9s elapsed=7.1min eta=36.1min
+[2026-12-14T13:36:35.892047+00:00] val 51/304 val__channels__S2__corridor__val000__72022000 task_wall=31.7s elapsed=7.1min eta=35.4min
+[2026-12-14T13:36:36.125593+00:00] val 52/304 val__channels__S2__corridor__val001__72022001 task_wall=31.7s elapsed=7.1min eta=34.6min
+[2026-12-14T13:37:02.922090+00:00] val 53/304 val__channels__S2__corridor__val002__72022002 task_wall=28.5s elapsed=7.6min eta=35.9min
+[2026-12-14T13:37:03.971308+00:00] val 54/304 val__channels__S2__corridor__val003__72022003 task_wall=29.0s elapsed=7.6min eta=35.2min
+[2026-12-14T13:37:05.164784+00:00] val 55/304 val__channels__S2__corridor__val004__72022004 task_wall=29.2s elapsed=7.6min eta=34.5min
+[2026-12-14T13:37:05.973521+00:00] val 56/304 val__channels__S2__crossing__val000__72023000 task_wall=29.7s elapsed=7.6min eta=33.8min
+[2026-12-14T13:37:32.479825+00:00] val 57/304 val__channels__S2__crossing__val001__72023001 task_wall=29.5s elapsed=8.1min eta=35.0min
+[2026-12-14T13:37:33.745205+00:00] val 58/304 val__channels__S2__crossing__val002__72023002 task_wall=29.7s elapsed=8.1min eta=34.3min
+[2026-12-14T13:37:34.885571+00:00] val 59/304 val__channels__S2__crossing__val003__72023003 task_wall=29.6s elapsed=8.1min eta=33.7min
+[2026-12-14T13:37:35.671048+00:00] val 60/304 val__channels__S2__crossing__val004__72023004 task_wall=29.7s elapsed=8.1min eta=33.0min
+[2026-12-14T13:38:01.981642+00:00] val 61/304 val__channels__S3__spread__val000__72030000 task_wall=29.4s elapsed=8.6min eta=34.1min
+[2026-12-14T13:38:03.188567+00:00] val 62/304 val__channels__S3__spread__val001__72030001 task_wall=29.4s elapsed=8.6min eta=33.5min
+[2026-12-14T13:38:04.111100+00:00] val 63/304 val__channels__S3__spread__val002__72030002 task_wall=29.2s elapsed=8.6min eta=32.9min
+[2026-12-14T13:38:04.678414+00:00] val 64/304 val__channels__S3__spread__val003__72030003 task_wall=29.0s elapsed=8.6min eta=32.3min
+[2026-12-14T13:38:29.691380+00:00] val 65/304 val__channels__S3__spread__val004__72030004 task_wall=27.6s elapsed=9.0min eta=33.2min
+[2026-12-14T13:38:30.646990+00:00] val 66/304 val__channels__S3__clustered__val000__72031000 task_wall=27.4s elapsed=9.0min eta=32.6min
+[2026-12-14T13:38:31.567263+00:00] val 67/304 val__channels__S3__clustered__val001__72031001 task_wall=27.4s elapsed=9.1min eta=32.0min
+[2026-12-14T13:38:32.343493+00:00] val 68/304 val__channels__S3__clustered__val002__72031002 task_wall=27.6s elapsed=9.1min eta=31.5min
+[2026-12-14T13:38:56.155138+00:00] val 69/304 val__channels__S3__clustered__val003__72031003 task_wall=26.3s elapsed=9.5min eta=32.2min
+[2026-12-14T13:38:58.125218+00:00] val 70/304 val__channels__S3__clustered__val004__72031004 task_wall=27.4s elapsed=9.5min eta=31.7min
+[2026-12-14T13:38:59.265873+00:00] val 71/304 val__channels__S3__corridor__val000__72032000 task_wall=27.7s elapsed=9.5min eta=31.2min
+[2026-12-14T13:39:00.437665+00:00] val 72/304 val__channels__S3__corridor__val001__72032001 task_wall=28.0s elapsed=9.5min eta=30.7min
+[2026-12-14T13:39:25.062133+00:00] val 73/304 val__channels__S3__corridor__val002__72032002 task_wall=28.9s elapsed=9.9min eta=31.5min
+[2026-12-14T13:39:26.812775+00:00] val 74/304 val__channels__S3__corridor__val003__72032003 task_wall=28.7s elapsed=10.0min eta=31.0min
+[2026-12-14T13:39:27.596495+00:00] val 75/304 val__channels__S3__corridor__val004__72032004 task_wall=28.3s elapsed=10.0min eta=30.5min
+[2026-12-14T13:39:28.419788+00:00] val 76/304 val__channels__S3__crossing__val000__72033000 task_wall=27.9s elapsed=10.0min eta=30.0min
+[2026-12-14T13:39:53.204615+00:00] val 77/304 val__channels__S3__crossing__val001__72033001 task_wall=28.1s elapsed=10.4min eta=30.7min
+[2026-12-14T13:39:54.325597+00:00] val 78/304 val__channels__S3__crossing__val002__72033002 task_wall=27.5s elapsed=10.4min eta=30.2min
+[2026-12-14T13:39:55.817740+00:00] val 79/304 val__channels__S3__crossing__val003__72033003 task_wall=28.1s elapsed=10.5min eta=29.8min
+[2026-12-14T13:39:57.721779+00:00] val 80/304 val__channels__S3__crossing__val004__72033004 task_wall=29.3s elapsed=10.5min eta=29.4min
+[2026-12-14T13:40:22.620457+00:00] val 81/304 val__channels__S4__spread__val000__72040000 task_wall=29.4s elapsed=10.9min eta=30.0min
+[2026-12-14T13:40:23.499654+00:00] val 82/304 val__channels__S4__spread__val001__72040001 task_wall=29.1s elapsed=10.9min eta=29.6min
+[2026-12-14T13:40:24.284737+00:00] val 83/304 val__channels__S4__spread__val002__72040002 task_wall=28.5s elapsed=10.9min eta=29.1min
+[2026-12-14T13:40:25.309644+00:00] val 84/304 val__channels__S4__spread__val003__72040003 task_wall=27.5s elapsed=11.0min eta=28.7min
+[2026-12-14T13:40:49.106613+00:00] val 85/304 val__channels__S4__spread__val004__72040004 task_wall=26.4s elapsed=11.3min eta=29.2min
+[2026-12-14T13:40:50.635863+00:00] val 86/304 val__channels__S4__clustered__val000__72041000 task_wall=27.1s elapsed=11.4min eta=28.8min
+[2026-12-14T13:40:51.589786+00:00] val 87/304 val__channels__S4__clustered__val001__72041001 task_wall=27.3s elapsed=11.4min eta=28.4min
+[2026-12-14T13:40:52.494549+00:00] val 88/304 val__channels__S4__clustered__val002__72041002 task_wall=27.2s elapsed=11.4min eta=28.0min
+[2026-12-14T13:41:14.356566+00:00] val 89/304 val__channels__S4__clustered__val003__72041003 task_wall=25.3s elapsed=11.8min eta=28.4min
+[2026-12-14T13:41:15.379754+00:00] val 90/304 val__channels__S4__clustered__val004__72041004 task_wall=24.7s elapsed=11.8min eta=28.0min
+[2026-12-14T13:41:15.999158+00:00] val 91/304 val__channels__S4__corridor__val000__72042000 task_wall=24.4s elapsed=11.8min eta=27.6min
+[2026-12-14T13:41:17.503806+00:00] val 92/304 val__channels__S4__corridor__val001__72042001 task_wall=24.9s elapsed=11.8min eta=27.2min
+[2026-12-14T13:41:35.998910+00:00] val 93/304 val__channels__S4__corridor__val002__72042002 task_wall=21.6s elapsed=12.1min eta=27.5min
+[2026-12-14T13:41:37.198233+00:00] val 94/304 val__channels__S4__corridor__val003__72042003 task_wall=21.8s elapsed=12.1min eta=27.1min
+[2026-12-14T13:41:38.080728+00:00] val 95/304 val__channels__S4__corridor__val004__72042004 task_wall=22.0s elapsed=12.2min eta=26.8min
+[2026-12-14T13:41:39.489831+00:00] val 96/304 val__channels__S4__crossing__val000__72043000 task_wall=21.9s elapsed=12.2min eta=26.4min
+[2026-12-14T13:41:58.937740+00:00] val 97/304 val__channels__S4__crossing__val001__72043001 task_wall=22.9s elapsed=12.5min eta=26.7min
+[2026-12-14T13:42:00.273557+00:00] val 98/304 val__channels__S4__crossing__val002__72043002 task_wall=23.1s elapsed=12.5min eta=26.3min
+[2026-12-14T13:42:01.086725+00:00] val 99/304 val__channels__S4__crossing__val003__72043003 task_wall=23.0s elapsed=12.5min eta=26.0min
+[2026-12-14T13:42:02.231978+00:00] val 100/304 val__channels__S4__crossing__val004__72043004 task_wall=22.7s elapsed=12.6min eta=25.6min
+[2026-12-14T13:42:20.474301+00:00] val 101/304 val__channels__S5__spread__val000__72050000 task_wall=21.5s elapsed=12.9min eta=25.9min
+[2026-12-14T13:42:21.823705+00:00] val 102/304 val__channels__S5__spread__val001__72050001 task_wall=21.5s elapsed=12.9min eta=25.5min
+[2026-12-14T13:42:22.318712+00:00] val 103/304 val__channels__S5__spread__val002__72050002 task_wall=21.2s elapsed=12.9min eta=25.2min
+[2026-12-14T13:42:23.215775+00:00] val 104/304 val__channels__S5__spread__val003__72050003 task_wall=20.9s elapsed=12.9min eta=24.8min
+[2026-12-14T13:42:43.221354+00:00] val 105/304 val__channels__S5__spread__val004__72050004 task_wall=22.7s elapsed=13.2min eta=25.1min
+[2026-12-14T13:42:44.782896+00:00] val 106/304 val__channels__S5__clustered__val000__72051000 task_wall=22.9s elapsed=13.3min eta=24.8min
+[2026-12-14T13:42:45.951484+00:00] val 107/304 val__channels__S5__clustered__val001__72051001 task_wall=23.4s elapsed=13.3min eta=24.5min
+[2026-12-14T13:42:47.360512+00:00] val 108/304 val__channels__S5__clustered__val002__72051002 task_wall=24.1s elapsed=13.3min eta=24.2min
+[2026-12-14T13:43:05.885380+00:00] val 109/304 val__channels__S5__clustered__val003__72051003 task_wall=22.6s elapsed=13.6min eta=24.4min
+[2026-12-14T13:43:07.652949+00:00] val 110/304 val__channels__S5__clustered__val004__72051004 task_wall=22.8s elapsed=13.7min eta=24.1min
+[2026-12-14T13:43:08.842339+00:00] val 111/304 val__channels__S5__corridor__val000__72052000 task_wall=22.9s elapsed=13.7min eta=23.8min
+[2026-12-14T13:43:09.553338+00:00] val 112/304 val__channels__S5__corridor__val001__72052001 task_wall=22.2s elapsed=13.7min eta=23.5min
+[2026-12-14T13:43:27.987834+00:00] val 113/304 val__channels__S5__corridor__val002__72052002 task_wall=22.1s elapsed=14.0min eta=23.7min
+[2026-12-14T13:43:29.501115+00:00] val 114/304 val__channels__S5__corridor__val003__72052003 task_wall=21.8s elapsed=14.0min eta=23.4min
+[2026-12-14T13:43:30.219950+00:00] val 115/304 val__channels__S5__corridor__val004__72052004 task_wall=21.4s elapsed=14.0min eta=23.1min
+[2026-12-14T13:43:30.841129+00:00] val 116/304 val__channels__S5__crossing__val000__72053000 task_wall=21.3s elapsed=14.0min eta=22.8min
+[2026-12-14T13:43:48.831097+00:00] val 117/304 val__channels__S5__crossing__val001__72053001 task_wall=20.8s elapsed=14.3min eta=22.9min
+[2026-12-14T13:43:51.060835+00:00] val 118/304 val__channels__S5__crossing__val002__72053002 task_wall=21.5s elapsed=14.4min eta=22.7min
+[2026-12-14T13:43:51.791567+00:00] val 119/304 val__channels__S5__crossing__val003__72053003 task_wall=21.5s elapsed=14.4min eta=22.4min
+[2026-12-14T13:43:52.425035+00:00] val 120/304 val__channels__S5__crossing__val004__72053004 task_wall=21.6s elapsed=14.4min eta=22.1min
+[2026-12-14T13:44:12.817311+00:00] val 121/304 val__channels__S6__spread__val000__72060000 task_wall=24.0s elapsed=14.7min eta=22.3min
+[2026-12-14T13:44:14.452052+00:00] val 122/304 val__channels__S6__spread__val001__72060001 task_wall=23.4s elapsed=14.8min eta=22.0min
+[2026-12-14T13:44:15.243219+00:00] val 123/304 val__channels__S6__spread__val002__72060002 task_wall=23.4s elapsed=14.8min eta=21.8min
+[2026-12-14T13:44:15.958375+00:00] val 124/304 val__channels__S6__spread__val003__72060003 task_wall=23.5s elapsed=14.8min eta=21.5min
+[2026-12-14T13:44:47.170723+00:00] val 125/304 val__channels__S6__spread__val004__72060004 task_wall=34.3s elapsed=15.3min eta=21.9min
+[2026-12-14T13:44:49.428680+00:00] val 126/304 val__channels__S6__clustered__val000__72061000 task_wall=34.9s elapsed=15.4min eta=21.7min
+[2026-12-14T13:44:50.351563+00:00] val 127/304 val__channels__S6__clustered__val001__72061001 task_wall=35.1s elapsed=15.4min eta=21.4min
+[2026-12-14T13:44:51.305234+00:00] val 128/304 val__channels__S6__clustered__val002__72061002 task_wall=35.3s elapsed=15.4min eta=21.2min
+[2026-12-14T13:45:14.342541+00:00] val 129/304 val__channels__S6__clustered__val003__72061003 task_wall=27.1s elapsed=15.8min eta=21.4min
+[2026-12-14T13:45:17.079241+00:00] val 130/304 val__channels__S6__clustered__val004__72061004 task_wall=27.6s elapsed=15.8min eta=21.2min
+[2026-12-14T13:45:18.212141+00:00] val 131/304 val__channels__S6__corridor__val000__72062000 task_wall=27.8s elapsed=15.8min eta=20.9min
+[2026-12-14T13:45:19.040321+00:00] val 132/304 val__channels__S6__corridor__val001__72062001 task_wall=27.7s elapsed=15.8min eta=20.6min
+[2026-12-14T13:45:42.737431+00:00] val 133/304 val__channels__S6__corridor__val002__72062002 task_wall=28.4s elapsed=16.2min eta=20.9min
+[2026-12-14T13:45:45.791153+00:00] val 134/304 val__channels__S6__corridor__val003__72062003 task_wall=28.7s elapsed=16.3min eta=20.7min
+[2026-12-14T13:45:46.725596+00:00] val 135/304 val__channels__S6__corridor__val004__72062004 task_wall=28.5s elapsed=16.3min eta=20.4min
+[2026-12-14T13:45:47.719087+00:00] val 136/304 val__channels__S6__crossing__val000__72063000 task_wall=28.7s elapsed=16.3min eta=20.2min
+[2026-12-14T13:46:09.945465+00:00] val 137/304 val__channels__S6__crossing__val001__72063001 task_wall=27.2s elapsed=16.7min eta=20.4min
+[2026-12-14T13:46:11.830719+00:00] val 138/304 val__channels__S6__crossing__val002__72063002 task_wall=26.0s elapsed=16.7min eta=20.1min
+[2026-12-14T13:46:13.394131+00:00] val 139/304 val__channels__S6__crossing__val003__72063003 task_wall=26.6s elapsed=16.8min eta=19.9min
+[2026-12-14T13:46:14.723109+00:00] val 140/304 val__channels__S6__crossing__val004__72063004 task_wall=27.0s elapsed=16.8min eta=19.6min
+[2026-12-14T13:46:47.638144+00:00] val 141/304 val__offloading__S0__off__val000__82000000 task_wall=37.6s elapsed=17.3min eta=20.0min
+[2026-12-14T13:46:50.504988+00:00] val 142/304 val__offloading__S0__off__val001__82000001 task_wall=38.6s elapsed=17.4min eta=19.8min
+[2026-12-14T13:46:52.138557+00:00] val 143/304 val__offloading__S0__off__val002__82000002 task_wall=38.7s elapsed=17.4min eta=19.6min
+[2026-12-14T13:46:53.250412+00:00] val 144/304 val__offloading__S0__off__val003__82000003 task_wall=38.5s elapsed=17.4min eta=19.4min
+[2026-12-14T13:47:15.399939+00:00] val 145/304 val__offloading__S0__off__val004__82000004 task_wall=27.7s elapsed=17.8min eta=19.5min
+[2026-12-14T13:47:17.107748+00:00] val 146/304 val__offloading__S0__off__val005__82000005 task_wall=26.6s elapsed=17.8min eta=19.3min
+[2026-12-14T13:47:18.203170+00:00] val 147/304 val__offloading__S0__off__val006__82000006 task_wall=26.0s elapsed=17.8min eta=19.0min
+[2026-12-14T13:47:19.499348+00:00] val 148/304 val__offloading__S0__off__val007__82000007 task_wall=26.2s elapsed=17.9min eta=18.8min
+[2026-12-14T13:47:41.902375+00:00] val 149/304 val__offloading__S0__off__val008__82000008 task_wall=26.5s elapsed=18.2min eta=19.0min
+[2026-12-14T13:47:44.786671+00:00] val 150/304 val__offloading__S0__off__val009__82000009 task_wall=27.7s elapsed=18.3min eta=18.8min
+[2026-12-14T13:47:46.139524+00:00] val 151/304 val__offloading__S0__off__val010__82000010 task_wall=27.9s elapsed=18.3min eta=18.5min
+[2026-12-14T13:47:47.329372+00:00] val 152/304 val__offloading__S0__off__val011__82000011 task_wall=27.8s elapsed=18.3min eta=18.3min
+[2026-12-14T13:48:08.702712+00:00] val 153/304 val__offloading__S0__off__val012__82000012 task_wall=26.8s elapsed=18.7min eta=18.4min
+[2026-12-14T13:48:10.742130+00:00] val 154/304 val__offloading__S0__off__val013__82000013 task_wall=25.9s elapsed=18.7min eta=18.2min
+[2026-12-14T13:48:13.005526+00:00] val 155/304 val__offloading__S0__off__val014__82000014 task_wall=26.8s elapsed=18.7min eta=18.0min
+[2026-12-14T13:48:14.029055+00:00] val 156/304 val__offloading__S0__off__val015__82000015 task_wall=26.7s elapsed=18.8min eta=17.8min
+[2026-12-14T13:48:33.947111+00:00] val 157/304 val__offloading__S0__off__val016__82000016 task_wall=25.2s elapsed=19.1min eta=17.9min
+[2026-12-14T13:48:36.634536+00:00] val 158/304 val__offloading__S0__off__val017__82000017 task_wall=25.9s elapsed=19.1min eta=17.7min
+[2026-12-14T13:48:38.137433+00:00] val 159/304 val__offloading__S0__off__val018__82000018 task_wall=25.1s elapsed=19.2min eta=17.5min
+[2026-12-14T13:48:39.216710+00:00] val 160/304 val__offloading__S0__off__val019__82000019 task_wall=25.2s elapsed=19.2min eta=17.3min
+[2026-12-14T13:48:59.906905+00:00] val 161/304 val__offloading__S1__off__val000__82010000 task_wall=25.9s elapsed=19.5min eta=17.3min
+[2026-12-14T13:49:01.897042+00:00] val 162/304 val__offloading__S1__off__val001__82010001 task_wall=25.2s elapsed=19.6min eta=17.1min
+[2026-12-14T13:49:04.217699+00:00] val 163/304 val__offloading__S1__off__val002__82010002 task_wall=26.0s elapsed=19.6min eta=17.0min
+[2026-12-14T13:49:05.671034+00:00] val 164/304 val__offloading__S1__off__val003__82010003 task_wall=26.4s elapsed=19.6min eta=16.8min
+[2026-12-14T13:49:24.546327+00:00] val 165/304 val__offloading__S1__off__val004__82010004 task_wall=24.1s elapsed=19.9min eta=16.8min
+[2026-12-14T13:49:27.574857+00:00] val 166/304 val__offloading__S1__off__val005__82010005 task_wall=25.2s elapsed=20.0min eta=16.6min
+[2026-12-14T13:49:28.469498+00:00] val 167/304 val__offloading__S1__off__val006__82010006 task_wall=24.2s elapsed=20.0min eta=16.4min
+[2026-12-14T13:49:29.610378+00:00] val 168/304 val__offloading__S1__off__val007__82010007 task_wall=23.6s elapsed=20.0min eta=16.2min
+[2026-12-14T13:49:49.762209+00:00] val 169/304 val__offloading__S1__off__val008__82010008 task_wall=25.2s elapsed=20.4min eta=16.3min
+[2026-12-14T13:49:51.821448+00:00] val 170/304 val__offloading__S1__off__val009__82010009 task_wall=24.2s elapsed=20.4min eta=16.1min
+[2026-12-14T13:49:52.990450+00:00] val 171/304 val__offloading__S1__off__val010__82010010 task_wall=24.5s elapsed=20.4min eta=15.9min
+[2026-12-14T13:49:55.437875+00:00] val 172/304 val__offloading__S1__off__val011__82010011 task_wall=25.7s elapsed=20.5min eta=15.7min
+[2026-12-14T13:50:17.984394+00:00] val 173/304 val__offloading__S1__off__val012__82010012 task_wall=28.2s elapsed=20.8min eta=15.8min
+[2026-12-14T13:50:20.150646+00:00] val 174/304 val__offloading__S1__off__val013__82010013 task_wall=28.3s elapsed=20.9min eta=15.6min
+[2026-12-14T13:50:21.504983+00:00] val 175/304 val__offloading__S1__off__val014__82010014 task_wall=28.5s elapsed=20.9min eta=15.4min
+[2026-12-14T13:50:24.273943+00:00] val 176/304 val__offloading__S1__off__val015__82010015 task_wall=28.8s elapsed=20.9min eta=15.2min
+[2026-12-14T13:50:43.730770+00:00] val 177/304 val__offloading__S1__off__val016__82010016 task_wall=25.7s elapsed=21.3min eta=15.3min
+[2026-12-14T13:50:47.772343+00:00] val 178/304 val__offloading__S1__off__val017__82010017 task_wall=27.6s elapsed=21.3min eta=15.1min
+[2026-12-14T13:50:49.272640+00:00] val 179/304 val__offloading__S1__off__val018__82010018 task_wall=27.7s elapsed=21.4min eta=14.9min
+[2026-12-14T13:50:50.367132+00:00] val 180/304 val__offloading__S1__off__val019__82010019 task_wall=26.1s elapsed=21.4min eta=14.7min
+[2026-12-14T13:51:15.770797+00:00] val 181/304 val__offloading__S2__off__val000__82020000 task_wall=31.2s elapsed=21.8min eta=14.8min
+[2026-12-14T13:51:18.244534+00:00] val 182/304 val__offloading__S2__off__val001__82020001 task_wall=30.4s elapsed=21.8min eta=14.6min
+[2026-12-14T13:51:21.478945+00:00] val 183/304 val__offloading__S2__off__val002__82020002 task_wall=32.1s elapsed=21.9min eta=14.5min
+[2026-12-14T13:51:22.716481+00:00] val 184/304 val__offloading__S2__off__val003__82020003 task_wall=32.3s elapsed=21.9min eta=14.3min
+[2026-12-14T13:51:45.999768+00:00] val 185/304 val__offloading__S2__off__val004__82020004 task_wall=31.0s elapsed=22.3min eta=14.3min
+[2026-12-14T13:51:49.791332+00:00] val 186/304 val__offloading__S2__off__val005__82020005 task_wall=31.5s elapsed=22.4min eta=14.2min
+[2026-12-14T13:51:52.763323+00:00] val 187/304 val__offloading__S2__off__val006__82020006 task_wall=31.3s elapsed=22.4min eta=14.0min
+[2026-12-14T13:51:53.770086+00:00] val 188/304 val__offloading__S2__off__val007__82020007 task_wall=31.0s elapsed=22.4min eta=13.8min
+[2026-12-14T13:52:17.132556+00:00] val 189/304 val__offloading__S2__off__val008__82020008 task_wall=31.1s elapsed=22.8min eta=13.9min
+[2026-12-14T13:52:22.298848+00:00] val 190/304 val__offloading__S2__off__val009__82020009 task_wall=32.5s elapsed=22.9min eta=13.7min
+[2026-12-14T13:52:24.857741+00:00] val 191/304 val__offloading__S2__off__val010__82020010 task_wall=32.0s elapsed=22.9min eta=13.6min
+[2026-12-14T13:52:26.061744+00:00] val 192/304 val__offloading__S2__off__val011__82020011 task_wall=32.2s elapsed=23.0min eta=13.4min
+[2026-12-14T13:52:49.432093+00:00] val 193/304 val__offloading__S2__off__val012__82020012 task_wall=32.2s elapsed=23.4min eta=13.4min
+[2026-12-14T13:52:54.930543+00:00] val 194/304 val__offloading__S2__off__val013__82020013 task_wall=32.6s elapsed=23.4min eta=13.3min
+[2026-12-14T13:52:59.287358+00:00] val 195/304 val__offloading__S2__off__val014__82020014 task_wall=34.4s elapsed=23.5min eta=13.1min
+[2026-12-14T13:53:00.298285+00:00] val 196/304 val__offloading__S2__off__val015__82020015 task_wall=34.2s elapsed=23.5min eta=13.0min
+[2026-12-14T13:53:26.093873+00:00] val 197/304 val__offloading__S2__off__val016__82020016 task_wall=36.7s elapsed=24.0min eta=13.0min
+[2026-12-14T13:53:29.037741+00:00] val 198/304 val__offloading__S2__off__val017__82020017 task_wall=34.1s elapsed=24.0min eta=12.9min
+[2026-12-14T13:53:32.751335+00:00] val 199/304 val__offloading__S2__off__val018__82020018 task_wall=33.4s elapsed=24.1min eta=12.7min
+[2026-12-14T13:53:33.493787+00:00] val 200/304 val__offloading__S2__off__val019__82020019 task_wall=33.2s elapsed=24.1min eta=12.5min
+[2026-12-14T13:53:55.757359+00:00] val 201/304 val__offloading__S3__off__val000__82030000 task_wall=29.6s elapsed=24.5min eta=12.5min
+[2026-12-14T13:53:59.566382+00:00] val 202/304 val__offloading__S3__off__val001__82030001 task_wall=30.4s elapsed=24.5min eta=12.4min
+[2026-12-14T13:54:02.781190+00:00] val 203/304 val__offloading__S3__off__val002__82030002 task_wall=30.0s elapsed=24.6min eta=12.2min
+[2026-12-14T13:54:03.630725+00:00] val 204/304 val__offloading__S3__off__val003__82030003 task_wall=30.1s elapsed=24.6min eta=12.1min
+[2026-12-14T13:54:25.580258+00:00] val 205/304 val__offloading__S3__off__val004__82030004 task_wall=29.8s elapsed=25.0min eta=12.1min
+[2026-12-14T13:54:29.464515+00:00] val 206/304 val__offloading__S3__off__val005__82030005 task_wall=29.8s elapsed=25.0min eta=11.9min
+[2026-12-14T13:54:32.256431+00:00] val 207/304 val__offloading__S3__off__val006__82030006 task_wall=29.4s elapsed=25.1min eta=11.7min
+[2026-12-14T13:54:33.205380+00:00] val 208/304 val__offloading__S3__off__val007__82030007 task_wall=29.5s elapsed=25.1min eta=11.6min
+[2026-12-14T13:54:51.922240+00:00] val 209/304 val__offloading__S3__off__val008__82030008 task_wall=26.3s elapsed=25.4min eta=11.5min
+[2026-12-14T13:54:55.265475+00:00] val 210/304 val__offloading__S3__off__val009__82030009 task_wall=25.8s elapsed=25.5min eta=11.4min
+[2026-12-14T13:54:57.265207+00:00] val 211/304 val__offloading__S3__off__val010__82030010 task_wall=25.0s elapsed=25.5min eta=11.2min
+[2026-12-14T13:54:58.871475+00:00] val 212/304 val__offloading__S3__off__val011__82030011 task_wall=25.6s elapsed=25.5min eta=11.1min
+[2026-12-14T13:55:19.280785+00:00] val 213/304 val__offloading__S3__off__val012__82030012 task_wall=27.3s elapsed=25.9min eta=11.0min
+[2026-12-14T13:55:23.729563+00:00] val 214/304 val__offloading__S3__off__val013__82030013 task_wall=28.4s elapsed=25.9min eta=10.9min
+[2026-12-14T13:55:25.999423+00:00] val 215/304 val__offloading__S3__off__val014__82030014 task_wall=28.7s elapsed=26.0min eta=10.7min
+[2026-12-14T13:55:27.654209+00:00] val 216/304 val__offloading__S3__off__val015__82030015 task_wall=28.7s elapsed=26.0min eta=10.6min
+[2026-12-14T13:55:48.084755+00:00] val 217/304 val__offloading__S3__off__val016__82030016 task_wall=28.8s elapsed=26.3min eta=10.6min
+[2026-12-14T13:55:52.128258+00:00] val 218/304 val__offloading__S3__off__val017__82030017 task_wall=28.4s elapsed=26.4min eta=10.4min
+[2026-12-14T13:55:54.727567+00:00] val 219/304 val__offloading__S3__off__val018__82030018 task_wall=28.6s elapsed=26.4min eta=10.3min
+[2026-12-14T13:55:56.365859+00:00] val 220/304 val__offloading__S3__off__val019__82030019 task_wall=28.7s elapsed=26.5min eta=10.1min
+[2026-12-14T13:56:19.602894+00:00] val 221/304 val__offloading__S4__off__val000__82040000 task_wall=31.5s elapsed=26.9min eta=10.1min
+[2026-12-14T13:56:24.565452+00:00] val 222/304 val__offloading__S4__off__val001__82040001 task_wall=32.3s elapsed=26.9min eta=10.0min
+[2026-12-14T13:56:27.232715+00:00] val 223/304 val__offloading__S4__off__val002__82040002 task_wall=32.5s elapsed=27.0min eta=9.8min
+[2026-12-14T13:56:28.694964+00:00] val 224/304 val__offloading__S4__off__val003__82040003 task_wall=32.3s elapsed=27.0min eta=9.6min
+[2026-12-14T13:56:53.325954+00:00] val 225/304 val__offloading__S4__off__val004__82040004 task_wall=33.7s elapsed=27.4min eta=9.6min
+[2026-12-14T13:56:56.586457+00:00] val 226/304 val__offloading__S4__off__val005__82040005 task_wall=32.0s elapsed=27.5min eta=9.5min
+[2026-12-14T13:57:00.286342+00:00] val 227/304 val__offloading__S4__off__val006__82040006 task_wall=33.0s elapsed=27.5min eta=9.3min
+[2026-12-14T13:57:01.472812+00:00] val 228/304 val__offloading__S4__off__val007__82040007 task_wall=32.8s elapsed=27.6min eta=9.2min
+[2026-12-14T13:57:23.868874+00:00] val 229/304 val__offloading__S4__off__val008__82040008 task_wall=30.5s elapsed=27.9min eta=9.1min
+[2026-12-14T13:57:27.460554+00:00] val 230/304 val__offloading__S4__off__val009__82040009 task_wall=30.8s elapsed=28.0min eta=9.0min
+[2026-12-14T13:57:30.398378+00:00] val 231/304 val__offloading__S4__off__val010__82040010 task_wall=30.1s elapsed=28.0min eta=8.9min
+[2026-12-14T13:57:31.011968+00:00] val 232/304 val__offloading__S4__off__val011__82040011 task_wall=29.5s elapsed=28.0min eta=8.7min
+[2026-12-14T13:57:56.856734+00:00] val 233/304 val__offloading__S4__off__val012__82040012 task_wall=32.9s elapsed=28.5min eta=8.7min
+[2026-12-14T13:58:02.590704+00:00] val 234/304 val__offloading__S4__off__val013__82040013 task_wall=35.1s elapsed=28.6min eta=8.5min
+[2026-12-14T13:58:05.965084+00:00] val 235/304 val__offloading__S4__off__val014__82040014 task_wall=35.5s elapsed=28.6min eta=8.4min
+[2026-12-14T13:58:06.569994+00:00] val 236/304 val__offloading__S4__off__val015__82040015 task_wall=35.5s elapsed=28.6min eta=8.3min
+[2026-12-14T13:58:34.957091+00:00] val 237/304 val__offloading__S4__off__val016__82040016 task_wall=38.0s elapsed=29.1min eta=8.2min
+[2026-12-14T13:58:39.545060+00:00] val 238/304 val__offloading__S4__off__val017__82040017 task_wall=36.9s elapsed=29.2min eta=8.1min
+[2026-12-14T13:58:43.648850+00:00] val 239/304 val__offloading__S4__off__val018__82040018 task_wall=37.7s elapsed=29.3min eta=8.0min
+[2026-12-14T13:58:45.517900+00:00] val 240/304 val__offloading__S4__off__val019__82040019 task_wall=38.9s elapsed=29.3min eta=7.8min
+[2026-12-14T13:59:18.339313+00:00] val 241/304 val__offloading__S5__off__val000__82050000 task_wall=43.3s elapsed=29.8min eta=7.8min
+[2026-12-14T13:59:23.554325+00:00] val 242/304 val__offloading__S5__off__val001__82050001 task_wall=43.9s elapsed=29.9min eta=7.7min
+[2026-12-14T13:59:28.579431+00:00] val 243/304 val__offloading__S5__off__val002__82050002 task_wall=44.9s elapsed=30.0min eta=7.5min
+[2026-12-14T13:59:29.495802+00:00] val 244/304 val__offloading__S5__off__val003__82050003 task_wall=44.0s elapsed=30.0min eta=7.4min
+[2026-12-14T13:59:57.292809+00:00] val 245/304 val__offloading__S5__off__val004__82050004 task_wall=38.9s elapsed=30.5min eta=7.3min
+[2026-12-14T14:00:06.721800+00:00] val 246/304 val__offloading__S5__off__val005__82050005 task_wall=43.1s elapsed=30.6min eta=7.2min
+[2026-12-14T14:00:13.111168+00:00] val 247/304 val__offloading__S5__off__val006__82050006 task_wall=44.5s elapsed=30.7min eta=7.1min
+[2026-12-14T14:00:15.205478+00:00] val 248/304 val__offloading__S5__off__val007__82050007 task_wall=45.6s elapsed=30.8min eta=7.0min
+[2026-12-14T14:00:52.960450+00:00] val 249/304 val__offloading__S5__off__val008__82050008 task_wall=55.6s elapsed=31.4min eta=6.9min
+[2026-12-14T14:00:57.318581+00:00] val 250/304 val__offloading__S5__off__val009__82050009 task_wall=50.6s elapsed=31.5min eta=6.8min
+[2026-12-14T14:01:03.044194+00:00] val 251/304 val__offloading__S5__off__val010__82050010 task_wall=49.9s elapsed=31.6min eta=6.7min
+[2026-12-14T14:01:04.439773+00:00] val 252/304 val__offloading__S5__off__val011__82050011 task_wall=49.2s elapsed=31.6min eta=6.5min
+[2026-12-14T14:01:33.883873+00:00] val 253/304 val__offloading__S5__off__val012__82050012 task_wall=40.8s elapsed=32.1min eta=6.5min
+[2026-12-14T14:01:37.978589+00:00] val 254/304 val__offloading__S5__off__val013__82050013 task_wall=40.6s elapsed=32.2min eta=6.3min
+[2026-12-14T14:01:42.521495+00:00] val 255/304 val__offloading__S5__off__val014__82050014 task_wall=39.4s elapsed=32.2min eta=6.2min
+[2026-12-14T14:01:43.805518+00:00] val 256/304 val__offloading__S5__off__val015__82050015 task_wall=39.3s elapsed=32.3min eta=6.0min
+[2026-12-14T14:02:10.902682+00:00] val 257/304 val__offloading__S5__off__val016__82050016 task_wall=37.0s elapsed=32.7min eta=6.0min
+[2026-12-14T14:02:15.713982+00:00] val 258/304 val__offloading__S5__off__val017__82050017 task_wall=37.7s elapsed=32.8min eta=5.8min
+[2026-12-14T14:02:19.825001+00:00] val 259/304 val__offloading__S5__off__val018__82050018 task_wall=37.3s elapsed=32.9min eta=5.7min
+[2026-12-14T14:02:21.444919+00:00] val 260/304 val__offloading__S5__off__val019__82050019 task_wall=37.5s elapsed=32.9min eta=5.6min
+[2026-12-14T14:02:47.957261+00:00] val 261/304 val__offloading__S6__off__val000__82060000 task_wall=37.0s elapsed=33.3min eta=5.5min
+[2026-12-14T14:02:53.678175+00:00] val 262/304 val__offloading__S6__off__val001__82060001 task_wall=37.9s elapsed=33.4min eta=5.4min
+[2026-12-14T14:02:57.581384+00:00] val 263/304 val__offloading__S6__off__val002__82060002 task_wall=37.7s elapsed=33.5min eta=5.2min
+[2026-12-14T14:02:58.961300+00:00] val 264/304 val__offloading__S6__off__val003__82060003 task_wall=37.5s elapsed=33.5min eta=5.1min
+[2026-12-14T14:03:22.818426+00:00] val 265/304 val__offloading__S6__off__val004__82060004 task_wall=34.8s elapsed=33.9min eta=5.0min
+[2026-12-14T14:03:29.378968+00:00] val 266/304 val__offloading__S6__off__val005__82060005 task_wall=35.6s elapsed=34.0min eta=4.9min
+[2026-12-14T14:03:34.147123+00:00] val 267/304 val__offloading__S6__off__val006__82060006 task_wall=36.5s elapsed=34.1min eta=4.7min
+[2026-12-14T14:03:35.150647+00:00] val 268/304 val__offloading__S6__off__val007__82060007 task_wall=36.1s elapsed=34.1min eta=4.6min
+[2026-12-14T14:04:02.640039+00:00] val 269/304 val__offloading__S6__off__val008__82060008 task_wall=39.8s elapsed=34.6min eta=4.5min
+[2026-12-14T14:04:09.777783+00:00] val 270/304 val__offloading__S6__off__val009__82060009 task_wall=40.3s elapsed=34.7min eta=4.4min
+[2026-12-14T14:04:13.594398+00:00] val 271/304 val__offloading__S6__off__val010__82060010 task_wall=39.4s elapsed=34.8min eta=4.2min
+[2026-12-14T14:04:14.932276+00:00] val 272/304 val__offloading__S6__off__val011__82060011 task_wall=39.7s elapsed=34.8min eta=4.1min
+[2026-12-14T14:04:41.654324+00:00] val 273/304 val__offloading__S6__off__val012__82060012 task_wall=38.9s elapsed=35.2min eta=4.0min
+[2026-12-14T14:04:49.704390+00:00] val 274/304 val__offloading__S6__off__val013__82060013 task_wall=39.9s elapsed=35.4min eta=3.9min
+[2026-12-14T14:04:53.156701+00:00] val 275/304 val__offloading__S6__off__val014__82060014 task_wall=39.5s elapsed=35.4min eta=3.7min
+[2026-12-14T14:04:54.843628+00:00] val 276/304 val__offloading__S6__off__val015__82060015 task_wall=39.8s elapsed=35.4min eta=3.6min
+[2026-12-14T14:05:23.813413+00:00] val 277/304 val__offloading__S6__off__val016__82060016 task_wall=42.1s elapsed=35.9min eta=3.5min
+[2026-12-14T14:05:31.198449+00:00] val 278/304 val__offloading__S6__off__val017__82060017 task_wall=41.4s elapsed=36.0min eta=3.4min
+[2026-12-14T14:05:36.007473+00:00] val 279/304 val__offloading__S6__off__val018__82060018 task_wall=42.8s elapsed=36.1min eta=3.2min
+[2026-12-14T14:05:37.659622+00:00] val 280/304 val__offloading__S6__off__val019__82060019 task_wall=42.8s elapsed=36.2min eta=3.1min
+[2026-12-14T14:06:08.373688+00:00] val 281/304 val__channels__S7__spread__val000__72070000 task_wall=44.5s elapsed=36.7min eta=3.0min
+[2026-12-14T14:06:19.795131+00:00] val 282/304 val__channels__S7__spread__val001__72070001 task_wall=48.5s elapsed=36.9min eta=2.9min
+[2026-12-14T14:06:25.593570+00:00] val 283/304 val__channels__S7__spread__val002__72070002 task_wall=49.5s elapsed=37.0min eta=2.7min
+[2026-12-14T14:06:27.786401+00:00] val 284/304 val__channels__S7__clustered__val000__72071000 task_wall=50.0s elapsed=37.0min eta=2.6min
+[2026-12-14T14:06:53.423255+00:00] val 285/304 val__channels__S7__clustered__val001__72071001 task_wall=45.0s elapsed=37.4min eta=2.5min
+[2026-12-14T14:07:00.445787+00:00] val 286/304 val__channels__S7__clustered__val002__72071002 task_wall=40.6s elapsed=37.5min eta=2.4min
+[2026-12-14T14:07:06.064909+00:00] val 287/304 val__channels__S7__corridor__val000__72072000 task_wall=40.4s elapsed=37.6min eta=2.2min
+[2026-12-14T14:07:07.918594+00:00] val 288/304 val__channels__S7__corridor__val001__72072001 task_wall=40.1s elapsed=37.7min eta=2.1min
+[2026-12-14T14:07:32.981922+00:00] val 289/304 val__channels__S7__corridor__val002__72072002 task_wall=39.5s elapsed=38.1min eta=2.0min
+[2026-12-14T14:07:38.011753+00:00] val 290/304 val__channels__S7__crossing__val000__72073000 task_wall=37.5s elapsed=38.2min eta=1.8min
+[2026-12-14T14:07:42.174143+00:00] val 291/304 val__channels__S7__crossing__val001__72073001 task_wall=36.1s elapsed=38.2min eta=1.7min
+[2026-12-14T14:07:43.260198+00:00] val 292/304 val__channels__S7__crossing__val002__72073002 task_wall=35.3s elapsed=38.2min eta=1.6min
+[2026-12-14T14:08:00.622934+00:00] val 293/304 val__offloading__S7__off__val000__82070000 task_wall=27.7s elapsed=38.5min eta=1.4min
+[2026-12-14T14:08:08.097930+00:00] val 294/304 val__offloading__S7__off__val001__82070001 task_wall=30.0s elapsed=38.7min eta=1.3min
+[2026-12-14T14:08:12.680649+00:00] val 295/304 val__offloading__S7__off__val002__82070002 task_wall=30.5s elapsed=38.7min eta=1.2min
+[2026-12-14T14:08:13.079435+00:00] val 296/304 val__offloading__S7__off__val003__82070003 task_wall=29.8s elapsed=38.7min eta=1.0min
+[2026-12-14T14:08:36.712609+00:00] val 297/304 val__offloading__S7__off__val004__82070004 task_wall=36.0s elapsed=39.1min eta=0.9min
+[2026-12-14T14:08:42.149673+00:00] val 298/304 val__offloading__S7__off__val005__82070005 task_wall=34.0s elapsed=39.2min eta=0.8min
+[2026-12-14T14:08:46.868743+00:00] val 299/304 val__offloading__S7__off__val006__82070006 task_wall=34.1s elapsed=39.3min eta=0.7min
+[2026-12-14T14:08:48.256845+00:00] val 300/304 val__offloading__S7__off__val007__82070007 task_wall=35.1s elapsed=39.3min eta=0.5min
+[2026-12-14T14:09:10.451829+00:00] val 301/304 val__offloading__S7__off__val008__82070008 task_wall=33.7s elapsed=39.7min eta=0.4min
+[2026-12-14T14:09:15.108085+00:00] val 302/304 val__offloading__S7__off__val009__82070009 task_wall=32.9s elapsed=39.8min eta=0.3min
+[2026-12-14T14:09:19.135414+00:00] val 303/304 val__offloading__S7__off__val010__82070010 task_wall=32.2s elapsed=39.8min eta=0.1min
+[2026-12-14T14:09:21.168005+00:00] val 304/304 val__offloading__S7__off__val011__82070011 task_wall=32.8s elapsed=39.9min eta=0.0min
+[2026-12-14T14:09:38.013243+00:00] analyze (472 task results)
+{
+ "experiment_id": "HPC-01",
+ "label": "[SIM-ID] QAOA policies; [CL\u00c1SS] classical references",
+ "n_tasks": 472,
+ "n_confirmatory_trajectories": 280,
+ "calibration": {
+  "channels": {
+   "chosen_indicator": "operational",
+   "thresholds": {
+    "standard": [
+     14.080071382255841,
+     14.269686703511562
+    ],
+    "warm": [
+     null,
+     null
+    ]
+   },
+   "spearman_dev": {
+    "frob": 0.010556666610015615,
+    "frob_scaled": 0.03312385369645141,
+    "linear": 0.012248794676058597,
+    "quadratic": 0.006297278198539435,
+    "structural": -0.004421725330130132,
+    "degradation": 0.016736195765890305,
+    "operational": 0.03634953737458009
+   }
+  },
+  "offloading": {
+   "chosen_indicator": "degradation",
+   "thresholds": {
+    "standard": [
+     0.12848670646155608,
+     0.1397469987313132
+    ],
+    "warm": [
+     10.324747760785037,
+     null
+    ]
+   },
+   "spearman_dev": {
+    "frob": 0.05722899165242523,
+    "frob_scaled": 0.05413772680457588,
+    "linear": 0.0568616892811326,
+    "quadratic": 0.05960890106616882,
+    "structural": 0.07508755853753095,
+    "degradation": 0.07972996450862782,
+    "operational": 0.02648078551165954
+   }
+  }
+ },
+ "noninferiority_pooled": [
+  {
+   "problem": "channels",
+   "ansatz": "standard",
+   "set": "confirmatory_pooled",
+   "treatment": "ta_qaoa",
+   "control": "always",
+   "metric": "p_quality5",
+   "n": 140,
+   "mean_treatment": 0.09649940858042334,
+   "mean_control": 0.09828215916794915,
+   "mean_diff": -0.001782750587525805,
+   "ci95_low": -0.0029980475404411014,
+   "ci95_high": -0.0006942159241487518,
+   "margin": 0.009828215916794916,
+   "rel_diff": -0.018139106859459176,
+   "noninferior": true,
+   "evals_treatment": 119.45,
+   "evals_control": 2370.714285714286,
+   "evals_reduction": 0.9496143416691775
+  },
+  {
+   "problem": "channels",
+   "ansatz": "warm",
+   "set": "confirmatory_pooled",
+   "treatment": "ta_qaoa",
+   "control": "always",
+   "metric": "p_quality5",
+   "n": 140,
+   "mean_treatment": 0.4157221479157997,
+   "mean_control": 0.42377089564110404,
+   "mean_diff": -0.008048747725304364,
+   "ci95_low": -0.015612162647352955,
+   "ci95_high": -0.003187233147525347,
+   "margin": 0.042377089564110404,
+   "rel_diff": -0.018993158350640794,
+   "noninferior": true,
+   "evals_treatment": 118.38571428571429,
+   "evals_control": 2366.2428571428572,
+   "evals_reduction": 0.9499689079130871
+  },
+  {
+   "problem": "offloading",
+   "ansatz": "standard",
+   "set": "confirmatory_pooled",
+   "treatment": "ta_qaoa",
+   "control": "always",
+   "metric": "p_quality5",
+   "n": 140,
+   "mean_treatment": 0.0500830780301985,
+   "mean_control": 0.05269855897771219,
+   "mean_diff": -0.002615480947513686,
+   "ci95_low": -0.005052758434479254,
+   "ci95_high": -0.0002956344545132106,
+   "margin": 0.005269855897771219,
+   "rel_diff": -0.04963097660070462,
+   "noninferior": true,
+   "evals_treatment": 190.15714285714284,
+   "evals_control": 2367.6428571428573,
+   "evals_reduction": 0.9196850393700787
+  },
+  {
+   "problem": "offloading",
+   "ansatz": "warm",
+   "set": "confirmatory_pooled",
+   "treatment": "ta_qaoa",
+   "control": "always",
+   "metric": "p_quality5",
+   "n": 140,
+   "mean_treatment": 0.5275008592133185,
+   "mean_control": 0.5285028895054584,
+   "mean_diff": -0.001002030292140058,
+   "ci95_low": -0.004473568803045735,
+   "ci95_high": 0.003152562427270488,
+   "margin": 0.052850288950545846,
+   "rel_diff": -0.0018959788338673007,
+   "noninferior": true,
+   "evals_treatment": 119.10714285714286,
+   "evals_control": 2369.6285714285714,
+   "evals_reduction": 0.9497359441503792
+  }
+ ],
+ "ta_decisions": {
+  "channels/standard": {
+   "full": 141,
+   "partial": 0,
+   "reuse": 2659
+  },
+  "channels/warm": {
+   "full": 140,
+   "partial": 0,
+   "reuse": 2660
+  },
+  "offloading/standard": {
+   "full": 224,
+   "partial": 2,
+   "reuse": 2574
+  },
+  "offloading/warm": {
+   "full": 140,
+   "partial": 4,
+   "reuse": 2656
+  }
+ },
+ "onsets": {
+  "dev": {
+   "level_0.05": {
+    "channels:degradati
+exit 0

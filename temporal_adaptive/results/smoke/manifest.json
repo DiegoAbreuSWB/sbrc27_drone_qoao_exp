@@ -1,0 +1,39 @@
+{
+ "script": "run_temporal_adaptive.py",
+ "source_sha256": "ab42b87e622430d31b43484481141b3b2d8d82cab04cc37a766a4fc0aecbdfee",
+ "args": {
+  "prereg": false,
+  "smoke": true,
+  "workers": 2
+ },
+ "started_utc": "2026-12-14T02:06:14.033222+00:00",
+ "finished_utc": "2026-12-14T02:07:18.447584+00:00",
+ "preregistration_sha256": null,
+ "qaoa_core_version": "1.0.0",
+ "python": "3.12.14",
+ "calibration_trajectories": [
+  [
+   "spread",
+   9250000
+  ],
+  [
+   "spread",
+   9250001
+  ]
+ ],
+ "validation_trajectories": [
+  [
+   "spread",
+   9250002
+  ],
+  [
+   "spread",
+   9250003
+  ]
+ ],
+ "tau": [
+  0.053262862884898746,
+  0.14149427766425277
+ ],
+ "note": "[SIM-ID] ideal simulation; shot-based training; no hardware"
+}

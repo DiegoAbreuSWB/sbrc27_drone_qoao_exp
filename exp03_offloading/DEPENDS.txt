@@ -1,0 +1,29 @@
+# EXP-03 / HPC-02 — repository modules imported (read-only) by exp03_offloading
+# Paths are relative to the repository root, which must be on sys.path.
+# representation_study/ is additionally put on sys.path by gen.py / blocks.py (relative to __file__)
+# because its modules use flat sibling imports (e.g. `from qubo_encodings import ...`).
+
+## Runtime (hpc_module.run_task)
+representation_study/instances.py          # C1 control instances (Instance), via gen.c1_instance
+representation_study/lns.py                # partition (C1 base decomposition), interaction_weights, repair_and_descend
+representation_study/qubo_encodings.py     # EncodedBlock (domain-wall PUBO/QUBO), bits_per_task
+representation_study/qaoa_sim.py           # LR-QAOA angles, statevector probabilities, sampling, CVaR
+complexity_study/models.py                 # imported by representation_study/instances.py (coupled_instance, solve_exact, cells)
+ibm_quantum/article_model/run_article_extended_experiments.py   # imported by complexity_study/models.py (cost model of C1)
+qaoa_core/__init__.py                      # package import
+qaoa_core/problem.py
+qaoa_core/sim.py                           # QAOASimulator (X and warm-start mixers)
+qaoa_core/backend.py                       # SamplingBackend (shot-based sampling, energy access lock)
+qaoa_core/train.py                         # TrainConfig, train (shot-based COBYLA, non-circular)
+
+## Analysis (hpc_module.analyze)
+classical_benchmark/stats_utils.py         # bootstrap_ci, paired_test (Wilcoxon), holm, add_holm
+
+## Calibration / tests only
+representation_study/candidates.py         # tests: static_candidates('lp_pa') equality
+representation_study/run_representation.py # tests: seed_seq (C1 LNS history reproduction)
+representation_study/metrics.py            # imported by run_representation.py
+representation_study/results/smoke/lns_exact/off_16_9701600.json   # tests: C1 DEV LNS history
+
+## Third-party (already in the project venv; nothing installed)
+numpy, scipy (HiGHS LP/MILP via scipy.optimize), ortools (CP-SAT), matplotlib

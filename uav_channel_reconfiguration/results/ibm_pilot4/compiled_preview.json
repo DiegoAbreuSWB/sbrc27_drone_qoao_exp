@@ -1,0 +1,34 @@
+[
+  {
+    "id": "spread_4_8000400_t1_standard_p1_resource_pilot",
+    "ansatz": "standard",
+    "depth_p": 1,
+    "compiled_depth": 85,
+    "operations": {
+      "sx": 58,
+      "rz": 44,
+      "cz": 24,
+      "x": 6,
+      "measure": 4,
+      "barrier": 1
+    },
+    "two_qubit_gates": 24,
+    "meaning": "Snapshot FakeFez physical qubits 0..3; recompile to live target at submission."
+  },
+  {
+    "id": "spread_4_8000400_t1_warm_p1_resource_pilot",
+    "ansatz": "warm",
+    "depth_p": 1,
+    "compiled_depth": 80,
+    "operations": {
+      "sx": 58,
+      "rz": 41,
+      "cz": 24,
+      "x": 4,
+      "measure": 4,
+      "barrier": 1
+    },
+    "two_qubit_gates": 24,
+    "meaning": "Snapshot FakeFez physical qubits 0..3; recompile to live target at submission."
+  }
+]

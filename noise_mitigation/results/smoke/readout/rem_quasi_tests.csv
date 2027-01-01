@@ -1,0 +1,15 @@
+hypothesis,family,comparison,n,mean_diff,ci95_low,ci95_high,first_lower,first_higher,wilcoxon_p,rank_biserial,dz,label,problem,holm_p
+H6,p0_primary,abs_energy_quality_error: quasi_full[S5] - raw,3,-0.00269337816625222,-0.004941377804021013,-0.0009908085009857626,3,0,0.25,-1.0,-1.326148658876816,[HW] post-processed,offloading,1.0
+H6,p0_primary,abs_energy_quality_error: quasi_full[S5] - proj[S5],3,1.823532947105762e-05,-0.0005379841032263008,0.0010853616530942523,2,1,1.0,0.0,0.019725893339136012,[HW] post-processed,offloading,1.0
+H6,p12_secondary,abs_energy_quality_error: quasi_full[S5] - raw,1,-0.008862730772227656,-0.008862730772227656,-0.008862730772227656,1,0,1.0,-1.0,,[HW] post-processed,offloading,1.0
+H6,p12_secondary,abs_energy_quality_error: quasi_full[S5] - proj[S5],1,-0.0019082117289642708,-0.0019082117289642708,-0.0019082117289642708,1,0,1.0,-1.0,,[HW] post-processed,offloading,1.0
+H7,calibration_age,abs_energy_quality_error: quasi_full[S5] - quasi_full[S3],3,-0.0005993005291041407,-0.006815233635425581,0.006937878978567728,2,1,1.0,0.0,-0.08596923817188087,[HW] post-processed,offloading,1.0
+H7,calibration_age_secondary,abs_energy_quality_error: proj[S5] - proj[S3],3,-0.0007464231270362075,-0.006977271418840029,0.006860686759766713,2,1,0.75,-0.3333333333333333,-0.10631465905005538,[HW] post-processed,offloading,0.75
+H6,p0_secondary_quality,abs_p_quality5_error: quasi_full[S5] - raw,3,-0.004287472048294854,-0.01303784195168791,0.00017717514313060796,2,1,0.75,-0.3333333333333333,-0.5657362355500118,[HW] post-processed,offloading,1.0
+H6,p0_primary,abs_energy_quality_error: quasi_full[S5] - raw,2,-0.04376022988730394,-0.06675184854262739,-0.020768611231980497,2,0,0.5,-1.0,-1.3458450126316057,[HW] post-processed,channels,1.0
+H6,p0_primary,abs_energy_quality_error: quasi_full[S5] - proj[S5],2,-0.00018613397505136235,-0.0005949017449965455,0.00022263379489382076,1,1,1.0,-0.3333333333333333,-0.3219837904188878,[HW] post-processed,channels,1.0
+H6,p12_secondary,abs_energy_quality_error: quasi_full[S5] - raw,4,-0.02653539546939518,-0.031160596806012755,-0.021921755635102305,4,0,0.125,-1.0,-5.176734159858785,[HW] post-processed,channels,0.5
+H6,p12_secondary,abs_energy_quality_error: quasi_full[S5] - proj[S5],4,-6.354015123383183e-05,-0.0002755060284008459,0.00016243366243574864,2,1,0.75,-0.3333333333333333,-0.23140735435921375,[HW] post-processed,channels,1.0
+H7,calibration_age,abs_energy_quality_error: quasi_full[S5] - quasi_full[S3],5,0.011045426072370274,0.005573730609778604,0.017629400635222548,0,5,0.0625,1.0,1.4590674452853751,[HW] post-processed,channels,0.125
+H7,calibration_age_secondary,abs_energy_quality_error: proj[S5] - proj[S3],5,0.011111493999018146,0.005924715141830345,0.017328168992922145,0,5,0.0625,1.0,1.4715064706266772,[HW] post-processed,channels,0.125
+H6,p0_secondary_quality,abs_p_quality5_error: quasi_full[S5] - raw,2,-0.020553596995437306,-0.04084370012258154,-0.0002634938682930699,2,0,0.5,-1.0,-0.7162894994755368,[HW] post-processed,channels,1.0

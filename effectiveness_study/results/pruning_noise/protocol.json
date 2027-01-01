@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-08T22:05:06.691868+00:00",
+  "selection": "All ten new channel hardware instances, both ansatzes p=2; preserve frozen full-model angles.",
+  "retains": [
+    0.99,
+    0.95,
+    0.9
+  ],
+  "noise": "FakeFez snapshot",
+  "shots": 1024,
+  "refinement": "Original FULL objective, identical to unpruned control",
+  "offloading_excluded": "Dropping signed capacity penalties could change feasibility; no pruning of offloading constraints.",
+  "source_sha256": "61531d93adf52f9d600e1349ba9df67dc893972152d9ebcc9b7ee7fc8e586f0b"
+}

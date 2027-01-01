@@ -1,0 +1,17 @@
+problem,method_a,method_b,n_independent_instances,mean_difference,ci95_low,ci95_high,wilcoxon_p,holm_p
+offloading,standard / p1 / raw,standard / p0 / raw,10,0.225,0.075,0.375,0.0625,0.5
+offloading,standard / p1 / local,standard / p0 / local,10,0.0,0.0,0.0,1.0,1
+offloading,standard / p2 / raw,standard / p0 / raw,10,0.25,0.075,0.425,0.0625,0.5
+offloading,standard / p2 / local,standard / p0 / local,10,0.0,0.0,0.0,1.0,1
+offloading,warm / p1 / raw,warm / p0 / raw,10,0.025,0.0,0.075,1.0,1
+offloading,warm / p1 / local,warm / p0 / local,10,0.0,0.0,0.0,1.0,1
+offloading,warm / p2 / raw,warm / p0 / raw,10,0.0,0.0,0.0,1.0,1
+offloading,warm / p2 / local,warm / p0 / local,10,0.0,0.0,0.0,1.0,1
+channels,standard / p1 / raw,standard / p0 / raw,10,0.0,0.0,0.0,1.0,1
+channels,standard / p1 / local,standard / p0 / local,10,0.0,0.0,0.0,1.0,1
+channels,standard / p2 / raw,standard / p0 / raw,10,0.0,0.0,0.0,1.0,1
+channels,standard / p2 / local,standard / p0 / local,10,0.0,0.0,0.0,1.0,1
+channels,warm / p1 / raw,warm / p0 / raw,10,0.125,0.0,0.325,0.5,1
+channels,warm / p1 / local,warm / p0 / local,10,0.0,0.0,0.0,1.0,1
+channels,warm / p2 / raw,warm / p0 / raw,10,0.15,-0.05,0.4,0.5,1
+channels,warm / p2 / local,warm / p0 / local,10,0.0,0.0,0.0,1.0,1

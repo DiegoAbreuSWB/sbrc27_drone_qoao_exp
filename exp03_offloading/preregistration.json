@@ -1,0 +1,531 @@
+{
+ "experiment": "EXP-03 Task offloading with more representative constraints",
+ "hpc_experiment_id": "HPC-02",
+ "created_utc": "2026-12-14T13:17:02.907989+00:00",
+ "frozen_before": "any EVAL instance of the standard profile",
+ "labels": {
+  "[CLÁSS]": "classical solvers, exact block oracle, ideal 2-local optimiser",
+  "[SIM-ID]": "ideal statevector QAOA (LR / standard / warm) and uniform sampling as block solvers",
+  "[SIM-R]": "not used: noise is NOT evaluated in EXP-03 (see noise)"
+ },
+ "seen_before_freezing": {
+  "design_exploration": "Ad-hoc seeds 777, 1234, 4242-4251 (extended generator, never EVAL seeds) and the six C1 control instances c1_n16_s9101600-9101602 and c1_n32_s9103200-9103202 (C1 EVAL seeds) were run while designing the decompositions (exact-oracle LNS, restricted optima, MILP, greedy, SA). Observed: the LNS from the PA anchor stalls far above the restricted optimum; improved decompositions reduce the gap only modestly. These six C1 instances are flagged explored_during_design and a sensitivity analysis excludes them.",
+  "smoke_runs": "results/smoke (DEV seeds: full_n8/n16 37080000/37160000, c1_n16_s9701600); results seen.",
+  "timing_probe": "two DEV instances (full n=64 rho=1.0 seed 37640005; full n=32 rho=1.5 seed 37320005), standard parameters; results seen.",
+  "dev_calibration": "results/dev_calibration_v0_label_seeding.json: first run, partition RNG seeded by the full method label (bug: different solvers saw different partitions) -> D*=cd. Bug fixed (partition RNG depends only on instance, decomposition and block size; solver RNG not on the refinement flag); re-run results/dev_calibration.json -> D*=ovl, delta=1.0. The pre-defined rule is applied to the corrected run."
+ },
+ "generator": {
+  "module": "exp03_offloading/gen.py",
+  "control": "level c1 = representation_study.instances.Instance (C1/SBRC instances, unit demand, capacity one, no drop option), adapted without changing costs or cells; LP mass, MILP optimum, greedy anchors and lp_pa candidates verified identical to C1 (tests/test_exp03.py).",
+  "levels": {
+   "het": "heterogeneous workloads w_i, parallel core demands q_i, heterogeneous edge servers (cores, per-core speed), task classes with distinct deadlines, drop option",
+   "comm": "het + input data volumes s_i and channel-limited upload links (edge) / cellular uplink (cloud)",
+   "energy": "comm + per-UAV battery budget for local computing and transmission",
+   "full": "energy + time-varying edge cores and link channels"
+  },
+  "parameters": {
+   "slot_s": [
+    0.25,
+    "decision granularity; 16 slots = 4 s window = re-decision period of the article"
+   ],
+   "horizon_slots": [
+    16,
+    "4 s window"
+   ],
+   "uavs": [
+    "ceil(n/8)",
+    "8 tasks per UAV per window (frames/inspection jobs)"
+   ],
+   "edge_servers": [
+    "ceil(n/16)",
+    "one MEC server per two UAVs; each UAV reaches its 2 nearest servers"
+   ],
+   "area_m": [
+    1000.0,
+    "urban/suburban mission cell; UAV altitude 100 m"
+   ],
+   "task_classes": [
+    {
+     "critical": 0.25,
+     "normal": 0.5,
+     "background": 0.25
+    },
+    "mix of control/alert, perception and delay-tolerant jobs"
+   ],
+   "priority": [
+    {
+     "critical": 9.0,
+     "normal": 3.0,
+     "background": 1.0
+    },
+    "C1 used 9 (critical) and 1 (normal); a middle class is added"
+   ],
+   "workload_Gcycles": [
+    "lognormal(median 0.8, sigma 0.5) clipped [0.2, 3.0]",
+    "MEC offloading literature: 0.1-5 Gcycles per task (image recognition ~1 Gcycle)"
+   ],
+   "data_Mbit": [
+    "lognormal(median 2, sigma 0.6) clipped [0.25, 10]",
+    "compressed images / short clips"
+   ],
+   "core_demand_q": [
+    "1 if w<0.7, 2 if w<1.5, else 3; malleable: q_eff = min(q, cores of the server)",
+    "container sizing grows with the job; small servers run big jobs on fewer cores, longer"
+   ],
+   "f_uav_GHz": [
+    1.0,
+    "single companion-computer core"
+   ],
+   "f_edge_GHz_per_core": [
+    [
+     2.0,
+     3.0
+    ],
+    "commodity MEC servers"
+   ],
+   "f_cloud_GHz_per_core": [
+    4.0,
+    "cloud VM core"
+   ],
+   "wan_slots": [
+    1,
+    "250 ms WAN latency"
+   ],
+   "local_energy_J_per_Gcycle": [
+    1.0,
+    "kappa f^2 with kappa=1e-27, f=1 GHz"
+   ],
+   "p_tx_W": [
+    0.8,
+    "UAV radio transmit power"
+   ],
+   "edge_link": [
+    "2 MHz channels, log2(1+SNR), SNR 30 dB at 100 m, path-loss exponent 2.5",
+    "4-20 Mbit/s per channel over 0-1 km"
+   ],
+   "cell_rate_Mbit_s": [
+    5.0,
+    "UAV uplink to the macro cell (cloud path)"
+   ],
+   "battery_fraction": [
+    0.5,
+    "compute/radio share of the battery for the window: half of the energy needed to run all own tasks locally"
+   ],
+   "tvar_amplitude": [
+    0.35,
+    "background tenants / mobility: +-35% sinusoid + noise, floor 0"
+   ],
+   "cost": [
+    "priority*(completion-release) + 20*priority*lateness + 2*energy_J + fees",
+    "latency-weighted objective as in C1, plus UAV energy and resource fees"
+   ],
+   "soft_deadline_grace_slots": [
+    2,
+    "late options allowed up to 0.5 s, penalised"
+   ],
+   "drop_cost": [
+    "priority*(H+GRACE+20*(GRACE+1))",
+    "larger than any served option; makes every instance feasible and gives the tasks-served metric"
+   ],
+   "contention_rho": [
+    "edge cores and link channels scaled so that nominal demand volume / capacity volume = rho (integer rounding; realised ratios stored)",
+    "controllable demand/capacity ratio"
+   ],
+   "cellular_share": [
+    0.25,
+    "cellular uplink sized for 25% of the upload volume at rho=1"
+   ]
+  },
+  "paired_design": "same seed across levels and contention levels -> same tasks and geometry, only constraints/capacities change"
+ },
+ "sizes": {
+  "tasks": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "note": "n = total tasks; qubits per QAOA subproblem fixed at Q=16 (domain-wall, k=3 -> 2 qubits/task -> 8 tasks/block); joint restricted QUBO needs 2n qubits"
+ },
+ "seeds": {
+  "eval_ext": "31000000 + 10000*n + o, o in 0..4",
+  "eval_c1": "9100000 + 100*n + o (C1 formula; n=16/32: o 0..9 = the 20 C1 EVAL instances; n=8/64: o 0..4)",
+  "dev_ext": "37000000 + 10000*n + o",
+  "dev_c1": "9700000 + 100*n + o",
+  "eval_instances": [
+   "het_n8_r100_s31080000",
+   "het_n8_r100_s31080001",
+   "het_n8_r100_s31080002",
+   "het_n8_r100_s31080003",
+   "het_n8_r100_s31080004",
+   "comm_n8_r100_s31080000",
+   "comm_n8_r100_s31080001",
+   "comm_n8_r100_s31080002",
+   "comm_n8_r100_s31080003",
+   "comm_n8_r100_s31080004",
+   "energy_n8_r100_s31080000",
+   "energy_n8_r100_s31080001",
+   "energy_n8_r100_s31080002",
+   "energy_n8_r100_s31080003",
+   "energy_n8_r100_s31080004",
+   "full_n8_r060_s31080000",
+   "full_n8_r060_s31080001",
+   "full_n8_r060_s31080002",
+   "full_n8_r060_s31080003",
+   "full_n8_r060_s31080004",
+   "full_n8_r100_s31080000",
+   "full_n8_r100_s31080001",
+   "full_n8_r100_s31080002",
+   "full_n8_r100_s31080003",
+   "full_n8_r100_s31080004",
+   "full_n8_r150_s31080000",
+   "full_n8_r150_s31080001",
+   "full_n8_r150_s31080002",
+   "full_n8_r150_s31080003",
+   "full_n8_r150_s31080004",
+   "c1_n8_s9100800",
+   "c1_n8_s9100801",
+   "c1_n8_s9100802",
+   "c1_n8_s9100803",
+   "c1_n8_s9100804",
+   "het_n16_r100_s31160000",
+   "het_n16_r100_s31160001",
+   "het_n16_r100_s31160002",
+   "het_n16_r100_s31160003",
+   "het_n16_r100_s31160004",
+   "comm_n16_r100_s31160000",
+   "comm_n16_r100_s31160001",
+   "comm_n16_r100_s31160002",
+   "comm_n16_r100_s31160003",
+   "comm_n16_r100_s31160004",
+   "energy_n16_r100_s31160000",
+   "energy_n16_r100_s31160001",
+   "energy_n16_r100_s31160002",
+   "energy_n16_r100_s31160003",
+   "energy_n16_r100_s31160004",
+   "full_n16_r060_s31160000",
+   "full_n16_r060_s31160001",
+   "full_n16_r060_s31160002",
+   "full_n16_r060_s31160003",
+   "full_n16_r060_s31160004",
+   "full_n16_r100_s31160000",
+   "full_n16_r100_s31160001",
+   "full_n16_r100_s31160002",
+   "full_n16_r100_s31160003",
+   "full_n16_r100_s31160004",
+   "full_n16_r150_s31160000",
+   "full_n16_r150_s31160001",
+   "full_n16_r150_s31160002",
+   "full_n16_r150_s31160003",
+   "full_n16_r150_s31160004",
+   "c1_n16_s9101600",
+   "c1_n16_s9101601",
+   "c1_n16_s9101602",
+   "c1_n16_s9101603",
+   "c1_n16_s9101604",
+   "c1_n16_s9101605",
+   "c1_n16_s9101606",
+   "c1_n16_s9101607",
+   "c1_n16_s9101608",
+   "c1_n16_s9101609",
+   "het_n32_r100_s31320000",
+   "het_n32_r100_s31320001",
+   "het_n32_r100_s31320002",
+   "het_n32_r100_s31320003",
+   "het_n32_r100_s31320004",
+   "comm_n32_r100_s31320000",
+   "comm_n32_r100_s31320001",
+   "comm_n32_r100_s31320002",
+   "comm_n32_r100_s31320003",
+   "comm_n32_r100_s31320004",
+   "energy_n32_r100_s31320000",
+   "energy_n32_r100_s31320001",
+   "energy_n32_r100_s31320002",
+   "energy_n32_r100_s31320003",
+   "energy_n32_r100_s31320004",
+   "full_n32_r060_s31320000",
+   "full_n32_r060_s31320001",
+   "full_n32_r060_s31320002",
+   "full_n32_r060_s31320003",
+   "full_n32_r060_s31320004",
+   "full_n32_r100_s31320000",
+   "full_n32_r100_s31320001",
+   "full_n32_r100_s31320002",
+   "full_n32_r100_s31320003",
+   "full_n32_r100_s31320004",
+   "full_n32_r150_s31320000",
+   "full_n32_r150_s31320001",
+   "full_n32_r150_s31320002",
+   "full_n32_r150_s31320003",
+   "full_n32_r150_s31320004",
+   "c1_n32_s9103200",
+   "c1_n32_s9103201",
+   "c1_n32_s9103202",
+   "c1_n32_s9103203",
+   "c1_n32_s9103204",
+   "c1_n32_s9103205",
+   "c1_n32_s9103206",
+   "c1_n32_s9103207",
+   "c1_n32_s9103208",
+   "c1_n32_s9103209",
+   "het_n64_r100_s31640000",
+   "het_n64_r100_s31640001",
+   "het_n64_r100_s31640002",
+   "het_n64_r100_s31640003",
+   "het_n64_r100_s31640004",
+   "comm_n64_r100_s31640000",
+   "comm_n64_r100_s31640001",
+   "comm_n64_r100_s31640002",
+   "comm_n64_r100_s31640003",
+   "comm_n64_r100_s31640004",
+   "energy_n64_r100_s31640000",
+   "energy_n64_r100_s31640001",
+   "energy_n64_r100_s31640002",
+   "energy_n64_r100_s31640003",
+   "energy_n64_r100_s31640004",
+   "full_n64_r060_s31640000",
+   "full_n64_r060_s31640001",
+   "full_n64_r060_s31640002",
+   "full_n64_r060_s31640003",
+   "full_n64_r060_s31640004",
+   "full_n64_r100_s31640000",
+   "full_n64_r100_s31640001",
+   "full_n64_r100_s31640002",
+   "full_n64_r100_s31640003",
+   "full_n64_r100_s31640004",
+   "full_n64_r150_s31640000",
+   "full_n64_r150_s31640001",
+   "full_n64_r150_s31640002",
+   "full_n64_r150_s31640003",
+   "full_n64_r150_s31640004",
+   "c1_n64_s9106400",
+   "c1_n64_s9106401",
+   "c1_n64_s9106402",
+   "c1_n64_s9106403",
+   "c1_n64_s9106404"
+  ]
+ },
+ "profile_standard": {
+  "k": 3,
+  "Q": 16,
+  "Q_small": 8,
+  "Q_large": 24,
+  "ks_selection": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "lr_p": 4,
+  "shots": 256,
+  "train_p": 2,
+  "train_evals": 40,
+  "warm_eps": 0.1,
+  "passes": 2,
+  "passes_more": 4,
+  "decomps": [
+   "base",
+   "dual",
+   "lpsel",
+   "ovl",
+   "cd"
+  ],
+  "qaoa_solvers": [
+   "lr",
+   "standard",
+   "warm",
+   "uniform",
+   "lr:exact"
+  ],
+  "qaoa_solvers_base": [
+   "lr",
+   "uniform"
+  ],
+  "block_milp_time": 30.0,
+  "sa_budget_per_task": 1000,
+  "uniform_samples_per_task": 1000,
+  "resource_blocks": 2,
+  "levels": [
+   "het",
+   "comm",
+   "energy",
+   "full"
+  ],
+  "sweep_level": "full",
+  "ladder_rho": 1.0,
+  "lr_delta": 1.0,
+  "dstar": "ovl",
+  "cohort": "eval",
+  "sizes": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "rhos": [
+   0.6,
+   1.0,
+   1.5
+  ],
+  "seed_offsets": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "c1_sizes": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "c1_offsets": {
+   "16": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "32": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "default": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "milp_time": 60.0,
+  "cpsat_time": 30.0
+ },
+ "frozen_dev_calibration": {
+  "lr_delta": 1.0,
+  "dstar": "ovl",
+  "mean_gap_pct": {
+   "base": 11.199360085057226,
+   "dual": 11.5442331753873,
+   "lpsel": 11.584570504063286,
+   "ovl": 9.52320261117264,
+   "cd": 9.929754954652978
+  },
+  "mean_blocks": {
+   "base": 8.857142857142858,
+   "dual": 8.857142857142858,
+   "lpsel": 8.857142857142858,
+   "ovl": 15.714285714285714,
+   "cd": 8.857142857142858
+  },
+  "lr_mean_score": {
+   "0.25": 8.559293645105019,
+   "0.5": 3.5974532586422736,
+   "0.75": 2.833697808838537,
+   "1.0": 2.503455009217838,
+   "1.5": 2.773295767091636,
+   "2.0": 32.34832598418865,
+   "3.0": 32.48287222578828,
+   "5.0": 21.827442505653867
+  },
+  "rule_dstar": "argmin mean DEV gap (exact oracle, Q=16, k=3 lp_pa, PA anchor, 2 passes) among ['dual', 'lpsel', 'ovl', 'cd']; tie -> fewer blocks",
+  "rule_lr": "argmin over grid of mean (CVaR_0.25(512 samples) - C_inc)/P on the first two C1-partition blocks (8 tasks, 16 qubits, domain-wall 2-local) at the PA anchor, DEV n in {16, 32}",
+  "file_sha256": "00d6a6a80f578d6351177c09c78165a02dbdfedc47ecdc745bfb9b263588228d"
+ },
+ "algorithms": {
+  "exact": "MILP HiGHS (time limit 60 s, certified dual bound), CP-SAT (1 worker, 30 s, x100 integer costs)",
+  "heuristics": "greedy arrival (= incumbent A0), priority-aware (PA, LNS start), EDF, cost; SA (1000n move evaluations, from PA), multistart LS and GRASP (same budget), uniform sampling (1000n samples)",
+  "pipeline": "TA-QAOA: LP relaxation -> lp_pa candidates (PA anchor + 2 largest-LP-mass options, k=3) -> domain-wall 2-local QUBO per block (Q=16) -> LNS (2 passes, D*) with QAOA block solver -> incumbent retention (only feasible strictly improving block solutions are accepted)",
+  "block_solvers": "exact (choice-table argmin / block MILP), argmin2l (ideal 2-local QUBO optimiser), LR-QAOA (p=4, delta=1.0, 256 shots), standard QAOA (X mixer, mean objective, p=2, COBYLA, 40 evaluations x 256 shots), warm-start QAOA (eps=0.1, same trainer), uniform (p=0); each raw and + C1 refinement (repair + 1-move descent); LR-QAOA also on the exact (high-order) representation",
+  "decompositions": "base (C1 partition), dual (LP-dual coupling), lpsel (LP-disagreement seeds), ovl (overlapping windows), cd (conflict-directed); 2 and 4 passes; Q in {8,16,24} for base and D*"
+ },
+ "reference": "gap to the optimum when MILP or CP-SAT proves optimality (ref_type=optimum); otherwise gap to the best known feasible cost (ref_type=best_known) and gap to the best certified bound reported",
+ "metrics": [
+  "gap (%)",
+  "wall time (s) / time to solution",
+  "tasks served, dropped, deadline violations (late or dropped), critical violations",
+  "mean latency (s)",
+  "UAV energy (J)",
+  "edge/link/cellular/local/battery utilisation",
+  "qubits and logical two-qubit gates per layer (2-local QUBO and exact PUBO via Walsh-Hadamard)",
+  "training cost (circuit evaluations, shots)",
+  "gap before and after refinement",
+  "p(block optimum) of LR-QAOA vs uniform"
+ ],
+ "loss_decomposition": {
+  "chain": "F* -> R_sel (joint restricted optimum, lp_pa k=3) -> LNS exact (D) -> LNS argmin2l (D) -> LNS QAOA raw (D) -> LNS QAOA + ref (D); components in percentage points of F*",
+  "selection": "R_sel - F* (alternative selection)",
+  "decomposition": "LNS exact(D) - R_sel",
+  "representation": "LNS argmin2l(D) - LNS exact(D): loss of an ideal optimiser of the 2-local QUBO (second-order inclusion-exclusion of the capacity/energy overflow) w.r.t. the exact constraints; identically 0 on C1 (capacity one) by construction",
+  "algorithm": "LNS QAOA raw(D) - LNS argmin2l(D) (can be negative: samples are post-checked for true feasibility)",
+  "noise": "NOT evaluated: at Q=16 a density-matrix simulation is outside the memory budget (>10 qubits) and C1 showed that 8-qubit blocks are sampling-saturated (no statistical power)",
+  "refinement": "LNS QAOA+ref(D) - LNS QAOA raw(D) (negative = gain of the classical refinement; never credited to QAOA)",
+  "paired": "all runs of one decomposition share the partition RNG; raw/+ref share samples until trajectories diverge"
+ },
+ "hypotheses_and_tests": {
+  "statistics": "unit = instance; bootstrap 95% CI (10 000); paired two-sided Wilcoxon; Holm within family",
+  "primary": [
+   "H1 D* vs base (exact oracle), ext and C1; H1b equal block budget D* x2 vs base x4",
+   "H2 representation: argmin2l vs exact (D*), ext",
+   "H3 algorithm: LR raw vs argmin2l; LR raw vs uniform raw; LR+ref vs uniform+ref; standard raw vs LR raw; warm raw vs LR raw (all D*, ext)",
+   "H4 hybrid vs classical: TA-QAOA (LR+ref, D*) vs SA, vs PA greedy, vs exact-oracle LNS (ext); vs SA (C1)"
+  ],
+  "exploratory": "same key comparisons per level, size and contention (Holm within the exploratory family); Spearman trends of (TA-QAOA - SA) gap vs n, rho and ladder level; sensitivity without the six explored C1 instances",
+  "decision_rules": {
+   "improved_lns_reduces_bottleneck": "H1 Holm p<0.05 with negative mean difference (ext); reported also at equal block budget (H1b) and as a fraction of the base decomposition loss",
+   "qaoa_adds_value": "LR raw < uniform raw AND LR+ref < uniform+ref, both Holm p<0.05; otherwise gains are attributed to sampling + classical refinement",
+   "hybrid_competitive_in_regime": "TA-QAOA gap not significantly worse than SA (Holm) in that regime; MILP/CP-SAT remain the reference"
+  }
+ },
+ "code_sha256": {
+  "gen.py": "f2fd5361cc7f3d184ce8079c3e742b4097b9002b4f17cd1af4e19a65bd36973b",
+  "solvers.py": "d8c537296d5cfa94de051af5c9e537c5b3a2e0c8d4740044e5520118974c28c6",
+  "blocks.py": "420a36e4cd48ca4ca31480a25c20fb73191d0ae522601f93456ec1677d3ef1e5",
+  "hpc_module.py": "6fbdedaff365c36d4dd9841d9b6c36a996d088de5149670157cb31b53c6d6760",
+  "analysis.py": "c6c6246c36c7ef0506f2ba0eebd9eb524234b0e349eff40d6302e72aa7898144",
+  "profiles.py": "4bfdbc973fae1ff48bc70ae45e2556c986c064b40c1b1668da4f50a7de19b16a",
+  "run_local.py": "2f71feea0ef7925841a885f286f471b8d21c26222cb11a76fb3044c63f6cfc67",
+  "calibrate_dev.py": "2bd8f9ae585ad5527022f1f8cc70b7cd6b5a02b08b83c7b06a88e350fdaa2e53",
+  "make_prereg.py": "c574a7570ebbf6b167df5806575a7930c540494ff1be2ed4a6dc9a220991768d",
+  "tests/test_exp03.py": "862ff87f515881701f7dfcf988d4c3288f54cdf3d1ad75dffded769277c63dae",
+  "DEPENDS.txt": "38947cd5f497848646e57a3b1f48c8e971ec9f6afe8032b63dd79c3f6a42f59d"
+ },
+ "imported_sha256": {
+  "representation_study/instances.py": "1448ab95ac9495b07282226d38bf943ca1779426be209a2db57c1d8fcbfd0de5",
+  "representation_study/lns.py": "2b3fb7fd5f69b2915d7bb4134efdce1637d38777f25655c0288514cb63bd55f1",
+  "representation_study/qubo_encodings.py": "37b2c7b43f8ec7fca5ad05e9312663031ebc7f25b0b2e8bafc0998794fd749cb",
+  "representation_study/qaoa_sim.py": "5bbcf106d2f67c4629b53d4e54dc0bdf8388bbcd57a0b671026b731cb4e8c827",
+  "representation_study/candidates.py": "3ff07fbd928a95a37f639bfe391da395c7e8f58d53050b22c50b36a2a33b4fca",
+  "representation_study/run_representation.py": "08cf82e642ed75f1503327b1b52638cdbe4c891ec7af3faee948e2a144710bc0",
+  "representation_study/metrics.py": "ec46ca389a9cfe61ecd382bb3badc008380a342c9120210a146d547acae60a5f",
+  "complexity_study/models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+  "ibm_quantum/article_model/run_article_extended_experiments.py": "6bab742dacfe8c115a4d25124cbca48465c959bd75328b859eb63ed9f4670f3e",
+  "qaoa_core/__init__.py": "a2f6f27f1c82da0de1c91df980e384d549c8e94546eb90924b1519a51e18aaf9",
+  "qaoa_core/problem.py": "de34890b5f9b7d59788b707431a1b4fe4f4236018843b5c5d7de9cb3781219d7",
+  "qaoa_core/sim.py": "bea65964a476260b386793663f48a806b78d7bdc1f96b439016ea9768b47156f",
+  "qaoa_core/backend.py": "6e47141aeb03b74c8ce19b44fd242a3e204594e0f66d3faa2c9c764d23570501",
+  "qaoa_core/train.py": "960d682d4fd3b8de47ef8b562418b8a98dafba5ae0bb51b633be9a481bb92c4f",
+  "classical_benchmark/stats_utils.py": "bdec01b7b7fdb81eac401a4cf443ab448388ec26e7f9e8e483a2e94d310d4f17"
+ },
+ "environment": {
+  "python": "3.12.14",
+  "threads": "OMP/OPENBLAS/MKL/RAYON = 1",
+  "workers": 4,
+  "note": "no IBM Quantum access, no credential files"
+ }
+}

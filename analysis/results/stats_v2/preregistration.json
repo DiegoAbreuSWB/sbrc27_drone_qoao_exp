@@ -1,0 +1,210 @@
+{
+  "created_utc": "2026-12-13T22:53:02.658459+00:00",
+  "script_sha256_at_registration": "c93d9b84235c720fcdcae5fa432434d5f2d2529368248e5e3d57652652568499",
+  "plan_sha256": "12e8972c8c7c8140950fea1a3b829bac7e76ec816925b76dd21c72d94434aba8",
+  "plan": {
+    "version": "stats_v2-1",
+    "task": "T11 statistical re-analysis (TA8_stats_v2); no new experiments",
+    "honesty_note": "This is a re-analysis of data that were already collected and partially analysed (descriptive means were known from the 2026-11-09 analysis and the 2026-12-13 audit). The plan below fixes endpoints, contrasts, families and decision rules before the full inferential run of stats_v2; it is not a blind preregistration of data collection.",
+    "alpha": 0.05,
+    "two_sided": true,
+    "bootstrap_resamples": 10000,
+    "bootstrap_ci": "percentile 95%",
+    "bootstrap_seed": "SHA-256(\"20261213|<test_key>\")[:8] little-endian (no Python hash())",
+    "paired_test": "Wilcoxon signed-rank, exact conditional null (mid-ranks; zero differences dropped), two-sided",
+    "unpaired_test": "Wilcoxon rank-sum / Mann-Whitney, exact conditional null, two-sided",
+    "multiplicity": "Holm step-down inside each declared family; global Holm over all tests reported as sensitivity",
+    "zero_tolerance": 1e-12,
+    "quality_definition": "feasible and cost <= reference + 5% |reference| + 1e-7 (gap 5%); optimal = |cost-reference|<1e-7",
+    "effect_sizes": [
+      "mean paired difference + bootstrap CI",
+      "median difference",
+      "Hodges-Lehmann",
+      "matched-pairs rank-biserial",
+      "Cohen's d_z",
+      "wins/ties/losses"
+    ],
+    "decision_rules": {
+      "advantage": "Holm p < 0.05 AND bootstrap CI excludes 0 (direction given by sign)",
+      "consistent_not_significant": ">= 80% of units in one direction but Holm p >= 0.05",
+      "otherwise": "no significant or consistent difference (replaces the absolute \"never beats p=0\")",
+      "saturation": "units with both arms == 1 are counted (saturated_units); a family with most units saturated cannot support a claim",
+      "power": "min_attainable_holm = family_size * 2^(1-n); families with min_attainable_holm >= 0.05 are descriptive only"
+    },
+    "primary_endpoint": {
+      "name": "HW1-P",
+      "definition": "Round-1 ibm_fez hardware [HW]: per-shot P(within 5%) and per-shot P(optimal), raw (no refinement), aggregated per instance (one circuit per instance x ansatz x depth); contrasts QAOA p=1 and p=2 versus the matched p=0 control of the same ansatz, for offloading (8 qubits, n=10) and channels (6 qubits, n=10).",
+      "why_non_saturated": "per-shot probabilities are far from 1 (unlike the 256-shot blocks used before)",
+      "family_size": 16
+    },
+    "hypotheses": {
+      "H1": "[HIP] standard QAOA p=1,2 raises raw per-shot P(q5)/P(opt) above standard p=0 (uniform) on hardware.",
+      "H2": "[HIP] warm QAOA p=1,2 differs from the warm p=0 product state on hardware (two-sided, no prior direction).",
+      "H3": "[HIP] real contiguous blocks of K=16/32 ordered shots show the same direction as the per-shot metric.",
+      "H4": "[HIP] after the common 1-flip refinement, QAOA and p=0 controls do not differ (two-sided).",
+      "H5": "[HIP] the classical warm p=0 control has higher raw per-shot quality than standard QAOA p=2.",
+      "H6": "[HIP] ideal/noisy channel batteries: QAOA raw > p=0 control; refined QAOA vs p=0 two-sided.",
+      "H7": "[HIP] temporal transfer: frozen angles are non-inferior to always-retrain (margin 1 p.p., raw per-shot q5).",
+      "H8": "[HIP] sparsification: pruning to 90% weight lowers ideal QAOA quality (two-sided test).",
+      "H9": "[HIP] offloading integration: QAOA does not differ from uniform/warm-p0/incumbent controls."
+    },
+    "families": {
+      "HW1-P": [
+        16,
+        "instance",
+        "PRIMARY: {p_q5,p_opt} raw x {off,ch} x {std,warm} x {p1-p0,p2-p0}"
+      ],
+      "HW1-B": [
+        16,
+        "instance",
+        "real ordered-shot blocks {K16,K32} q5 raw x problem x ansatz x {p1-p0,p2-p0}"
+      ],
+      "HW1-Bopt": [
+        16,
+        "instance",
+        "exploratory: blocks {K16,K32} optimal raw, same contrasts"
+      ],
+      "HW1-D": [
+        8,
+        "instance",
+        "depth increment p2-p1, {p_q5,p_opt} raw x problem x ansatz"
+      ],
+      "HW1-R": [
+        16,
+        "instance",
+        "refined per-shot {p_q5,p_opt} x problem x ansatz x {p1-p0,p2-p0}"
+      ],
+      "HW1-RB": [
+        16,
+        "instance",
+        "refined blocks {K16,K32} q5 x problem x ansatz x {p1-p0,p2-p0}"
+      ],
+      "HW1-A": [
+        12,
+        "instance",
+        "warm - standard at same p in {0,1,2}, {p_q5,p_opt} raw x problem"
+      ],
+      "HW1-C": [
+        10,
+        "instance",
+        "controls: std p2 - warm p0 on {q5 raw,opt raw,q5 local} x problem; K16 q5 raw of {std p2,warm p2} - incumbent"
+      ],
+      "HW1-X": [
+        4,
+        "instance (unpaired)",
+        "offloading vs channels: log2 enrichment over exact uniform (std p1, std p2), HW/ideal retention (std p2), log2(warm p2/warm p0)"
+      ],
+      "REP-C": [
+        9,
+        "circuit (coupled_v2 only; correlated within instance)",
+        "suppressed-basic {p_opt,p_q5,p_feas}; R2-R1 per profile {p_opt,p_feas}; basic HW - exact uniform {p_opt,p_feas}"
+      ],
+      "REP-I": [
+        3,
+        "instance (n=3, descriptive)",
+        "suppressed-basic {p_opt,p_q5,p_feas} per instance"
+      ],
+      "CI-cell-p_opt-raw": [
+        54,
+        "trajectory",
+        "ideal channel battery QAOA - p0, per (links,snapshot,ansatz,depth)"
+      ],
+      "CI-cell-p_opt-refined": [
+        54,
+        "trajectory",
+        "same, after common refinement"
+      ],
+      "CI-cell-p_q5-raw": [
+        36,
+        "trajectory",
+        "snapshots 1-2 (frozen transfer), per-shot P(q5)"
+      ],
+      "CI-cell-p_q5-refined": [
+        36,
+        "trajectory",
+        "same, refined"
+      ],
+      "CI-global": [
+        8,
+        "trajectory",
+        "per-trajectory mean over snapshots 1-2 and p=1..3: {p_opt,p_q5} x {raw,refined} x ansatz"
+      ],
+      "CN-profile-p_opt-raw": [
+        10,
+        "instance",
+        "noisy battery per (profile, ansatz), mean over p=1..3"
+      ],
+      "CN-profile-p_opt-refined": [
+        10,
+        "instance",
+        "same refined"
+      ],
+      "CN-profile-p_q5-raw": [
+        10,
+        "instance",
+        "same, P(q5)"
+      ],
+      "CN-profile-p_q5-refined": [
+        10,
+        "instance",
+        "same, P(q5) refined"
+      ],
+      "CN-global-p_opt": [
+        4,
+        "instance",
+        "per-instance mean over profiles and p: {raw,refined} x ansatz"
+      ],
+      "CN-global-p_q5": [
+        4,
+        "instance",
+        "same for P(q5)"
+      ],
+      "TT-p_q5": [
+        20,
+        "trajectory",
+        "temporal: {frozen-P0, always-P0, frozen-always, periodic5-always, drift20pct-always} x ansatz x {raw,refined}"
+      ],
+      "TT-p_opt": [
+        20,
+        "trajectory",
+        "same, per-shot P(optimal)"
+      ],
+      "TT-P256": [
+        20,
+        "trajectory",
+        "same, saturated IID P256 (reference only)"
+      ],
+      "SP-P0": [
+        16,
+        "instance",
+        "sparsified ideal QAOA - p0 control, (ansatz, retention, refinement), n=12 pooled over 8/12/16 links"
+      ],
+      "SP-RET": [
+        12,
+        "instance",
+        "QAOA(retention r) - QAOA(1.0), (ansatz, refinement, r)"
+      ],
+      "SP-CL": [
+        21,
+        "instance",
+        "classical Multistart16 on pruned model, relative original-cost increase vs r=1.0, per (links, r)"
+      ],
+      "INT-improvement_pct": [
+        10,
+        "case",
+        "offloading integration contrasts (QAOA vs uniform/warm-p0/incumbent/exact block)"
+      ],
+      "INT-gap_restricted_pct": [
+        10,
+        "case",
+        "same, gap to restricted oracle"
+      ]
+    },
+    "noninferiority": {
+      "TT frozen-always": "margin -1 p.p. on raw per-shot P(q5): non-inferior if bootstrap CI lower bound > -0.01"
+    },
+    "block_definition": "contiguous non-overlapping blocks of K ordered physical shots (1024 shots -> 64 blocks of 16, 32 of 32); success = >=1 quality shot",
+    "incumbent_control": "offloading: all-zeros (greedy baseline o^0); channels: m.previous (t0 local-search configuration) evaluated at t1",
+    "replication_scope": "only the 9 coupled_v2 circuits (3 SBRC instances x p=1,2,3) of the 21-circuit replication jobs; the 12 independent-pairs circuits (IJNM surrogate) are excluded and never decoded"
+  }
+}

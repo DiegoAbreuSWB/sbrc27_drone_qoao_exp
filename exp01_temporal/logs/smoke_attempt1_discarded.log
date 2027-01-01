@@ -1,0 +1,73 @@
+[2026-12-14T13:07:06.544276+00:00] stage dev: 14 tasks, 0 already complete, 14 to run
+[2026-12-14T13:07:18.096347+00:00] dev 1/14 dev__channels__S1__spread__dev000__71010000 task_wall=9.4s elapsed=0.2min eta=2.5min
+[2026-12-14T13:07:18.152536+00:00] dev 2/14 dev__channels__S3__spread__dev000__71030000 task_wall=9.5s elapsed=0.2min eta=1.2min
+[2026-12-14T13:07:18.166558+00:00] dev 3/14 dev__channels__S0__spread__dev000__71000000 task_wall=9.5s elapsed=0.2min eta=0.7min
+[2026-12-14T13:07:18.232645+00:00] dev 4/14 dev__channels__S2__spread__dev000__71020000 task_wall=9.6s elapsed=0.2min eta=0.5min
+[2026-12-14T13:07:25.438117+00:00] dev 5/14 dev__channels__S4__spread__dev000__71040000 task_wall=7.3s elapsed=0.3min eta=0.6min
+[2026-12-14T13:07:25.524197+00:00] dev 6/14 dev__channels__S5__spread__dev000__71050000 task_wall=7.4s elapsed=0.3min eta=0.4min
+[2026-12-14T13:07:25.538202+00:00] dev 7/14 dev__channels__S6__spread__dev000__71060000 task_wall=7.4s elapsed=0.3min eta=0.3min
+[2026-12-14T13:07:31.020721+00:00] dev 8/14 dev__offloading__S0__off__dev000__81000000 task_wall=12.8s elapsed=0.4min eta=0.3min
+[2026-12-14T13:07:38.003252+00:00] dev 9/14 dev__offloading__S1__off__dev000__81010000 task_wall=12.6s elapsed=0.5min eta=0.3min
+[2026-12-14T13:07:38.039544+00:00] dev 10/14 dev__offloading__S3__off__dev000__81030000 task_wall=12.5s elapsed=0.5min eta=0.2min
+[2026-12-14T13:07:38.062097+00:00] dev 11/14 dev__offloading__S4__off__dev000__81040000 task_wall=7.0s elapsed=0.5min eta=0.1min
+[2026-12-14T13:07:38.108356+00:00] dev 12/14 dev__offloading__S2__off__dev000__81020000 task_wall=12.6s elapsed=0.5min eta=0.1min
+[2026-12-14T13:07:45.255541+00:00] dev 13/14 dev__offloading__S6__off__dev000__81060000 task_wall=7.2s elapsed=0.6min eta=0.0min
+[2026-12-14T13:07:45.323139+00:00] dev 14/14 dev__offloading__S5__off__dev000__81050000 task_wall=7.3s elapsed=0.6min eta=0.0min
+[2026-12-14T13:07:46.851129+00:00] calibration written: {"channels": {"chosen": "frob", "thresholds": {"standard": [1.459400263588743, 1.7215416208413687], "warm": [null, null]}}, "offloading": {"chosen": "structural", "thresholds": {"standard": [0.052631578947368474, null], "warm": [0.41666666666666663, null]}}}
+[2026-12-14T13:07:46.855129+00:00] stage val: 16 tasks, 0 already complete, 16 to run
+[2026-12-14T13:07:58.985524+00:00] val 1/16 val__channels__S0__crossing__dev050__71003050 task_wall=9.8s elapsed=0.2min eta=3.0min
+[2026-12-14T13:07:59.105792+00:00] val 2/16 val__channels__S1__crossing__dev050__71013050 task_wall=9.9s elapsed=0.2min eta=1.4min
+[2026-12-14T13:07:59.157846+00:00] val 3/16 val__channels__S2__crossing__dev050__71023050 task_wall=9.9s elapsed=0.2min eta=0.9min
+[2026-12-14T13:07:59.184376+00:00] val 4/16 val__channels__S3__crossing__dev050__71033050 task_wall=9.9s elapsed=0.2min eta=0.6min
+[2026-12-14T13:08:05.533207+00:00] val 5/16 val__channels__S7__crossing__dev050__71073050 task_wall=6.3s elapsed=0.3min eta=0.7min
+[2026-12-14T13:08:05.747497+00:00] val 6/16 val__channels__S4__crossing__dev050__71043050 task_wall=6.8s elapsed=0.3min eta=0.5min
+[2026-12-14T13:08:05.867877+00:00] val 7/16 val__channels__S5__crossing__dev050__71053050 task_wall=6.8s elapsed=0.3min eta=0.4min
+[2026-12-14T13:08:05.907684+00:00] val 8/16 val__channels__S6__crossing__dev050__71063050 task_wall=6.7s elapsed=0.3min eta=0.3min
+[2026-12-14T13:08:15.025862+00:00] val 9/16 val__offloading__S0__off__dev050__81000050 task_wall=9.5s elapsed=0.5min eta=0.4min
+[2026-12-14T13:08:15.244851+00:00] val 10/16 val__offloading__S1__off__dev050__81010050 task_wall=9.5s elapsed=0.5min eta=0.3min
+[2026-12-14T13:08:15.416016+00:00] val 11/16 val__offloading__S2__off__dev050__81020050 task_wall=9.5s elapsed=0.5min eta=0.2min
+[2026-12-14T13:08:15.433029+00:00] val 12/16 val__offloading__S3__off__dev050__81030050 task_wall=9.5s elapsed=0.5min eta=0.2min
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\diego\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 65, in _work
+    return H.run_task(task, cfg)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\hpc_module.py", line 137, in run_task
+    rows += C.run_policy(wins, a, pol, trainer, ev, lr)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\exp01_core.py", line 288, in run_policy
+    m = evaluator.full(t, ansatz, g, stable_int('sample', trainer.seed, t, ansatz, policy))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\exp01_core.py", line 114, in full
+    raw = evaluate_distribution(p, e, w.valid, w.e_opt, None, budgets=(256,), gap_pct=GAP)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\qaoa_core\metrics.py", line 38, in evaluate_distribution
+    e_max_f = float(energies[valid].max())
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\Drones\.venv_qiskit\Lib\site-packages\numpy\_core\_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation maximum which has no identity
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 163, in <module>
+    main()
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 139, in main
+    run_stage('val', val, cfg, out, workers)
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 79, in run_stage
+    res = f.result()
+          ^^^^^^^^^^
+  File "C:\Users\diego\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: zero-size array to reduction operation maximum which has no identity
+exit 1

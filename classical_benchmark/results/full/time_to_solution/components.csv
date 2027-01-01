@@ -1,0 +1,167 @@
+pipeline,component,seconds,label,source,seconds_max,valid_no_inoperable,note,evaluations,within_2s_window_fraction
+offloading 8-task (hardware size),problem generation + 2-alternative QUBO build,0.004756299997097813,[CLÁSS],complexity_study/models.py::coupled_instance (measured here),,,,,
+offloading 16-task (integration),problem generation + QUBO build,0.02807780000148341,[CLÁSS],complexity_study/models.py::coupled_instance (measured here),,,,,
+offloading 32-task (integration),problem generation + QUBO build,0.07773839999572374,[CLÁSS],complexity_study/models.py::coupled_instance (measured here),,,,,
+offloading block,block QUBO conditioning (restrict),1.85999961104244e-05,[CLÁSS],effectiveness_study/campaign.py::restrict (measured here),,,,,
+channels 8-link window,channel QUBO build (build_model),0.00012360000982880592,[CLÁSS],uav_channel_reconfiguration/model.py::build_model (measured here),,,,,
+channels 8-link window,exact enumeration (256 states),0.0006270000012591481,[CLÁSS],measured here,,,,,
+offloading 8-task (hardware size),ideal statevector simulation p=2,0.0005526000022655353,[SIM-ID],uav_channel_reconfiguration/algorithms.py::state (measured here),,,,,
+hybrid (any 8-qubit circuit),post-processing: decode 1024 shots + refinement + feasibility,0.0008227000071201473,[CLÁSS],"effectiveness_study/results/hardware/round1/counts_000.json (read-only), measured here",,,,,
+offloading 8-qubit standard p=1,"transpilation O3 (safe ibm_fez subtarget, FakeFez props)",0.037386049996712245,[COMP],measured here (qiskit generate_preset_pass_manager),0.04042999999364838,True,8 physical qubits,,
+offloading 8-qubit standard p=2,"transpilation O3 (safe ibm_fez subtarget, FakeFez props)",0.05250920000253245,[COMP],measured here (qiskit generate_preset_pass_manager),0.06140980000782292,True,8 physical qubits,,
+channels 8-link standard p=1,"transpilation O3 (safe ibm_fez subtarget, FakeFez props)",0.187014300005103,[COMP],measured here (qiskit generate_preset_pass_manager),0.27749200000835117,True,8 physical qubits,,
+channels 8-link standard p=2,"transpilation O3 (safe ibm_fez subtarget, FakeFez props)",0.1325954499989166,[COMP],measured here (qiskit generate_preset_pass_manager),0.15120700000261422,True,8 physical qubits,,
+channels 16-link standard p=1,"transpilation O3 (safe ibm_fez subtarget, FakeFez props)",0.302090049997787,[COMP],measured here (qiskit generate_preset_pass_manager),0.3385758999938844,True,16 physical qubits,,
+channels hardware circuit p=1,"training (statevector, exhaustive energies; CIRCULAR)",0.48764795006718453,[SIM-ID],"effectiveness_study/results/hardware/plan.json (training_s, training_evaluations)",1.158257100032642,,,163.0,
+channels hardware circuit p=2,"training (statevector, exhaustive energies; CIRCULAR)",0.5223621000186536,[SIM-ID],"effectiveness_study/results/hardware/plan.json (training_s, training_evaluations)",1.054851600085385,,,163.0,
+offloading hardware circuit p=1,"training (statevector, exhaustive energies; CIRCULAR)",0.3960109500330865,[SIM-ID],"effectiveness_study/results/hardware/plan.json (training_s, training_evaluations)",0.9658725999761371,,,131.5,
+offloading hardware circuit p=2,"training (statevector, exhaustive energies; CIRCULAR)",0.36555099999532054,[SIM-ID],"effectiveness_study/results/hardware/plan.json (training_s, training_evaluations)",0.9553202999522911,,,117.0,
+"offloading integration block (8 bits, p=2)","training (statevector, exhaustive energies; CIRCULAR)",0.5186185500351712,[SIM-ID],effectiveness_study/results/offloading_integration/traces.csv,1.2083530999952927,,,163.0,
+120 hardware circuits (6-8 qubits),transpilation S1_noise_aware (v2 record),0.1663656234741211,[COMP],nisq_analysis/results/transpilation_per_circuit.csv (v2; S1/S2/S6 unaffected by F1),2.442575216293335,,,,
+120 hardware circuits (6-8 qubits),transpilation S2_noise_aware_best8 (v2 record),0.5090658664703369,[COMP],nisq_analysis/results/transpilation_per_circuit.csv (v2; S1/S2/S6 unaffected by F1),1.7267735004425049,,,,
+120 hardware circuits (6-8 qubits),transpilation S6_frac_noise_aware (v2 record),0.06766283512115479,[COMP],nisq_analysis/results/transpilation_per_circuit.csv (v2; S1/S2/S6 unaffected by F1),0.4513211250305176,,,,
+channels 8-link,transpilation R2_noise_aware (v2 record),0.04908755000360543,[COMP],nisq_analysis/results/resource_scaling.csv (v2),0.052286699996329844,,,,
+channels 12-link,transpilation R2_noise_aware (v2 record),0.08606415000394918,[COMP],nisq_analysis/results/resource_scaling.csv (v2),0.11087360000237823,,,,
+channels 16-link,transpilation R2_noise_aware (v2 record),0.16739175000111572,[COMP],nisq_analysis/results/resource_scaling.csv (v2),0.2164723000023514,,,,
+channels 24-link,transpilation R2_noise_aware (v2 record),0.3353011500003049,[COMP],nisq_analysis/results/resource_scaling.csv (v2),0.4291971999919042,,,,
+channels 32-link,transpilation R2_noise_aware (v2 record),0.9894753500047955,[COMP],nisq_analysis/results/resource_scaling.csv (v2),1.341104200007976,,,,
+channels 48-link,transpilation R2_noise_aware (v2 record),1.5516016500041587,[COMP],nisq_analysis/results/resource_scaling.csv (v2),1.5931513000105042,,,,
+channels 64-link,transpilation R2_noise_aware (v2 record),3.371718000002147,[COMP],nisq_analysis/results/resource_scaling.csv (v2),4.886025400002836,,,,
+offloading 16-task complete model,full MILP (HiGHS) solve incl. build,0.06019735000154469,[CLÁSS],classical_benchmark\results\full\offloading\references.csv,0.09149239999533165,,,,
+offloading 32-task complete model,full MILP (HiGHS) solve incl. build,0.08981420000054641,[CLÁSS],classical_benchmark\results\full\offloading\references.csv,0.13028329999360722,,,,
+offloading 16-task complete model,A0 incumbent only (= greedy_arrival),0.0005585999970207922,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.0018409999902360141,,,,
+offloading 16-task complete model,"CP-SAT (OR-Tools, 1 worker)",0.02609274999849731,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.1468901000043843,,,,
+offloading 16-task complete model,Full MILP (HiGHS),0.06019735000154469,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.09149239999533165,,,,
+offloading 16-task complete model,"GRASP (6000 evals, RCL 3)",0.05922380000265548,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.0793338999937987,,,,
+offloading 16-task complete model,Greedy best_greedy,0.0033754999967641197,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.006510500010335818,,,,
+offloading 16-task complete model,Greedy edf,0.00041895000322256237,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.0034681000106502324,,,,
+offloading 16-task complete model,Greedy greedy_cost,0.0006781499978387728,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.001808900007745251,,,,
+offloading 16-task complete model,Greedy priority_aware,0.0006187000035424717,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.003317899987450801,,,,
+offloading 16-task complete model,Multistart LS (6000 evals),0.0714031499956036,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.12339339999016374,,,,
+offloading 16-task complete model,"Restricted oracle (MILP, 2 alternatives)",0.0066250499949092045,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.007835600001271814,,,,
+offloading 16-task complete model,SA 2000x3 from best_greedy,0.4562149999983376,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.6627807000040775,,,,
+offloading 16-task complete model,SA 2000x3 from greedy_arrival,0.4497629500037874,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5487380999984453,,,,
+offloading 16-task complete model,SA 2000x3 from priority_aware,0.4470020000007935,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5295520000072429,,,,
+offloading 16-task complete model,SA 2000x3 from random,0.4573536999960197,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5932950999995228,,,,
+offloading 16-task complete model,SA 6000x1 from best_greedy,0.43402729999797884,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5695400000113295,,,,
+offloading 16-task complete model,SA 6000x1 from greedy_arrival,0.46069235000322806,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5445284000015818,,,,
+offloading 16-task complete model,SA 6000x1 from priority_aware,0.46502255000086734,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.6191268999973545,,,,
+offloading 16-task complete model,SA 6000x1 from random,0.4437561000013375,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.5495166000036988,,,,
+offloading 32-task complete model,A0 incumbent only (= greedy_arrival),0.0015821000051801093,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.003819000005023554,,,,
+offloading 32-task complete model,"CP-SAT (OR-Tools, 1 worker)",0.053740899995318614,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.13134940000600182,,,,
+offloading 32-task complete model,Full MILP (HiGHS),0.08981420000054641,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.13028329999360722,,,,
+offloading 32-task complete model,"GRASP (6000 evals, RCL 3)",0.060542849998455495,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.1545036000024993,,,,
+offloading 32-task complete model,Greedy best_greedy,0.007233950003865175,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.0153442000009818,,,,
+offloading 32-task complete model,Greedy edf,0.0015776500003994443,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.0033758999925339594,,,,
+offloading 32-task complete model,Greedy greedy_cost,0.0017490499958512373,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.004423600010341033,,,,
+offloading 32-task complete model,Greedy priority_aware,0.002040250001300592,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.004440699995029718,,,,
+offloading 32-task complete model,Multistart LS (6000 evals),0.06929425000271294,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.16859670000849292,,,,
+offloading 32-task complete model,"Restricted oracle (MILP, 2 alternatives)",0.008645299996715039,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,0.040409199995337985,,,,
+offloading 32-task complete model,SA 2000x3 from best_greedy,0.7393197000055807,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,2.0064150000107475,,,,
+offloading 32-task complete model,SA 2000x3 from greedy_arrival,0.7486042000018642,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,1.9486292999936268,,,,
+offloading 32-task complete model,SA 2000x3 from priority_aware,0.7345276000050944,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,1.7608784999902127,,,,
+offloading 32-task complete model,SA 2000x3 from random,0.7544315000050119,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,3.2405831000069156,,,,
+offloading 32-task complete model,SA 6000x1 from best_greedy,0.7753375000029337,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,4.325428299998748,,,,
+offloading 32-task complete model,SA 6000x1 from greedy_arrival,0.7441532000011648,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,1.8613387000077637,,,,
+offloading 32-task complete model,SA 6000x1 from priority_aware,0.7337515000035637,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,1.7219119999936083,,,,
+offloading 32-task complete model,SA 6000x1 from random,0.7903778000036255,[CLÁSS],classical_benchmark\results\full\offloading\global_methods.csv,1.7206282999977702,,,,
+channels 8-link window (scale84),CP-SAT (1 worker),0.013212199999543373,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.022900799987837672,,,,1.0
+channels 8-link window (scale84),Exact enumeration,5.784999666502699e-05,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,8.890000754036009e-05,,,,1.0
+channels 8-link window (scale84),GRASP,0.019988200001535006,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.05039059999398887,,,,1.0
+channels 8-link window (scale84),GW-SDP (+previous candidate),0.03317189999506809,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06749429999035783,,,,1.0
+channels 8-link window (scale84),GW-SDP (pure rounding),0.03317189999506809,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06749429999035783,,,,1.0
+channels 8-link window (scale84),GW-SDP + local,0.033574499990209006,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06775629999174271,,,,1.0
+channels 8-link window (scale84),Greedy (sequential),0.00046255000052042305,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0006087999936426058,,,,1.0
+channels 8-link window (scale84),Incremental (previous + local),0.0006775000074412674,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.002415299997664988,,,,1.0
+channels 8-link window (scale84),MILP (HiGHS),0.04550504999497207,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.10562890001165215,,,,1.0
+channels 8-link window (scale84),Multistart16,0.02104715001041768,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.04198600001109298,,,,1.0
+channels 8-link window (scale84),Reuse previous (A0),2.649991074576974e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,4.699992132373154e-06,,,,1.0
+channels 8-link window (scale84),SA from previous,0.09155489999830024,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.13287630000559147,,,,1.0
+channels 8-link window (scale84),SA from random,0.08794940000370843,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.17010730000038166,,,,1.0
+channels 12-link window (scale84),CP-SAT (1 worker),0.03204454999649897,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.05626260000281036,,,,1.0
+channels 12-link window (scale84),Exact enumeration,0.0004406000080052763,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0005829000001540408,,,,1.0
+channels 12-link window (scale84),GRASP,0.03730310000537429,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.08213049999903888,,,,1.0
+channels 12-link window (scale84),GW-SDP (+previous candidate),0.04147789999842644,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06068410001171287,,,,1.0
+channels 12-link window (scale84),GW-SDP (pure rounding),0.04147789999842644,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06068410001171287,,,,1.0
+channels 12-link window (scale84),GW-SDP + local,0.04219544999796199,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.06200320001516957,,,,1.0
+channels 12-link window (scale84),Greedy (sequential),0.0006640999999945052,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0009611999994376674,,,,1.0
+channels 12-link window (scale84),Incremental (previous + local),0.001225750005687587,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.005475799989653751,,,,1.0
+channels 12-link window (scale84),MILP (HiGHS),0.18542000000161352,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.271822599999723,,,,1.0
+channels 12-link window (scale84),Multistart16,0.04009884999686619,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.08911420000367798,,,,1.0
+channels 12-link window (scale84),Reuse previous (A0),4.0000013541430235e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,5.800000508315861e-06,,,,1.0
+channels 12-link window (scale84),SA from previous,0.0912421999964863,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.1578492999979062,,,,1.0
+channels 12-link window (scale84),SA from random,0.09380379999493016,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.15647739999985788,,,,1.0
+channels 16-link window (scale84),CP-SAT (1 worker),0.18145465000270633,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.45261029999528546,,,,1.0
+channels 16-link window (scale84),Exact enumeration,0.01442970000061905,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.01888150000013411,,,,1.0
+channels 16-link window (scale84),GRASP,0.06618629999866243,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.16455040000437293,,,,1.0
+channels 16-link window (scale84),GW-SDP (+previous candidate),0.07083905000035884,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0962747000012314,,,,1.0
+channels 16-link window (scale84),GW-SDP (pure rounding),0.07083905000035884,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0962747000012314,,,,1.0
+channels 16-link window (scale84),GW-SDP + local,0.07164239999838173,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0973913000052562,,,,1.0
+channels 16-link window (scale84),Greedy (sequential),0.0007255000018631108,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.0016442999913124368,,,,1.0
+channels 16-link window (scale84),Incremental (previous + local),0.0035089999946649186,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.004861500012339093,,,,1.0
+channels 16-link window (scale84),MILP (HiGHS),0.4613132000013138,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.9192328000062844,,,,1.0
+channels 16-link window (scale84),Multistart16,0.0713450500043109,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.1628153000056045,,,,1.0
+channels 16-link window (scale84),Reuse previous (A0),6.750000466126949e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,8.499991963617504e-06,,,,1.0
+channels 16-link window (scale84),SA from previous,0.10096219999832101,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.1736869000014849,,,,1.0
+channels 16-link window (scale84),SA from random,0.09354764999443432,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.18993789999512956,,,,1.0
+channels 24-link window (scale84),CP-SAT (1 worker),9.044275899999775,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.006363899999997,,,,0.0
+channels 24-link window (scale84),GRASP,0.14131179999822052,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.24143330000515562,,,,1.0
+channels 24-link window (scale84),GW-SDP (+previous candidate),0.1371722000039881,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.16311479998694267,,,,1.0
+channels 24-link window (scale84),GW-SDP (pure rounding),0.1371722000039881,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.16311479998694267,,,,1.0
+channels 24-link window (scale84),GW-SDP + local,0.13789315000758506,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.16376739999395795,,,,1.0
+channels 24-link window (scale84),Greedy (sequential),0.0010976500052493066,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.00220239999180194,,,,1.0
+channels 24-link window (scale84),Incremental (previous + local),0.006974999996600673,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.01799949999258388,,,,1.0
+channels 24-link window (scale84),MILP (HiGHS),3.283522149999044,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,7.977695199995651,,,,0.08333333333333333
+channels 24-link window (scale84),Multistart16,0.15821800000412622,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.2273706999985734,,,,1.0
+channels 24-link window (scale84),Reuse previous (A0),5.350011633709073e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,8.899995009414852e-06,,,,1.0
+channels 24-link window (scale84),SA from previous,0.08360600000014529,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.1523248000012245,,,,1.0
+channels 24-link window (scale84),SA from random,0.09562285000720294,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.16667760000564158,,,,1.0
+channels 32-link window (scale84),CP-SAT (1 worker),10.0055491000021,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.405841400002828,,,,0.0
+channels 32-link window (scale84),GRASP,1.2870616500003962,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.7100252999953227,,,,1.0
+channels 32-link window (scale84),GW-SDP (+previous candidate),1.6061264000018127,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,2.189629699991201,,,,0.8333333333333334
+channels 32-link window (scale84),GW-SDP (pure rounding),1.6061264000018127,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,2.189629699991201,,,,0.8333333333333334
+channels 32-link window (scale84),GW-SDP + local,1.615542049999931,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,2.195327899986296,,,,0.8333333333333334
+channels 32-link window (scale84),Greedy (sequential),0.004120349993172567,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.008684200001880527,,,,1.0
+channels 32-link window (scale84),Incremental (previous + local),0.10888845000590663,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.1377782999916235,,,,1.0
+channels 32-link window (scale84),MILP (HiGHS),10.037257500000123,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.056365700002061,,,,0.0
+channels 32-link window (scale84),Multistart16,1.3996167500008596,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.8055500999907963,,,,1.0
+channels 32-link window (scale84),Reuse previous (A0),6.949994713068008e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.8099992303177714e-05,,,,1.0
+channels 32-link window (scale84),SA from previous,0.5308580500059179,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.7218472999957157,,,,1.0
+channels 32-link window (scale84),SA from random,0.5066099499890697,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.7952010000008158,,,,1.0
+channels 48-link window (scale84),CP-SAT (1 worker),10.014129499999399,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.04181399999652,,,,0.0
+channels 48-link window (scale84),GRASP,4.744202699999732,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,6.2267539000022225,,,,0.0
+channels 48-link window (scale84),GW-SDP (+previous candidate),8.885952100004943,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.64187910000328,,,,0.0
+channels 48-link window (scale84),GW-SDP (pure rounding),8.885952100004943,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.64187910000328,,,,0.0
+channels 48-link window (scale84),GW-SDP + local,8.89891224999883,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.661047600005986,,,,0.0
+channels 48-link window (scale84),Greedy (sequential),0.00991010000143433,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.014899600006174296,,,,1.0
+channels 48-link window (scale84),Incremental (previous + local),0.2628352500105393,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.35181950000696816,,,,1.0
+channels 48-link window (scale84),MILP (HiGHS),10.082226899998204,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.105371900004684,,,,0.0
+channels 48-link window (scale84),Multistart16,5.0034491999977035,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,6.127162999997381,,,,0.0
+channels 48-link window (scale84),Reuse previous (A0),8.349998097401112e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.0200004908256233e-05,,,,1.0
+channels 48-link window (scale84),SA from previous,0.7195495499981917,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.1736878999945475,,,,1.0
+channels 48-link window (scale84),SA from random,0.7278189999997267,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.0365257999947062,,,,1.0
+channels 64-link window (scale84),CP-SAT (1 worker),10.02155815000151,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.02807010000106,,,,0.0
+channels 64-link window (scale84),GRASP,9.377061900006083,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,13.131430499997805,,,,0.0
+channels 64-link window (scale84),GW-SDP (+previous candidate),28.364371700001357,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,35.12709480000194,,,,0.0
+channels 64-link window (scale84),GW-SDP (pure rounding),28.364371700001357,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,35.12709480000194,,,,0.0
+channels 64-link window (scale84),GW-SDP + local,28.386580099999264,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,35.14960120001342,,,,0.0
+channels 64-link window (scale84),Greedy (sequential),0.013398200004303362,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.016192399998544715,,,,1.0
+channels 64-link window (scale84),Incremental (previous + local),0.6531701999992947,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.8180771000043023,,,,1.0
+channels 64-link window (scale84),MILP (HiGHS),10.20813040000212,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,10.314256300000125,,,,0.0
+channels 64-link window (scale84),Multistart16,9.962775100000727,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,16.71418789999734,,,,0.0
+channels 64-link window (scale84),Reuse previous (A0),8.900002285372466e-06,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,0.00012880000576842576,,,,1.0
+channels 64-link window (scale84),SA from previous,0.8059995000003255,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.0961379999935161,,,,1.0
+channels 64-link window (scale84),SA from random,0.8026629500018316,[CLÁSS],classical_benchmark\results\full\channels\scale84_methods.csv,1.1509473000041908,,,,1.0
+channels 8-link window (temporal),CP-SAT (1 worker),0.011998649999441113,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.021693300004699267,,,,1.0
+channels 8-link window (temporal),Exact enumeration,5.0449991249479353e-05,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.00021680000645574182,,,,1.0
+channels 8-link window (temporal),GRASP,0.01934419999452075,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.06371100000978913,,,,1.0
+channels 8-link window (temporal),GW-SDP (+previous candidate),0.034917849996418227,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.0713023999996949,,,,1.0
+channels 8-link window (temporal),GW-SDP (pure rounding),0.034917849996418227,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.0713023999996949,,,,1.0
+channels 8-link window (temporal),GW-SDP + local,0.03539610000734683,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.07228249999752734,,,,1.0
+channels 8-link window (temporal),Greedy (sequential),0.0004791999963345006,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.0026120999973500147,,,,1.0
+channels 8-link window (temporal),Incremental (previous + local),0.0003902000025846064,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.0023307999945245683,,,,1.0
+channels 8-link window (temporal),MILP (HiGHS),0.054164950000995304,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.1745976999955019,,,,1.0
+channels 8-link window (temporal),Multistart16,0.017735150002408773,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.052691700009745546,,,,1.0
+channels 8-link window (temporal),Reuse previous (A0),1.8999999156221747e-06,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,1.1500000255182385e-05,,,,1.0
+channels 8-link window (temporal),SA from previous,0.08468304999405518,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.18468740000389516,,,,1.0
+channels 8-link window (temporal),SA from random,0.08521515000029467,[CLÁSS],classical_benchmark\results\full\channels\temporal_methods.csv,0.19153370001004077,,,,1.0

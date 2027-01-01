@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "offloading_8_9600802_standard_p0",
+    "plan_index": 12,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_warm_p0",
+    "plan_index": 105,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_warm_p1",
+    "plan_index": 94,
+    "compiled_depth": 202,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 98,
+      "cz": 78,
+      "x": 9,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_standard_p0",
+    "plan_index": 66,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_warm_p0",
+    "plan_index": 69,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_standard_p1",
+    "plan_index": 73,
+    "compiled_depth": 193,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 80,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_standard_p1",
+    "plan_index": 109,
+    "compiled_depth": 195,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 80,
+      "cz": 78,
+      "x": 8,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_warm_p0",
+    "plan_index": 21,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_warm_p2",
+    "plan_index": 23,
+    "compiled_depth": 195,
+    "two_qubit_gates": 93,
+    "operations": {
+      "sx": 212,
+      "rz": 147,
+      "cz": 93,
+      "x": 18,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_warm_p2",
+    "plan_index": 71,
+    "compiled_depth": 273,
+    "two_qubit_gates": 138,
+    "operations": {
+      "sx": 295,
+      "rz": 166,
+      "cz": 138,
+      "x": 10,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_standard_p0",
+    "plan_index": 30,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_warm_p0",
+    "plan_index": 33,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_standard_p2",
+    "plan_index": 26,
+    "compiled_depth": 132,
+    "two_qubit_gates": 72,
+    "operations": {
+      "sx": 164,
+      "rz": 97,
+      "cz": 72,
+      "x": 11,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_warm_p1",
+    "plan_index": 58,
+    "compiled_depth": 39,
+    "two_qubit_gates": 13,
+    "operations": {
+      "sx": 43,
+      "rz": 41,
+      "cz": 13,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_warm_p0",
+    "plan_index": 87,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_warm_p1",
+    "plan_index": 10,
+    "compiled_depth": 78,
+    "two_qubit_gates": 40,
+    "operations": {
+      "sx": 101,
+      "rz": 80,
+      "cz": 40,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_standard_p0",
+    "plan_index": 36,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_warm_p1",
+    "plan_index": 100,
+    "compiled_depth": 203,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 99,
+      "cz": 78,
+      "x": 9,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_standard_p1",
+    "plan_index": 49,
+    "compiled_depth": 22,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 40,
+      "sx": 37,
+      "cz": 10,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_standard_p0",
+    "plan_index": 54,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_standard_p2",
+    "plan_index": 50,
+    "compiled_depth": 25,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 46,
+      "sx": 44,
+      "cz": 10,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600802_warm_p2",
+    "plan_index": 17,
+    "compiled_depth": 111,
+    "two_qubit_gates": 51,
+    "operations": {
+      "sx": 131,
+      "rz": 112,
+      "cz": 51,
+      "x": 10,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_warm_p0",
+    "plan_index": 63,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_warm_p0",
+    "plan_index": 27,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_warm_p1",
+    "plan_index": 4,
+    "compiled_depth": 24,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 43,
+      "sx": 39,
+      "cz": 10,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_warm_p2",
+    "plan_index": 89,
+    "compiled_depth": 313,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 177,
+      "cz": 146,
+      "x": 16,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_standard_p2",
+    "plan_index": 80,
+    "compiled_depth": 320,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 180,
+      "cz": 146,
+      "x": 13,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_standard_p1",
+    "plan_index": 7,
+    "compiled_depth": 73,
+    "two_qubit_gates": 40,
+    "operations": {
+      "sx": 95,
+      "rz": 64,
+      "cz": 40,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_warm_p2",
+    "plan_index": 53,
+    "compiled_depth": 25,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 46,
+      "sx": 44,
+      "cz": 10,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_warm_p2",
+    "plan_index": 95,
+    "compiled_depth": 318,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 183,
+      "cz": 146,
+      "x": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_standard_p2",
+    "plan_index": 86,
+    "compiled_depth": 320,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 183,
+      "cz": 146,
+      "x": 11,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600802_standard_p1",
+    "plan_index": 13,
+    "compiled_depth": 65,
+    "two_qubit_gates": 31,
+    "operations": {
+      "sx": 77,
+      "rz": 58,
+      "cz": 31,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_warm_p2",
+    "plan_index": 77,
+    "compiled_depth": 322,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 187,
+      "cz": 146,
+      "x": 16,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_standard_p0",
+    "plan_index": 96,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_standard_p1",
+    "plan_index": 67,
+    "compiled_depth": 207,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 94,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_standard_p2",
+    "plan_index": 116,
+    "compiled_depth": 320,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 176,
+      "cz": 146,
+      "x": 15,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_warm_p1",
+    "plan_index": 34,
+    "compiled_depth": 100,
+    "two_qubit_gates": 41,
+    "operations": {
+      "sx": 101,
+      "rz": 68,
+      "cz": 41,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_standard_p0",
+    "plan_index": 42,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_warm_p0",
+    "plan_index": 75,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_standard_p1",
+    "plan_index": 31,
+    "compiled_depth": 94,
+    "two_qubit_gates": 41,
+    "operations": {
+      "sx": 99,
+      "rz": 56,
+      "cz": 41,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_warm_p2",
+    "plan_index": 35,
+    "compiled_depth": 170,
+    "two_qubit_gates": 67,
+    "operations": {
+      "sx": 159,
+      "rz": 110,
+      "cz": 67,
+      "x": 13,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_standard_p0",
+    "plan_index": 90,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_warm_p0",
+    "plan_index": 117,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_standard_p2",
+    "plan_index": 8,
+    "compiled_depth": 144,
+    "two_qubit_gates": 68,
+    "operations": {
+      "sx": 159,
+      "rz": 110,
+      "cz": 68,
+      "x": 13,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_standard_p2",
+    "plan_index": 104,
+    "compiled_depth": 319,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 182,
+      "cz": 146,
+      "x": 13,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_standard_p2",
+    "plan_index": 56,
+    "compiled_depth": 37,
+    "two_qubit_gates": 13,
+    "operations": {
+      "sx": 44,
+      "rz": 38,
+      "cz": 13,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_warm_p2",
+    "plan_index": 5,
+    "compiled_depth": 40,
+    "two_qubit_gates": 14,
+    "operations": {
+      "rz": 56,
+      "sx": 52,
+      "cz": 14,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_warm_p1",
+    "plan_index": 40,
+    "compiled_depth": 43,
+    "two_qubit_gates": 18,
+    "operations": {
+      "sx": 54,
+      "rz": 45,
+      "cz": 18,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_standard_p2",
+    "plan_index": 98,
+    "compiled_depth": 321,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 181,
+      "cz": 146,
+      "x": 13,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_warm_p2",
+    "plan_index": 59,
+    "compiled_depth": 38,
+    "two_qubit_gates": 13,
+    "operations": {
+      "sx": 43,
+      "rz": 40,
+      "cz": 13,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_warm_p2",
+    "plan_index": 119,
+    "compiled_depth": 321,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 178,
+      "cz": 146,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_standard_p0",
+    "plan_index": 60,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_warm_p0",
+    "plan_index": 81,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_standard_p1",
+    "plan_index": 1,
+    "compiled_depth": 22,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 39,
+      "sx": 36,
+      "cz": 10,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_warm_p2",
+    "plan_index": 47,
+    "compiled_depth": 82,
+    "two_qubit_gates": 30,
+    "operations": {
+      "sx": 84,
+      "rz": 73,
+      "cz": 30,
+      "measure": 8,
+      "x": 7,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_standard_p2",
+    "plan_index": 2,
+    "compiled_depth": 40,
+    "two_qubit_gates": 14,
+    "operations": {
+      "rz": 55,
+      "sx": 49,
+      "cz": 14,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_warm_p0",
+    "plan_index": 9,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600802_warm_p1",
+    "plan_index": 16,
+    "compiled_depth": 67,
+    "two_qubit_gates": 31,
+    "operations": {
+      "sx": 81,
+      "rz": 69,
+      "cz": 31,
+      "measure": 8,
+      "x": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_warm_p0",
+    "plan_index": 99,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_standard_p1",
+    "plan_index": 115,
+    "compiled_depth": 208,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 93,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_standard_p1",
+    "plan_index": 25,
+    "compiled_depth": 68,
+    "two_qubit_gates": 40,
+    "operations": {
+      "sx": 100,
+      "rz": 61,
+      "cz": 40,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_warm_p1",
+    "plan_index": 106,
+    "compiled_depth": 203,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 98,
+      "cz": 78,
+      "x": 9,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_standard_p1",
+    "plan_index": 43,
+    "compiled_depth": 42,
+    "two_qubit_gates": 18,
+    "operations": {
+      "sx": 54,
+      "rz": 49,
+      "cz": 18,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_standard_p0",
+    "plan_index": 18,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_standard_p0",
+    "plan_index": 0,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_warm_p2",
+    "plan_index": 29,
+    "compiled_depth": 135,
+    "two_qubit_gates": 72,
+    "operations": {
+      "sx": 165,
+      "rz": 108,
+      "cz": 72,
+      "x": 10,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_warm_p1",
+    "plan_index": 22,
+    "compiled_depth": 126,
+    "two_qubit_gates": 47,
+    "operations": {
+      "sx": 116,
+      "rz": 84,
+      "cz": 47,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_standard_p0",
+    "plan_index": 108,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_standard_p2",
+    "plan_index": 92,
+    "compiled_depth": 320,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 181,
+      "cz": 146,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_standard_p2",
+    "plan_index": 20,
+    "compiled_depth": 193,
+    "two_qubit_gates": 93,
+    "operations": {
+      "sx": 207,
+      "rz": 139,
+      "cz": 93,
+      "x": 13,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_warm_p1",
+    "plan_index": 46,
+    "compiled_depth": 43,
+    "two_qubit_gates": 18,
+    "operations": {
+      "sx": 55,
+      "rz": 51,
+      "cz": 18,
+      "measure": 8,
+      "x": 4,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_warm_p1",
+    "plan_index": 118,
+    "compiled_depth": 193,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 89,
+      "cz": 78,
+      "x": 8,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_warm_p0",
+    "plan_index": 57,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_standard_p2",
+    "plan_index": 44,
+    "compiled_depth": 81,
+    "two_qubit_gates": 30,
+    "operations": {
+      "sx": 81,
+      "rz": 66,
+      "cz": 30,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_warm_p2",
+    "plan_index": 41,
+    "compiled_depth": 75,
+    "two_qubit_gates": 22,
+    "operations": {
+      "sx": 67,
+      "rz": 63,
+      "cz": 22,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_standard_p2",
+    "plan_index": 38,
+    "compiled_depth": 75,
+    "two_qubit_gates": 22,
+    "operations": {
+      "sx": 67,
+      "rz": 63,
+      "cz": 22,
+      "measure": 8,
+      "x": 4,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_standard_p0",
+    "plan_index": 102,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_warm_p1",
+    "plan_index": 64,
+    "compiled_depth": 196,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 88,
+      "cz": 78,
+      "x": 8,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_standard_p2",
+    "plan_index": 62,
+    "compiled_depth": 318,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 180,
+      "cz": 146,
+      "x": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_standard_p0",
+    "plan_index": 6,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600800_warm_p0",
+    "plan_index": 3,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_warm_p1",
+    "plan_index": 76,
+    "compiled_depth": 201,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 97,
+      "cz": 78,
+      "x": 8,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_standard_p1",
+    "plan_index": 85,
+    "compiled_depth": 208,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 95,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_warm_p0",
+    "plan_index": 111,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_warm_p2",
+    "plan_index": 65,
+    "compiled_depth": 272,
+    "two_qubit_gates": 138,
+    "operations": {
+      "sx": 293,
+      "rz": 163,
+      "cz": 138,
+      "x": 8,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_warm_p1",
+    "plan_index": 82,
+    "compiled_depth": 203,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 100,
+      "cz": 78,
+      "x": 7,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_standard_p0",
+    "plan_index": 78,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_warm_p2",
+    "plan_index": 83,
+    "compiled_depth": 323,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 187,
+      "cz": 146,
+      "x": 17,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_standard_p2",
+    "plan_index": 110,
+    "compiled_depth": 312,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 169,
+      "cz": 146,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_standard_p1",
+    "plan_index": 103,
+    "compiled_depth": 209,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 95,
+      "cz": 78,
+      "x": 7,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_warm_p1",
+    "plan_index": 88,
+    "compiled_depth": 194,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 88,
+      "cz": 78,
+      "x": 11,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_warm_p2",
+    "plan_index": 101,
+    "compiled_depth": 322,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 313,
+      "rz": 189,
+      "cz": 146,
+      "x": 16,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_warm_p0",
+    "plan_index": 93,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 12,
+      "rz": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600802_standard_p2",
+    "plan_index": 14,
+    "compiled_depth": 100,
+    "two_qubit_gates": 51,
+    "operations": {
+      "sx": 125,
+      "rz": 93,
+      "cz": 51,
+      "x": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_warm_p1",
+    "plan_index": 52,
+    "compiled_depth": 25,
+    "two_qubit_gates": 10,
+    "operations": {
+      "rz": 41,
+      "sx": 39,
+      "cz": 10,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_standard_p0",
+    "plan_index": 24,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600603_standard_p1",
+    "plan_index": 79,
+    "compiled_depth": 208,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 95,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600804_warm_p1",
+    "plan_index": 28,
+    "compiled_depth": 72,
+    "two_qubit_gates": 40,
+    "operations": {
+      "sx": 100,
+      "rz": 77,
+      "cz": 40,
+      "measure": 8,
+      "x": 5,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_standard_p2",
+    "plan_index": 68,
+    "compiled_depth": 319,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 178,
+      "cz": 146,
+      "x": 12,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_warm_p0",
+    "plan_index": 39,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_warm_p1",
+    "plan_index": 112,
+    "compiled_depth": 193,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 88,
+      "cz": 78,
+      "x": 9,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600600_standard_p1",
+    "plan_index": 61,
+    "compiled_depth": 207,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 94,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_standard_p0",
+    "plan_index": 48,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 16,
+      "sx": 8,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600803_standard_p1",
+    "plan_index": 19,
+    "compiled_depth": 121,
+    "two_qubit_gates": 47,
+    "operations": {
+      "sx": 114,
+      "rz": 78,
+      "cz": 47,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600807_warm_p0",
+    "plan_index": 45,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_standard_p2",
+    "plan_index": 74,
+    "compiled_depth": 313,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 310,
+      "rz": 169,
+      "cz": 146,
+      "x": 14,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600601_warm_p1",
+    "plan_index": 70,
+    "compiled_depth": 193,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 170,
+      "rz": 89,
+      "cz": 78,
+      "x": 9,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600809_standard_p1",
+    "plan_index": 55,
+    "compiled_depth": 39,
+    "two_qubit_gates": 13,
+    "operations": {
+      "sx": 42,
+      "rz": 38,
+      "cz": 13,
+      "measure": 8,
+      "x": 2,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600806_standard_p1",
+    "plan_index": 37,
+    "compiled_depth": 38,
+    "two_qubit_gates": 18,
+    "operations": {
+      "sx": 51,
+      "rz": 40,
+      "cz": 18,
+      "measure": 8,
+      "x": 3,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600808_warm_p0",
+    "plan_index": 51,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600805_standard_p2",
+    "plan_index": 32,
+    "compiled_depth": 168,
+    "two_qubit_gates": 67,
+    "operations": {
+      "sx": 154,
+      "rz": 98,
+      "cz": 67,
+      "measure": 8,
+      "x": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600604_standard_p0",
+    "plan_index": 84,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601603_warm_p2",
+    "plan_index": 113,
+    "compiled_depth": 311,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 176,
+      "cz": 146,
+      "x": 13,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601602_warm_p2",
+    "plan_index": 107,
+    "compiled_depth": 320,
+    "two_qubit_gates": 146,
+    "operations": {
+      "sx": 311,
+      "rz": 187,
+      "cz": 146,
+      "x": 15,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601600_standard_p1",
+    "plan_index": 91,
+    "compiled_depth": 208,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 95,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600802_warm_p0",
+    "plan_index": 15,
+    "compiled_depth": 5,
+    "two_qubit_gates": 0,
+    "operations": {
+      "sx": 16,
+      "rz": 16,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601601_standard_p1",
+    "plan_index": 97,
+    "compiled_depth": 194,
+    "two_qubit_gates": 78,
+    "operations": {
+      "sx": 171,
+      "rz": 79,
+      "cz": 78,
+      "x": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "offloading_8_9600801_warm_p2",
+    "plan_index": 11,
+    "compiled_depth": 147,
+    "two_qubit_gates": 68,
+    "operations": {
+      "sx": 165,
+      "rz": 124,
+      "cz": 68,
+      "x": 12,
+      "measure": 8,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_clustered_6_9601604_standard_p0",
+    "plan_index": 114,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  },
+  {
+    "id": "channels_spread_6_9600602_standard_p0",
+    "plan_index": 72,
+    "compiled_depth": 4,
+    "two_qubit_gates": 0,
+    "operations": {
+      "rz": 12,
+      "sx": 6,
+      "measure": 6,
+      "barrier": 1
+    }
+  }
+]

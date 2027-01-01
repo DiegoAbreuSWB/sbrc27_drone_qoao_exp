@@ -1,0 +1,89 @@
+{
+ "submission_snapshot_last_update": "2026-11-08 18:15:03-03:00",
+ "execution_calibration_last_update": "2026-11-09T07:19:13-03:00",
+ "inoperable": {
+  "submission": {
+   "qubits": [
+    72,
+    148
+   ],
+   "cz": [
+    [
+     32,
+     33
+    ]
+   ],
+   "rzz": [
+    [
+     32,
+     33
+    ],
+    [
+     72,
+     73
+    ],
+    [
+     95,
+     99
+    ],
+    [
+     99,
+     115
+    ]
+   ]
+  },
+  "execution": {
+   "qubits": [
+    72,
+    148,
+    149
+   ],
+   "cz": [
+    [
+     32,
+     33
+    ]
+   ],
+   "rzz": [
+    [
+     32,
+     33
+    ],
+    [
+     72,
+     73
+    ],
+    [
+     95,
+     99
+    ],
+    [
+     99,
+     115
+    ]
+   ]
+  }
+ },
+ "prefix_q0_q7": {
+  "submission": {
+   "mean_readout": 0.01458740234375,
+   "device_median_readout": 0.011962890625,
+   "mean_cz_prefix": 0.003585859898423186,
+   "device_median_cz": 0.00246426303707023
+  },
+  "execution": {
+   "mean_readout": 0.01434326171875,
+   "device_median_readout": 0.0107421875,
+   "mean_cz_prefix": 0.003599653816804505,
+   "device_median_cz": 0.002432997260767511
+  }
+ },
+ "executed_circuits_log_esp": {
+  "n": 120,
+  "mean_submission": -0.28870993107588666,
+  "mean_execution": -0.29965288270580487,
+  "mean_diff_exec_minus_sub": -0.010942951629918185,
+  "frac_worse_at_execution": 0.6833333333333333,
+  "uses_inoperable_at_execution": 0
+ }
+}

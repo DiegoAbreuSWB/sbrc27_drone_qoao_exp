@@ -1,0 +1,2981 @@
+[
+  {
+    "id": "coupled_8_4000801",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000801,
+    "qubits": 8,
+    "depth": 2,
+    "repetition": 0,
+    "gammas": [
+      1.86344816345235,
+      4.251439329745052
+    ],
+    "betas": [
+      2.61502115577989,
+      -0.2904056522368393
+    ],
+    "linear": [
+      891.0,
+      449.0,
+      61.0,
+      305.0,
+      896.0,
+      442.0,
+      156.0,
+      61.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        442.0
+      ],
+      [
+        0,
+        4,
+        -1326.0
+      ],
+      [
+        1,
+        4,
+        -442.0
+      ],
+      [
+        2,
+        3,
+        -442.0
+      ],
+      [
+        4,
+        5,
+        442.0
+      ],
+      [
+        4,
+        7,
+        -442.0
+      ],
+      [
+        5,
+        7,
+        -442.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000801",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000801,
+      "constant": 261.0,
+      "linear": [
+        891.0,
+        449.0,
+        61.0,
+        305.0,
+        896.0,
+        442.0,
+        156.0,
+        61.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          442.0
+        ],
+        [
+          0,
+          4,
+          -1326.0
+        ],
+        [
+          1,
+          4,
+          -442.0
+        ],
+        [
+          2,
+          3,
+          -442.0
+        ],
+        [
+          4,
+          5,
+          442.0
+        ],
+        [
+          4,
+          7,
+          -442.0
+        ],
+        [
+          5,
+          7,
+          -442.0
+        ]
+      ],
+      "penalty": 442.0,
+      "options": [
+        [
+          [
+            "edge_1",
+            3
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_0",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            2
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            4
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            2
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        5,
+        2,
+        1
+      ],
+      "largest_component": 5,
+      "interaction_edges": 7,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 185.0,
+        "runtime_s": 0.003212600015103817,
+        "build_s": 0.0005112000508233905,
+        "solve_s": 0.0027013999642804265,
+        "bound": 185.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 9,
+        "nonzeros": 32
+      }
+    },
+    "local_training_s": 3.437612699926831,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 491.49542427738186,
+      "p_optimal": 0.037978878641566474,
+      "normalized_gap": 0.11100884617072868,
+      "compact_feasible_probability": 0.7761591225693922,
+      "full_schedule_feasible_probability": 0.7761591225693922,
+      "conditional_feasible_cost": 346.7923658869366,
+      "optimum_compact_cost": 185.0
+    },
+    "uniform": {
+      "expected_compact_cost": 1339.0,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.417964505613908,
+      "compact_feasible_probability": 0.09375,
+      "full_schedule_feasible_probability": 0.09375,
+      "conditional_feasible_cost": 384.5,
+      "optimum_compact_cost": 185.0
+    }
+  },
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 1,
+    "gammas": [
+      2.9845084864876097
+    ],
+    "betas": [
+      1.286838340494395
+    ],
+    "optimizer_evaluations": 828,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 11.017870744285531,
+      "p_optimal": 0.3413856129070942,
+      "normalized_gap": 0.31889237896894357,
+      "compact_feasible_probability": 0.8313169790914654,
+      "full_schedule_feasible_probability": 0.8313169790914654,
+      "expected_full_penalized_cost": 233.58855484671693,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000802",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000802,
+    "qubits": 8,
+    "depth": 2,
+    "repetition": 0,
+    "gammas": [
+      -1.32374497263217,
+      0.702422097447245
+    ],
+    "betas": [
+      0.9354483814305613,
+      -0.4752920077352041
+    ],
+    "linear": [
+      149.0,
+      37.0,
+      1684.5,
+      2082.5,
+      3472.0,
+      61.0,
+      15.0,
+      32.0
+    ],
+    "quadratic": [
+      [
+        2,
+        5,
+        -1733.5
+      ],
+      [
+        3,
+        4,
+        -3467.0
+      ],
+      [
+        4,
+        6,
+        -3467.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000802",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000802,
+      "constant": 1746.5,
+      "linear": [
+        149.0,
+        37.0,
+        1684.5,
+        2082.5,
+        3472.0,
+        61.0,
+        15.0,
+        32.0
+      ],
+      "quadratic": [
+        [
+          2,
+          5,
+          -1733.5
+        ],
+        [
+          3,
+          4,
+          -3467.0
+        ],
+        [
+          4,
+          6,
+          -3467.0
+        ]
+      ],
+      "penalty": 1733.5,
+      "options": [
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "cloud",
+            1
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            4
+          ],
+          [
+            "cloud",
+            2
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "largest_component": 3,
+      "interaction_edges": 3,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 382.0,
+        "runtime_s": 0.00333360000513494,
+        "build_s": 0.000498899957165122,
+        "solve_s": 0.002834700047969818,
+        "bound": 382.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 14,
+        "nonzeros": 35
+      }
+    },
+    "local_training_s": 2.6414146000752226,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 1499.374777036926,
+      "p_optimal": 0.017809302323814957,
+      "normalized_gap": 0.16580720834499568,
+      "compact_feasible_probability": 0.9245822816167711,
+      "full_schedule_feasible_probability": 0.9245822816167711,
+      "conditional_feasible_cost": 1305.2286052976008,
+      "optimum_compact_cost": 382.0
+    },
+    "uniform": {
+      "expected_compact_cost": 3346.125,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4398464163822526,
+      "compact_feasible_probability": 0.375,
+      "full_schedule_feasible_probability": 0.375,
+      "conditional_feasible_cost": 1547.4583333333333,
+      "optimum_compact_cost": 382.0
+    }
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 1,
+    "gammas": [
+      5.708753916932325
+    ],
+    "betas": [
+      0.4586974336934832
+    ],
+    "optimizer_evaluations": 651,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 32.647603900529155,
+      "p_optimal": 0.0025738940345315943,
+      "normalized_gap": 0.32441633262154074,
+      "compact_feasible_probability": 0.8495088047827356,
+      "full_schedule_feasible_probability": 0.8495088047827356,
+      "expected_full_penalized_cost": 638.6504997945299,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 2,
+    "gammas": [
+      3.6784244732371416,
+      3.192159152934441
+    ],
+    "betas": [
+      2.4083280442293775,
+      2.2906174993049064
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -451.8136594151779,
+      "p_optimal": 0.5681522217731612,
+      "normalized_gap": 0.044030998622260197,
+      "compact_feasible_probability": 0.9916063361047396,
+      "full_schedule_feasible_probability": 0.9918386459939396,
+      "expected_full_penalized_cost": 203.6958980725388,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000800",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000800,
+    "qubits": 8,
+    "depth": 1,
+    "repetition": 0,
+    "gammas": [
+      1.070003315433917
+    ],
+    "betas": [
+      -0.508980372248247
+    ],
+    "linear": [
+      409.0,
+      768.0,
+      792.0,
+      390.0,
+      132.0,
+      436.0,
+      914.0,
+      814.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        390.0
+      ],
+      [
+        0,
+        3,
+        -780.0
+      ],
+      [
+        0,
+        5,
+        390.0
+      ],
+      [
+        1,
+        3,
+        -390.0
+      ],
+      [
+        1,
+        5,
+        780.0
+      ],
+      [
+        2,
+        4,
+        -780.0
+      ],
+      [
+        2,
+        6,
+        780.0
+      ],
+      [
+        2,
+        7,
+        -780.0
+      ],
+      [
+        3,
+        5,
+        -390.0
+      ],
+      [
+        4,
+        6,
+        -780.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000800",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000800,
+      "constant": 258.0,
+      "linear": [
+        409.0,
+        768.0,
+        792.0,
+        390.0,
+        132.0,
+        436.0,
+        914.0,
+        814.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          390.0
+        ],
+        [
+          0,
+          3,
+          -780.0
+        ],
+        [
+          0,
+          5,
+          390.0
+        ],
+        [
+          1,
+          3,
+          -390.0
+        ],
+        [
+          1,
+          5,
+          780.0
+        ],
+        [
+          2,
+          4,
+          -780.0
+        ],
+        [
+          2,
+          6,
+          780.0
+        ],
+        [
+          2,
+          7,
+          -780.0
+        ],
+        [
+          3,
+          5,
+          -390.0
+        ],
+        [
+          4,
+          6,
+          -780.0
+        ]
+      ],
+      "penalty": 390.0,
+      "options": [
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            2
+          ],
+          [
+            "edge_0",
+            3
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_1",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        4,
+        4
+      ],
+      "largest_component": 4,
+      "interaction_edges": 10,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 258.0,
+        "runtime_s": 0.027659399900585413,
+        "build_s": 0.0025200999807566404,
+        "solve_s": 0.025139299919828773,
+        "bound": 258.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 13,
+        "nonzeros": 42
+      }
+    },
+    "local_training_s": 1.2745817999821156,
+    "optimizer_evaluations": 151,
+    "ideal": {
+      "expected_compact_cost": 909.7573812291203,
+      "p_optimal": 0.037100901381718204,
+      "normalized_gap": 0.11448399459496228,
+      "compact_feasible_probability": 0.351137195969854,
+      "full_schedule_feasible_probability": 0.351137195969854,
+      "conditional_feasible_cost": 403.87639127199867,
+      "optimum_compact_cost": 258.0
+    },
+    "uniform": {
+      "expected_compact_cost": 2195.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.34033023010714913,
+      "compact_feasible_probability": 0.0390625,
+      "full_schedule_feasible_probability": 0.0390625,
+      "conditional_feasible_cost": 411.5,
+      "optimum_compact_cost": 258.0
+    }
+  },
+  {
+    "id": "coupled_8_4000800",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000800,
+    "qubits": 8,
+    "depth": 2,
+    "repetition": 0,
+    "gammas": [
+      0.6958331940643587,
+      1.516437376664915
+    ],
+    "betas": [
+      -0.5852118453422142,
+      -0.33746644781636437
+    ],
+    "linear": [
+      409.0,
+      768.0,
+      792.0,
+      390.0,
+      132.0,
+      436.0,
+      914.0,
+      814.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        390.0
+      ],
+      [
+        0,
+        3,
+        -780.0
+      ],
+      [
+        0,
+        5,
+        390.0
+      ],
+      [
+        1,
+        3,
+        -390.0
+      ],
+      [
+        1,
+        5,
+        780.0
+      ],
+      [
+        2,
+        4,
+        -780.0
+      ],
+      [
+        2,
+        6,
+        780.0
+      ],
+      [
+        2,
+        7,
+        -780.0
+      ],
+      [
+        3,
+        5,
+        -390.0
+      ],
+      [
+        4,
+        6,
+        -780.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000800",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000800,
+      "constant": 258.0,
+      "linear": [
+        409.0,
+        768.0,
+        792.0,
+        390.0,
+        132.0,
+        436.0,
+        914.0,
+        814.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          390.0
+        ],
+        [
+          0,
+          3,
+          -780.0
+        ],
+        [
+          0,
+          5,
+          390.0
+        ],
+        [
+          1,
+          3,
+          -390.0
+        ],
+        [
+          1,
+          5,
+          780.0
+        ],
+        [
+          2,
+          4,
+          -780.0
+        ],
+        [
+          2,
+          6,
+          780.0
+        ],
+        [
+          2,
+          7,
+          -780.0
+        ],
+        [
+          3,
+          5,
+          -390.0
+        ],
+        [
+          4,
+          6,
+          -780.0
+        ]
+      ],
+      "penalty": 390.0,
+      "options": [
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            2
+          ],
+          [
+            "edge_0",
+            3
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_1",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        4,
+        4
+      ],
+      "largest_component": 4,
+      "interaction_edges": 10,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 258.0,
+        "runtime_s": 0.027659399900585413,
+        "build_s": 0.0025200999807566404,
+        "solve_s": 0.025139299919828773,
+        "bound": 258.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 13,
+        "nonzeros": 42
+      }
+    },
+    "local_training_s": 3.9510596999898553,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 634.3538489566613,
+      "p_optimal": 0.04519217493195364,
+      "normalized_gap": 0.06610817652497124,
+      "compact_feasible_probability": 0.5286390452780134,
+      "full_schedule_feasible_probability": 0.5286390452780134,
+      "conditional_feasible_cost": 394.63604936812067,
+      "optimum_compact_cost": 258.0
+    },
+    "uniform": {
+      "expected_compact_cost": 2195.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.34033023010714913,
+      "compact_feasible_probability": 0.0390625,
+      "full_schedule_feasible_probability": 0.0390625,
+      "conditional_feasible_cost": 411.5,
+      "optimum_compact_cost": 258.0
+    }
+  },
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 3,
+    "gammas": [
+      5.2216752506030915,
+      2.4481582502632175,
+      5.158123395407767
+    ],
+    "betas": [
+      0.3985776146659802,
+      -0.5432717549196844,
+      0.7382260644360877
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -98.39740980972047,
+      "p_optimal": 0.9949285232762498,
+      "normalized_gap": 0.001746638232694285,
+      "compact_feasible_probability": 0.999669310936635,
+      "full_schedule_feasible_probability": 0.999669310936635,
+      "expected_full_penalized_cost": 34.77818608292613,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 2,
+    "gammas": [
+      3.6210302681225284,
+      3.3158422087985877
+    ],
+    "betas": [
+      2.403904142986596,
+      2.304545022915325
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -168.97083958184362,
+      "p_optimal": 0.7211142488548661,
+      "normalized_gap": 0.050329253474362616,
+      "compact_feasible_probability": 0.9952483837075865,
+      "full_schedule_feasible_probability": 0.9952483837075865,
+      "expected_full_penalized_cost": 119.5546475779779,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 3,
+    "gammas": [
+      5.19787876899617,
+      2.475468881767313,
+      4.982422793544362
+    ],
+    "betas": [
+      0.4141114687925309,
+      -0.6222936278676815,
+      0.7257705840404423
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -382.570349146006,
+      "p_optimal": 0.9478789428939732,
+      "normalized_gap": 0.007576994165581091,
+      "compact_feasible_probability": 0.9908654437534531,
+      "full_schedule_feasible_probability": 0.9908654437534531,
+      "expected_full_penalized_cost": 157.4682141502014,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 3,
+    "gammas": [
+      5.316835854266576,
+      2.3816788918631118,
+      5.089545974279908
+    ],
+    "betas": [
+      0.4599540365174086,
+      -0.6185522695699749,
+      0.7504455092971456
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -198.04647662785797,
+      "p_optimal": 0.9651213785679512,
+      "normalized_gap": 0.008553912891008663,
+      "compact_feasible_probability": 0.9907467721606452,
+      "full_schedule_feasible_probability": 0.9907467721606452,
+      "expected_full_penalized_cost": 92.87747797634611,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000802",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000802,
+    "qubits": 8,
+    "depth": 1,
+    "repetition": 0,
+    "gammas": [
+      -1.8256136198829083
+    ],
+    "betas": [
+      0.4369339560959892
+    ],
+    "linear": [
+      149.0,
+      37.0,
+      1684.5,
+      2082.5,
+      3472.0,
+      61.0,
+      15.0,
+      32.0
+    ],
+    "quadratic": [
+      [
+        2,
+        5,
+        -1733.5
+      ],
+      [
+        3,
+        4,
+        -3467.0
+      ],
+      [
+        4,
+        6,
+        -3467.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000802",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000802,
+      "constant": 1746.5,
+      "linear": [
+        149.0,
+        37.0,
+        1684.5,
+        2082.5,
+        3472.0,
+        61.0,
+        15.0,
+        32.0
+      ],
+      "quadratic": [
+        [
+          2,
+          5,
+          -1733.5
+        ],
+        [
+          3,
+          4,
+          -3467.0
+        ],
+        [
+          4,
+          6,
+          -3467.0
+        ]
+      ],
+      "penalty": 1733.5,
+      "options": [
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "cloud",
+            1
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            4
+          ],
+          [
+            "cloud",
+            2
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "largest_component": 3,
+      "interaction_edges": 3,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 382.0,
+        "runtime_s": 0.00333360000513494,
+        "build_s": 0.000498899957165122,
+        "solve_s": 0.002834700047969818,
+        "bound": 382.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 14,
+        "nonzeros": 35
+      }
+    },
+    "local_training_s": 1.843792200088501,
+    "optimizer_evaluations": 293,
+    "ideal": {
+      "expected_compact_cost": 1697.6934315144722,
+      "p_optimal": 0.015878537489839008,
+      "normalized_gap": 0.195235707302934,
+      "compact_feasible_probability": 0.8582287773724057,
+      "full_schedule_feasible_probability": 0.8582287773724057,
+      "conditional_feasible_cost": 1328.7445165219713,
+      "optimum_compact_cost": 382.0
+    },
+    "uniform": {
+      "expected_compact_cost": 3346.125,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4398464163822526,
+      "compact_feasible_probability": 0.375,
+      "full_schedule_feasible_probability": 0.375,
+      "conditional_feasible_cost": 1547.4583333333333,
+      "optimum_compact_cost": 382.0
+    }
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 1,
+    "gammas": [
+      5.695603535747097
+    ],
+    "betas": [
+      0.4620620377618227
+    ],
+    "optimizer_evaluations": 654,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 39.97496643218803,
+      "p_optimal": 0.00034494361911971194,
+      "normalized_gap": 0.32457214285920594,
+      "compact_feasible_probability": 0.8036156834637146,
+      "full_schedule_feasible_probability": 0.8575252359013514,
+      "expected_full_penalized_cost": 736.8714552965707,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000801",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000801,
+    "qubits": 8,
+    "depth": 1,
+    "repetition": 0,
+    "gammas": [
+      2.3155895307568763
+    ],
+    "betas": [
+      -0.44391881921826415
+    ],
+    "linear": [
+      891.0,
+      449.0,
+      61.0,
+      305.0,
+      896.0,
+      442.0,
+      156.0,
+      61.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        442.0
+      ],
+      [
+        0,
+        4,
+        -1326.0
+      ],
+      [
+        1,
+        4,
+        -442.0
+      ],
+      [
+        2,
+        3,
+        -442.0
+      ],
+      [
+        4,
+        5,
+        442.0
+      ],
+      [
+        4,
+        7,
+        -442.0
+      ],
+      [
+        5,
+        7,
+        -442.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000801",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000801,
+      "constant": 261.0,
+      "linear": [
+        891.0,
+        449.0,
+        61.0,
+        305.0,
+        896.0,
+        442.0,
+        156.0,
+        61.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          442.0
+        ],
+        [
+          0,
+          4,
+          -1326.0
+        ],
+        [
+          1,
+          4,
+          -442.0
+        ],
+        [
+          2,
+          3,
+          -442.0
+        ],
+        [
+          4,
+          5,
+          442.0
+        ],
+        [
+          4,
+          7,
+          -442.0
+        ],
+        [
+          5,
+          7,
+          -442.0
+        ]
+      ],
+      "penalty": 442.0,
+      "options": [
+        [
+          [
+            "edge_1",
+            3
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_0",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            2
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            4
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            2
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        5,
+        2,
+        1
+      ],
+      "largest_component": 5,
+      "interaction_edges": 7,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 185.0,
+        "runtime_s": 0.003212600015103817,
+        "build_s": 0.0005112000508233905,
+        "solve_s": 0.0027013999642804265,
+        "bound": 185.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 9,
+        "nonzeros": 32
+      }
+    },
+    "local_training_s": 2.1543569000205025,
+    "optimizer_evaluations": 288,
+    "ideal": {
+      "expected_compact_cost": 695.4192573142934,
+      "p_optimal": 0.0269485770388859,
+      "normalized_gap": 0.18486753252962457,
+      "compact_feasible_probability": 0.47878732525153883,
+      "full_schedule_feasible_probability": 0.47878732525153883,
+      "conditional_feasible_cost": 361.9339320224987,
+      "optimum_compact_cost": 185.0
+    },
+    "uniform": {
+      "expected_compact_cost": 1339.0,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.417964505613908,
+      "compact_feasible_probability": 0.09375,
+      "full_schedule_feasible_probability": 0.09375,
+      "conditional_feasible_cost": 384.5,
+      "optimum_compact_cost": 185.0
+    }
+  },
+  {
+    "scenario": "tiny_exact",
+    "seed": 50000,
+    "qubits": 2,
+    "id": "tiny_exact_0_2q",
+    "depth": 2,
+    "gammas": [
+      5.152491420340554,
+      6.148290588153729
+    ],
+    "betas": [
+      0.07978288399686867,
+      0.772835609479414
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      24.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -84.3538218224713,
+      "p_optimal": 0.8725886723920064,
+      "normalized_gap": 0.042452690369648396,
+      "compact_feasible_probability": 0.9936008294549402,
+      "full_schedule_feasible_probability": 0.9936008294549402,
+      "expected_full_penalized_cost": 52.04413773695523,
+      "optimum_compact_cost": -99.0
+    },
+    "uniform": {
+      "expected_compact_cost": 42.75,
+      "p_optimal": 0.25,
+      "normalized_gap": 0.4108695652173913,
+      "compact_feasible_probability": 0.75,
+      "full_schedule_feasible_probability": 0.75,
+      "expected_full_penalized_cost": 308.5,
+      "optimum_compact_cost": -99.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000800",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000800,
+    "qubits": 8,
+    "depth": 3,
+    "repetition": 0,
+    "gammas": [
+      0.6764005943568152,
+      1.4400743901955242,
+      0.7728681967110542
+    ],
+    "betas": [
+      -0.6204485682467281,
+      -0.2205004950651911,
+      -0.17337764741014317
+    ],
+    "linear": [
+      409.0,
+      768.0,
+      792.0,
+      390.0,
+      132.0,
+      436.0,
+      914.0,
+      814.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        390.0
+      ],
+      [
+        0,
+        3,
+        -780.0
+      ],
+      [
+        0,
+        5,
+        390.0
+      ],
+      [
+        1,
+        3,
+        -390.0
+      ],
+      [
+        1,
+        5,
+        780.0
+      ],
+      [
+        2,
+        4,
+        -780.0
+      ],
+      [
+        2,
+        6,
+        780.0
+      ],
+      [
+        2,
+        7,
+        -780.0
+      ],
+      [
+        3,
+        5,
+        -390.0
+      ],
+      [
+        4,
+        6,
+        -780.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000800",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000800,
+      "constant": 258.0,
+      "linear": [
+        409.0,
+        768.0,
+        792.0,
+        390.0,
+        132.0,
+        436.0,
+        914.0,
+        814.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          390.0
+        ],
+        [
+          0,
+          3,
+          -780.0
+        ],
+        [
+          0,
+          5,
+          390.0
+        ],
+        [
+          1,
+          3,
+          -390.0
+        ],
+        [
+          1,
+          5,
+          780.0
+        ],
+        [
+          2,
+          4,
+          -780.0
+        ],
+        [
+          2,
+          6,
+          780.0
+        ],
+        [
+          2,
+          7,
+          -780.0
+        ],
+        [
+          3,
+          5,
+          -390.0
+        ],
+        [
+          4,
+          6,
+          -780.0
+        ]
+      ],
+      "penalty": 390.0,
+      "options": [
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            2
+          ],
+          [
+            "edge_0",
+            3
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_1",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        4,
+        4
+      ],
+      "largest_component": 4,
+      "interaction_edges": 10,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 258.0,
+        "runtime_s": 0.027659399900585413,
+        "build_s": 0.0025200999807566404,
+        "solve_s": 0.025139299919828773,
+        "bound": 258.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 13,
+        "nonzeros": 42
+      }
+    },
+    "local_training_s": 5.477934199967422,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 588.8488245332201,
+      "p_optimal": 0.051985191904404246,
+      "normalized_gap": 0.05811502275306869,
+      "compact_feasible_probability": 0.6029418856119236,
+      "full_schedule_feasible_probability": 0.6029418856119236,
+      "conditional_feasible_cost": 391.54601669498885,
+      "optimum_compact_cost": 258.0
+    },
+    "uniform": {
+      "expected_compact_cost": 2195.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.34033023010714913,
+      "compact_feasible_probability": 0.0390625,
+      "full_schedule_feasible_probability": 0.0390625,
+      "conditional_feasible_cost": 411.5,
+      "optimum_compact_cost": 258.0
+    }
+  },
+  {
+    "id": "coupled_8_4000801",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000801,
+    "qubits": 8,
+    "depth": 3,
+    "repetition": 0,
+    "gammas": [
+      1.8472990569977812,
+      4.068375179853367,
+      0.4648936894183054
+    ],
+    "betas": [
+      2.6163328910197827,
+      -0.2933295509051437,
+      0.008950780915185176
+    ],
+    "linear": [
+      891.0,
+      449.0,
+      61.0,
+      305.0,
+      896.0,
+      442.0,
+      156.0,
+      61.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        442.0
+      ],
+      [
+        0,
+        4,
+        -1326.0
+      ],
+      [
+        1,
+        4,
+        -442.0
+      ],
+      [
+        2,
+        3,
+        -442.0
+      ],
+      [
+        4,
+        5,
+        442.0
+      ],
+      [
+        4,
+        7,
+        -442.0
+      ],
+      [
+        5,
+        7,
+        -442.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000801",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000801,
+      "constant": 261.0,
+      "linear": [
+        891.0,
+        449.0,
+        61.0,
+        305.0,
+        896.0,
+        442.0,
+        156.0,
+        61.0
+      ],
+      "quadratic": [
+        [
+          0,
+          1,
+          442.0
+        ],
+        [
+          0,
+          4,
+          -1326.0
+        ],
+        [
+          1,
+          4,
+          -442.0
+        ],
+        [
+          2,
+          3,
+          -442.0
+        ],
+        [
+          4,
+          5,
+          442.0
+        ],
+        [
+          4,
+          7,
+          -442.0
+        ],
+        [
+          5,
+          7,
+          -442.0
+        ]
+      ],
+      "penalty": 442.0,
+      "options": [
+        [
+          [
+            "edge_1",
+            3
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "cloud",
+            0
+          ],
+          [
+            "edge_0",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            2
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            4
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            2
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        5,
+        2,
+        1
+      ],
+      "largest_component": 5,
+      "interaction_edges": 7,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 185.0,
+        "runtime_s": 0.003212600015103817,
+        "build_s": 0.0005112000508233905,
+        "solve_s": 0.0027013999642804265,
+        "bound": 185.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 9,
+        "nonzeros": 32
+      }
+    },
+    "local_training_s": 4.448713700054213,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 484.4850419550002,
+      "p_optimal": 0.03851533544679606,
+      "normalized_gap": 0.10846977252988056,
+      "compact_feasible_probability": 0.7767975392291908,
+      "full_schedule_feasible_probability": 0.7767975392291908,
+      "conditional_feasible_cost": 347.9277230217003,
+      "optimum_compact_cost": 185.0
+    },
+    "uniform": {
+      "expected_compact_cost": 1339.0,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.417964505613908,
+      "compact_feasible_probability": 0.09375,
+      "full_schedule_feasible_probability": 0.09375,
+      "conditional_feasible_cost": 384.5,
+      "optimum_compact_cost": 185.0
+    }
+  },
+  {
+    "scenario": "larger_high",
+    "seed": 90000,
+    "qubits": 8,
+    "id": "larger_high_0_8q",
+    "depth": 3,
+    "gammas": [
+      5.226013982977299,
+      2.3778232102076404,
+      4.901799971089628
+    ],
+    "betas": [
+      0.3903335384607195,
+      -0.5704536303861014,
+      0.720979153267783
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      16.0,
+      306.0,
+      24.0,
+      306.0,
+      24.0,
+      306.0,
+      19.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ],
+      [
+        6,
+        7,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -513.61129291001,
+      "p_optimal": 0.9093731098719499,
+      "normalized_gap": 0.008778498054757571,
+      "compact_feasible_probability": 0.9910098740221539,
+      "full_schedule_feasible_probability": 0.9910192381433836,
+      "expected_full_penalized_cost": 142.36276782837007,
+      "optimum_compact_cost": -529.0
+    },
+    "uniform": {
+      "expected_compact_cost": 194.5,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4127210496292071,
+      "compact_feasible_probability": 0.31640625,
+      "full_schedule_feasible_probability": 0.38671875,
+      "expected_full_penalized_cost": 1287.5,
+      "optimum_compact_cost": -529.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "scenario": "small_medium",
+    "seed": 60000,
+    "qubits": 4,
+    "id": "small_medium_0_4q",
+    "depth": 1,
+    "gammas": [
+      3.0063834607947744
+    ],
+    "betas": [
+      1.2896730805733356
+    ],
+    "optimizer_evaluations": 818,
+    "linear": [
+      16.0,
+      246.0,
+      26.0,
+      246.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -369.0
+      ],
+      [
+        2,
+        3,
+        -369.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": 21.301690022436453,
+      "p_optimal": 0.1140164109464887,
+      "normalized_gap": 0.32370932474487996,
+      "compact_feasible_probability": 0.6872984717631959,
+      "full_schedule_feasible_probability": 0.6872984717631959,
+      "expected_full_penalized_cost": 488.85170656499804,
+      "optimum_compact_cost": -204.0
+    },
+    "uniform": {
+      "expected_compact_cost": 82.5,
+      "p_optimal": 0.0625,
+      "normalized_gap": 0.41163793103448276,
+      "compact_feasible_probability": 0.5625,
+      "full_schedule_feasible_probability": 0.5625,
+      "expected_full_penalized_cost": 634.0,
+      "optimum_compact_cost": -204.0
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  },
+  {
+    "id": "coupled_8_4000802",
+    "kind": "coupled_v2",
+    "scenario": "restricted_coupled",
+    "seed": 4000802,
+    "qubits": 8,
+    "depth": 3,
+    "repetition": 0,
+    "gammas": [
+      -1.3141418496271904,
+      0.7425888579438692,
+      0.5619509311112569
+    ],
+    "betas": [
+      1.1270152110702913,
+      -0.5143243276375096,
+      -0.11810624796463558
+    ],
+    "linear": [
+      149.0,
+      37.0,
+      1684.5,
+      2082.5,
+      3472.0,
+      61.0,
+      15.0,
+      32.0
+    ],
+    "quadratic": [
+      [
+        2,
+        5,
+        -1733.5
+      ],
+      [
+        3,
+        4,
+        -3467.0
+      ],
+      [
+        4,
+        6,
+        -3467.0
+      ]
+    ],
+    "payload": {
+      "name": "coupled_8_4000802",
+      "model_version": 2,
+      "qubits": 8,
+      "seed": 4000802,
+      "constant": 1746.5,
+      "linear": [
+        149.0,
+        37.0,
+        1684.5,
+        2082.5,
+        3472.0,
+        61.0,
+        15.0,
+        32.0
+      ],
+      "quadratic": [
+        [
+          2,
+          5,
+          -1733.5
+        ],
+        [
+          3,
+          4,
+          -3467.0
+        ],
+        [
+          4,
+          6,
+          -3467.0
+        ]
+      ],
+      "penalty": 1733.5,
+      "options": [
+        [
+          [
+            "edge_0",
+            3
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "local",
+            1
+          ],
+          [
+            "cloud",
+            1
+          ]
+        ],
+        [
+          [
+            "cloud",
+            1
+          ],
+          [
+            "edge_1",
+            2
+          ]
+        ],
+        [
+          [
+            "local",
+            2
+          ],
+          [
+            "edge_0",
+            1
+          ]
+        ],
+        [
+          [
+            "edge_0",
+            0
+          ],
+          [
+            "local",
+            0
+          ]
+        ],
+        [
+          [
+            "edge_1",
+            1
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            0
+          ],
+          [
+            "cloud",
+            0
+          ]
+        ],
+        [
+          [
+            "local",
+            4
+          ],
+          [
+            "cloud",
+            2
+          ]
+        ]
+      ],
+      "config": {
+        "name": "duration_high_8",
+        "tasks": 8,
+        "slots": 8,
+        "edge_count": 2,
+        "edge_capacity": 1,
+        "local_capacity": 1,
+        "pressure": "high",
+        "iterations": 250,
+        "restarts": 2,
+        "capacity_penalty_scale": 8.0
+      },
+      "component_sizes": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "largest_component": 3,
+      "interaction_edges": 3,
+      "selection": "all variables; seeded top-3 contested alternatives plus probabilistic cloud freeing moves in v2; no QAOA selection",
+      "meaning": "bit i selects option 0/1 for task i; exact capacity-one restricted neighbourhood",
+      "exact": {
+        "status": "OPTIMAL",
+        "cost": 382.0,
+        "runtime_s": 0.00333360000513494,
+        "build_s": 0.000498899957165122,
+        "solve_s": 0.002834700047969818,
+        "bound": 382.0,
+        "gap": 0.0,
+        "nodes": 0,
+        "integrality_error": 0.0,
+        "variables": 16,
+        "resource_rows": 14,
+        "nonzeros": 35
+      }
+    },
+    "local_training_s": 3.279032799997367,
+    "optimizer_evaluations": 301,
+    "ideal": {
+      "expected_compact_cost": 1467.4793337192143,
+      "p_optimal": 0.017055666614228387,
+      "normalized_gap": 0.16107424450500288,
+      "compact_feasible_probability": 0.942150292906389,
+      "full_schedule_feasible_probability": 0.942150292906389,
+      "conditional_feasible_cost": 1313.3418470610902,
+      "optimum_compact_cost": 382.0
+    },
+    "uniform": {
+      "expected_compact_cost": 3346.125,
+      "p_optimal": 0.00390625,
+      "normalized_gap": 0.4398464163822526,
+      "compact_feasible_probability": 0.375,
+      "full_schedule_feasible_probability": 0.375,
+      "conditional_feasible_cost": 1547.4583333333333,
+      "optimum_compact_cost": 382.0
+    }
+  },
+  {
+    "scenario": "medium_high",
+    "seed": 80000,
+    "qubits": 6,
+    "id": "medium_high_0_6q",
+    "depth": 2,
+    "gammas": [
+      3.7204575288567723,
+      3.215576428713456
+    ],
+    "betas": [
+      2.4133503240971486,
+      2.2934584007787584
+    ],
+    "optimizer_evaluations": 961,
+    "linear": [
+      26.5,
+      306.0,
+      24.0,
+      306.0,
+      16.0,
+      306.0
+    ],
+    "quadratic": [
+      [
+        0,
+        1,
+        -459.0
+      ],
+      [
+        2,
+        3,
+        -459.0
+      ],
+      [
+        4,
+        5,
+        -459.0
+      ]
+    ],
+    "ideal": {
+      "expected_compact_cost": -332.7035383379833,
+      "p_optimal": 0.648282810056715,
+      "normalized_gap": 0.0456287383914664,
+      "compact_feasible_probability": 0.9900867758276335,
+      "full_schedule_feasible_probability": 0.9900867758276335,
+      "expected_full_penalized_cost": 207.68222903852745,
+      "optimum_compact_cost": -392.5
+    },
+    "uniform": {
+      "expected_compact_cost": 148.0,
+      "p_optimal": 0.015625,
+      "normalized_gap": 0.4124380007630675,
+      "compact_feasible_probability": 0.421875,
+      "full_schedule_feasible_probability": 0.421875,
+      "expected_full_penalized_cost": 1014.75,
+      "optimum_compact_cost": -392.5
+    },
+    "repetition": 0,
+    "kind": "independent_pairs",
+    "payload": null
+  }
+]

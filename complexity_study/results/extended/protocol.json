@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-11-08T01:56:31.652662+00:00",
+  "cases": [
+    {
+      "id": "packing_32_7003200",
+      "family": "packing",
+      "n": 32,
+      "seed": 7003200,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_32_7003201",
+      "family": "packing",
+      "n": 32,
+      "seed": 7003201,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_128_7012800",
+      "family": "packing",
+      "n": 128,
+      "seed": 7012800,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_128_7012801",
+      "family": "packing",
+      "n": 128,
+      "seed": 7012801,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_256_7025600",
+      "family": "packing",
+      "n": 256,
+      "seed": 7025600,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_256_7025601",
+      "family": "packing",
+      "n": 256,
+      "seed": 7025601,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_512_7051200",
+      "family": "packing",
+      "n": 512,
+      "seed": 7051200,
+      "ratio": 0.65
+    },
+    {
+      "id": "packing_512_7051201",
+      "family": "packing",
+      "n": 512,
+      "seed": 7051201,
+      "ratio": 0.65
+    },
+    {
+      "id": "duration_medium_32_7103200",
+      "family": "duration",
+      "n": 32,
+      "seed": 7103200,
+      "level": "medium"
+    },
+    {
+      "id": "duration_high_32_7103200",
+      "family": "duration",
+      "n": 32,
+      "seed": 7103200,
+      "level": "high"
+    },
+    {
+      "id": "joint_medium_32_7103200",
+      "family": "joint",
+      "n": 32,
+      "seed": 7103200,
+      "level": "medium"
+    },
+    {
+      "id": "joint_high_32_7103200",
+      "family": "joint",
+      "n": 32,
+      "seed": 7103200,
+      "level": "high"
+    },
+    {
+      "id": "duration_medium_128_7112800",
+      "family": "duration",
+      "n": 128,
+      "seed": 7112800,
+      "level": "medium"
+    },
+    {
+      "id": "duration_high_128_7112800",
+      "family": "duration",
+      "n": 128,
+      "seed": 7112800,
+      "level": "high"
+    },
+    {
+      "id": "joint_medium_128_7112800",
+      "family": "joint",
+      "n": 128,
+      "seed": 7112800,
+      "level": "medium"
+    },
+    {
+      "id": "joint_high_128_7112800",
+      "family": "joint",
+      "n": 128,
+      "seed": 7112800,
+      "level": "high"
+    }
+  ],
+  "budgets_s": [
+    0.1,
+    1.0,
+    5.0,
+    30.0,
+    60.0
+  ],
+  "solve_limit_s": 60.0,
+  "threads": 1,
+  "target_certified_gap_pct": 1.0,
+  "solvers": [
+    "HiGHS",
+    "CP-SAT",
+    "Density-GRASP"
+  ],
+  "heuristic": "100 randomized constructions max, feasible improving moves and single-occupant evictions; LP bound; time capped at 60 s.",
+  "timing": "End-to-end from independent lower bound + warm start through model building, callbacks and solve. Input generation and library imports excluded. All methods run sequentially; no formal OS isolation.",
+  "curves": "Conservative last-known incumbent and certified bound at each time. Bounds learned after a budget never backfilled.",
+  "versions": {
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "ortools": "9.15.6755",
+    "highspy": "1.15.1"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": {
+    "extended_campaign.py": "33044090c51f11207b0a0e3053c98458ceb0cc4c1dc9b91ba024327b57e02a25",
+    "anytime_solvers.py": "c6b6136f458bcede56b79f52b738bd6bf85ef6786691f98fe6a388d4f719c768",
+    "models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+    "stress_frontier.py": "cd691a8510b89c79e359eb31a9469f1e986f34c77bbd67d6e3c53113e4ed1578"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cases": 108,
+  "roundings": 256,
+  "change": "Analytically eliminate the antipodal second anchor to avoid a singular SDP face. Same optimization relaxation and seeded rounding rule; all predefined cases rerun, none selected by performance.",
+  "original_preserved": "sdp_results_initial.csv",
+  "certified_bound_claimed": false,
+  "statuses": {
+    "optimal": 108
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "script": "classical_benchmark/offloading_benchmark.py",
+  "script_sha256": "2bafa849314d311ed1a5e78f2e132f4d2a173a05aaca179966b63630324095a1",
+  "own_files_sha256": {
+    "classical_benchmark/cb_common.py": "1bc9dac0a78d33cb4f993c1af1a035346fb71af4fbd8cae20287bc15d74762c6",
+    "classical_benchmark/stats_utils.py": "bdec01b7b7fdb81eac401a4cf443ab448388ec26e7f9e8e483a2e94d310d4f17",
+    "classical_benchmark/offloading_benchmark.py": "2bafa849314d311ed1a5e78f2e132f4d2a173a05aaca179966b63630324095a1",
+    "classical_benchmark/channel_benchmark.py": "f82948722198e92e296e192480ee6e1c43d6fe7d049cbd8ee6155d38e820d53e",
+    "classical_benchmark/analyze.py": "6dd9ccaf2297dff3303cb67579bb7de60812719aa9dfe3e1f6e3983bef9c0594",
+    "classical_benchmark/run_all.py": "1007aefe79c3a35459036baa962cb00d80802c399a2c537e09ecda19688be845",
+    "analysis/network_metrics.py": "c1fa187b118655031c673d312a4c582bd98340d73d021980179dd618e8e19706",
+    "analysis/time_to_solution.py": "8d19a0a6f4582e76bda5efcd57efdd0e2b96fea25841ab74ccda10f4ba8ff9a8",
+    "tests/test_classical_benchmark.py": "a9d209ac4b180a334e82aee352f1e360abc02091a68ca7fe220bd1ee453e141f"
+  },
+  "imported_study_files_sha256": {
+    "effectiveness_study/campaign.py": "19f2a6d4759b5031dc2d99a4f8e583a34e27e1a7c9b40a1b21f3070c661d6ca4",
+    "effectiveness_study/channels.py": "390a26975c05884126018243294b0c07ec7575914a372d1470ad5be40984c260",
+    "uav_channel_reconfiguration/model.py": "6747887052a797a8bee68a6694e8136a5957b06e7b1114e51262be30afcf31e4",
+    "uav_channel_reconfiguration/algorithms.py": "678aa79ed7f62e482113422c2ec0326abb45e47abecc8084fada2f6cc0e59e9b",
+    "complexity_study/models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+    "complexity_study/simulate_coupled.py": "e860533be49f9584cc68679b4a605ca7cf85aa59b3273743d3d20f503480c54b",
+    "ibm_quantum/article_model/run_article_extended_experiments.py": "6bab742dacfe8c115a4d25124cbca48465c959bd75328b859eb63ed9f4670f3e"
+  },
+  "args": {
+    "mode": "smoke",
+    "workers": 2,
+    "out": "C:\\Users\\diego\\Desktop\\PROJETOS DE DESENVOLVIMENTO\\drone_qaoa_exp\\classical_benchmark\\results\\smoke\\offloading"
+  },
+  "seeds": {
+    "instances": [
+      9101600,
+      9103202
+    ],
+    "replicate_seed_rule": "seed + 1000*k",
+    "sa_seed_rule": "seed + 1000*k (k=0 -> instance seed)",
+    "grasp_seed_rule": "seed + 1000*k + 1"
+  },
+  "started_utc": "2026-12-13T22:59:28.460539+00:00",
+  "ended_utc": "2026-12-13T22:59:49.809015+00:00",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.0",
+      "scipy": "1.18.0",
+      "pandas": "3.1.1",
+      "highspy": "1.15.1",
+      "ortools": "9.15.6755",
+      "cvxpy": "1.9.3",
+      "clarabel": "0.11.1",
+      "qiskit": "2.4.2",
+      "qiskit-aer": "0.17.2",
+      "qiskit-ibm-runtime": "0.47.0",
+      "matplotlib": "3.11.2"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "ibm_contacted": false,
+  "credentials_read": false,
+  "status": "complete",
+  "instances": 2,
+  "budgets": {
+    "global_evaluations": 6000,
+    "block_evaluations": 256,
+    "cpsat_time_s": 10.0,
+    "milp_time_s": 10.0,
+    "cpsat_workers": 1
+  }
+}

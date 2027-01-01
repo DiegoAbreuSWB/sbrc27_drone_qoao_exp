@@ -1,0 +1,11 @@
+instance,problem,qubits,reference,incumbent_index,n_valid,n_good5,n_opt,incumbent_p_feas_local,incumbent_p_opt_local,incumbent_p_q5_local,incumbent_p_feas_raw,incumbent_p_opt_raw,incumbent_p_q5_raw,type_label
+channels_clustered_6_9601600,channels,6,11.243998416135277,54,64,2,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS
+channels_clustered_6_9601601,channels,6,32.772355316600105,42,64,2,2,1.0,0.0,0.0,1.0,0.0,0.0,CLASS
+channels_clustered_6_9601602,channels,6,14.056689216103726,40,64,3,1,1.0,0.0,1.0,1.0,0.0,1.0,CLASS
+channels_clustered_6_9601603,channels,6,12.71817740694489,9,64,2,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS
+channels_clustered_6_9601604,channels,6,12.560482794959706,40,64,2,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS
+offloading_8_9600800,offloading,8,545.0,0,96,4,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS
+offloading_8_9600801,offloading,8,437.0,0,12,2,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS
+offloading_8_9600802,offloading,8,318.0,0,48,2,1,1.0,0.0,1.0,1.0,0.0,1.0,CLASS
+offloading_8_9600803,offloading,8,482.0,0,22,2,1,1.0,0.0,0.0,1.0,0.0,0.0,CLASS
+offloading_8_9600804,offloading,8,241.0,0,52,1,1,1.0,1.0,1.0,1.0,1.0,1.0,CLASS

@@ -1,0 +1,11 @@
+hypothesis,family,comparison,n,mean_diff,median_diff,ci95_low,ci95_high,positive,negative,wilcoxon_p,rank_biserial,dz,label,mean_relative_diff,holm_p
+H1,S5_full,channels/opt: q(p=2) - q(p=2),1,0.0,0.0,0.0,0.0,0,0,1.0,0.0,0.0,[SIM-R],,1.0
+H1,S5_full,channels/lr: q(p=2) - q(p=2),1,0.0,0.0,0.0,0.0,0,0,1.0,0.0,0.0,[SIM-R],,1.0
+H1,S5_full,offloading/opt: q(p=2) - q(p=2),1,0.0,0.0,0.0,0.0,0,0,1.0,0.0,0.0,[SIM-R],,1.0
+H1,S5_full,offloading/lr: q(p=2) - q(p=2),1,0.0,0.0,0.0,0.0,0,0,1.0,0.0,0.0,[SIM-R],,1.0
+H2,p_star,opt: p*(lam0.1) - p*(S5_full),2,0.5,0.5,0.0,1.0,1,0,1.0,1.0,0.7071067811865475,[PROJ] vs [SIM-R],,1.0
+H2,p_star,lr: p*(lam0.1) - p*(S5_full),2,0.0,0.0,0.0,0.0,0,0,1.0,0.0,0.0,[PROJ] vs [SIM-R],,1.0
+H3,channels:dep2q_only,loss(dep2q_only) - loss(readout_only) at p=2 (opt),1,0.012696054411230395,0.012696054411230395,0.012696054411230395,0.012696054411230395,1,0,1.0,1.0,,[SIM-R],,1.0
+H3,offloading:readout_only,loss(readout_only) - loss(dep2q_only) at p=2 (opt),1,-0.0011493132570285017,-0.0011493132570285017,-0.0011493132570285017,-0.0011493132570285017,0,1,1.0,-1.0,,[SIM-R],,1.0
+H4,idle,"opt: q(S5_full) - q(S5_gate_only), mean over p>=1",2,-0.002114696958549253,-0.002114696958549253,-0.004130806692572542,-9.858722452596447e-05,0,2,0.5,-1.0,-0.7416841128784865,[SIM-R],-0.016820713581339294,1.0
+H4,idle,"lr: q(S5_full) - q(S5_gate_only), mean over p>=1",2,-0.0015906040819371713,-0.0015906040819371713,-0.0031538674754495177,-2.734068842482479e-05,0,2,0.5,-1.0,-0.7194737222073215,[SIM-R],-0.0135179502592743,1.0

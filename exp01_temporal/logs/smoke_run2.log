@@ -1,0 +1,65 @@
+[2026-12-14T13:09:32.503042+00:00] stage dev: 14 tasks, 0 already complete, 14 to run
+[2026-12-14T13:09:43.953569+00:00] dev 1/14 dev__channels__S1__spread__dev000__71010000 task_wall=9.4s elapsed=0.2min eta=2.5min
+[2026-12-14T13:09:43.995586+00:00] dev 2/14 dev__channels__S2__spread__dev000__71020000 task_wall=9.5s elapsed=0.2min eta=1.1min
+[2026-12-14T13:09:44.004113+00:00] dev 3/14 dev__channels__S3__spread__dev000__71030000 task_wall=9.5s elapsed=0.2min eta=0.7min
+[2026-12-14T13:09:44.021115+00:00] dev 4/14 dev__channels__S0__spread__dev000__71000000 task_wall=9.5s elapsed=0.2min eta=0.5min
+[2026-12-14T13:09:50.097410+00:00] dev 5/14 dev__channels__S6__spread__dev000__71060000 task_wall=6.1s elapsed=0.3min eta=0.5min
+[2026-12-14T13:09:50.123459+00:00] dev 6/14 dev__channels__S4__spread__dev000__71040000 task_wall=6.2s elapsed=0.3min eta=0.4min
+[2026-12-14T13:09:50.206460+00:00] dev 7/14 dev__channels__S5__spread__dev000__71050000 task_wall=6.2s elapsed=0.3min eta=0.3min
+[2026-12-14T13:09:53.280343+00:00] dev 8/14 dev__offloading__S0__off__dev000__81000000 task_wall=9.3s elapsed=0.3min eta=0.3min
+[2026-12-14T13:10:00.043652+00:00] dev 9/14 dev__offloading__S1__off__dev000__81010000 task_wall=9.9s elapsed=0.5min eta=0.3min
+[2026-12-14T13:10:00.049646+00:00] dev 10/14 dev__offloading__S4__off__dev000__81040000 task_wall=6.7s elapsed=0.5min eta=0.2min
+[2026-12-14T13:10:00.056651+00:00] dev 11/14 dev__offloading__S2__off__dev000__81020000 task_wall=9.9s elapsed=0.5min eta=0.1min
+[2026-12-14T13:10:00.206440+00:00] dev 12/14 dev__offloading__S3__off__dev000__81030000 task_wall=10.0s elapsed=0.5min eta=0.1min
+[2026-12-14T13:10:07.174533+00:00] dev 13/14 dev__offloading__S5__off__dev000__81050000 task_wall=7.1s elapsed=0.6min eta=0.0min
+[2026-12-14T13:10:07.202552+00:00] dev 14/14 dev__offloading__S6__off__dev000__81060000 task_wall=7.1s elapsed=0.6min eta=0.0min
+[2026-12-14T13:10:08.448837+00:00] calibration written: {"channels": {"chosen": "frob", "thresholds": {"standard": [1.459400263588743, 1.7215416208413687], "warm": [null, null]}}, "offloading": {"chosen": "structural", "thresholds": {"standard": [0.052631578947368474, null], "warm": [0.41666666666666663, null]}}}
+[2026-12-14T13:10:08.451841+00:00] stage val: 16 tasks, 0 already complete, 16 to run
+[2026-12-14T13:10:21.482135+00:00] val 1/16 val__channels__S1__crossing__dev050__71013050 task_wall=10.9s elapsed=0.2min eta=3.3min
+[2026-12-14T13:10:21.499138+00:00] val 2/16 val__channels__S0__crossing__dev050__71003050 task_wall=10.9s elapsed=0.2min eta=1.5min
+[2026-12-14T13:10:21.625209+00:00] val 3/16 val__channels__S2__crossing__dev050__71023050 task_wall=11.0s elapsed=0.2min eta=1.0min
+[2026-12-14T13:10:21.642226+00:00] val 4/16 val__channels__S3__crossing__dev050__71033050 task_wall=11.0s elapsed=0.2min eta=0.7min
+[2026-12-14T13:10:28.924930+00:00] val 5/16 val__channels__S7__crossing__dev050__71073050 task_wall=7.3s elapsed=0.3min eta=0.8min
+[2026-12-14T13:10:29.177670+00:00] val 6/16 val__channels__S5__crossing__dev050__71053050 task_wall=7.7s elapsed=0.3min eta=0.6min
+[2026-12-14T13:10:29.237231+00:00] val 7/16 val__channels__S4__crossing__dev050__71043050 task_wall=7.7s elapsed=0.3min eta=0.4min
+[2026-12-14T13:10:29.331099+00:00] val 8/16 val__channels__S6__crossing__dev050__71063050 task_wall=7.7s elapsed=0.3min eta=0.3min
+[2026-12-14T13:10:39.461680+00:00] val 9/16 val__offloading__S0__off__dev050__81000050 task_wall=10.5s elapsed=0.5min eta=0.4min
+[2026-12-14T13:10:39.712427+00:00] val 10/16 val__offloading__S1__off__dev050__81010050 task_wall=10.5s elapsed=0.5min eta=0.3min
+[2026-12-14T13:10:39.848961+00:00] val 11/16 val__offloading__S3__off__dev050__81030050 task_wall=10.5s elapsed=0.5min eta=0.2min
+[2026-12-14T13:10:39.879503+00:00] val 12/16 val__offloading__S2__off__dev050__81020050 task_wall=10.6s elapsed=0.5min eta=0.2min
+[2026-12-14T13:10:47.924000+00:00] val 13/16 val__offloading__S7__off__dev050__81070050 task_wall=8.0s elapsed=0.7min eta=0.2min
+[2026-12-14T13:10:47.941531+00:00] val 14/16 val__offloading__S4__off__dev050__81040050 task_wall=8.5s elapsed=0.7min eta=0.1min
+[2026-12-14T13:10:48.215944+00:00] val 15/16 val__offloading__S5__off__dev050__81050050 task_wall=8.5s elapsed=0.7min eta=0.0min
+[2026-12-14T13:10:48.339976+00:00] val 16/16 val__offloading__S6__off__dev050__81060050 task_wall=8.5s elapsed=0.7min eta=0.0min
+[2026-12-14T13:10:48.826977+00:00] analyze (30 task results)
+Traceback (most recent call last):
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\Drones\.venv_qiskit\Lib\site-packages\pandas\core\indexes\base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'frozen'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 163, in <module>
+    main()
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\run_local.py", line 147, in main
+    summary = H.analyze(results, cfg, str(out / 'analysis'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\hpc_module.py", line 235, in analyze
+    return exp01_analysis.analyze(results, cfg, out_dir)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\drone_qaoa_exp\exp01_temporal\exp01_analysis.py", line 528, in analyze
+    pw['d'] = pw['frozen'] - pw['always']
+              ~~^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\Drones\.venv_qiskit\Lib\site-packages\pandas\core\frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diego\Desktop\PROJETOS DE DESENVOLVIMENTO\Drones\.venv_qiskit\Lib\site-packages\pandas\core\indexes\base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'frozen'
+exit 1

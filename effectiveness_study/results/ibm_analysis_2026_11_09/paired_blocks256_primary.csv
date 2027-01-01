@@ -1,0 +1,17 @@
+problem,ansatz,refinement,depth,metric,n_instances,difference,ci95_low,ci95_high,wins,ties,losses,wilcoxon_p,holm_p
+offloading,standard,raw,1,success_fraction,10,0.225,0.075,0.375,5,5,0,0.0625,0.5
+offloading,standard,raw,2,success_fraction,10,0.25,0.1,0.425,5,5,0,0.0625,0.5
+offloading,warm,raw,1,success_fraction,10,0.025,0.0,0.075,1,9,0,1.0,1
+offloading,warm,raw,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+offloading,standard,local,1,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+offloading,standard,local,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+offloading,warm,local,1,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+offloading,warm,local,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,standard,raw,1,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,standard,raw,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,warm,raw,1,success_fraction,10,0.125,0.0,0.325,2,8,0,0.5,1
+channels,warm,raw,2,success_fraction,10,0.15,-0.05,0.4,2,7,1,0.5,1
+channels,standard,local,1,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,standard,local,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,warm,local,1,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1
+channels,warm,local,2,success_fraction,10,0.0,0.0,0.0,0,10,0,1.0,1

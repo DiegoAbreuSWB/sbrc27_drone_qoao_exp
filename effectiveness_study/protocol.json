@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "primary_gap_pct": 5.0,
+  "primary_shots": 256,
+  "target_success_probability": 0.95,
+  "budgets": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "secondary_gaps_pct": [
+    0,
+    1,
+    5
+  ],
+  "service_diagnostic": {
+    "deadline_success": 0.95,
+    "critical_deadline_success": 0.95,
+    "domain_validated": false
+  },
+  "classical_channel_sizes": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "new_seeds_per_geometry": 3,
+  "temporal": {
+    "links": 8,
+    "geometries": [
+      "spread",
+      "clustered",
+      "corridor",
+      "crossing"
+    ],
+    "seeds_each": 5,
+    "snapshots": 20,
+    "step_seconds": 2.0,
+    "disruption_snapshots": [
+      7,
+      14
+    ]
+  },
+  "integration": {
+    "tasks": [
+      16,
+      32
+    ],
+    "seeds_each": 10,
+    "block_qubits": 8,
+    "steps": 4,
+    "shots_per_step": 256,
+    "depth": 2
+  },
+  "training": {
+    "starts": 2,
+    "maxiter": 80,
+    "depths": [
+      1,
+      2
+    ]
+  },
+  "sparsification_retained_weight": [
+    1.0,
+    0.99,
+    0.95,
+    0.9
+  ],
+  "hardware": {
+    "offloading_instances": 10,
+    "channel_instances": 10,
+    "shots": 1024,
+    "rounds": 2,
+    "depths": [
+      0,
+      1,
+      2
+    ],
+    "ansatzes": [
+      "standard",
+      "warm"
+    ],
+    "backend": "ibm_fez",
+    "max_execution_time_s": 180,
+    "minimum_round_gap_s": 600
+  },
+  "interpretation": "Acceptance is descriptive on a predefined synthetic cohort, not a population guarantee. Report CIs. 20 instances cannot establish a 95% population pass rate at 95% confidence, even with no failures.",
+  "references": "Optimal costs only when certified; otherwise report bounds separately. Frozen angles are trained offline by exhaustive small-state simulation, not a scalable training claim.",
+  "selection": "New increasing seeds, independent of outcomes. No replacement of failed instances. All baselines receive the same refinement and original objective.",
+  "created_utc": "2026-11-08T21:45:41.275880+00:00",
+  "source_sha256": "19f2a6d4759b5031dc2d99a4f8e583a34e27e1a7c9b40a1b21f3070c661d6ca4"
+}

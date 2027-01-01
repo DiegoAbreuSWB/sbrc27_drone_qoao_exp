@@ -1,0 +1,15 @@
+# Credenciais nunca entram no repositório
+.env
+*apikey*
+# Python
+__pycache__/
+*.pyc
+.venv*/
+.ipynb_checkpoints/
+tmp/
+# Logs gerados por reproduzir.py
+logs/reproducao/
+# EXP-01: JSON bruto por tarefa e log de decisões (194 MB, regeneráveis e determinísticos;
+# as listas SHA-256 estão versionadas ao lado)
+exp01_temporal/results/*/tasks/
+exp01_temporal/results/standard/analysis/tables/decision_log.csv

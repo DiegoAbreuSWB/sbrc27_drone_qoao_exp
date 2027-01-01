@@ -1,0 +1,25 @@
+{
+  "api_key_file": "C:/Users/diego/Desktop/apikey.json",
+  "instance": "",
+  "backend": "ibm_fez",
+  "qubits": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "instances_per_size": 1,
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "shots": 1024,
+  "repetitions": 1,
+  "optimizer_starts": 3,
+  "optimizer_maxiter": 200,
+  "seed": 20261107,
+  "max_execution_time": 180,
+  "dynamical_decoupling": false,
+  "gate_twirling": false
+}

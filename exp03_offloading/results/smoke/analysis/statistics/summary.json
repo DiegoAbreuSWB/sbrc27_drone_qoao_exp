@@ -1,0 +1,672 @@
+{
+ "instances": 3,
+ "instances_ext": 2,
+ "instances_c1": 1,
+ "ref_types": {
+  "optimum": 3,
+  "best_known": 0
+ },
+ "milp_optimal": 3,
+ "cpsat_optimal": 3,
+ "milp_time_max_s": 0.03621059999932186,
+ "restricted_not_optimal": 0,
+ "key_gaps": {
+  "all-ext:pipeline": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:pipeline_raw": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:exact_d": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:exact_base": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:argmin_d": {
+   "n": 2,
+   "mean": 13.35800613616663,
+   "ci_low": 1.3187375968247885,
+   "ci_high": 25.39727467550847,
+   "median": 13.35800613616663
+  },
+  "all-ext:unifref": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:unif": {
+   "n": 2,
+   "mean": 13.35800613616663,
+   "ci_low": 1.3187375968247885,
+   "ci_high": 25.39727467550847,
+   "median": 13.35800613616663
+  },
+  "all-ext:std": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:warm": {
+   "n": 2,
+   "mean": 13.35800613616663,
+   "ci_low": 1.3187375968247885,
+   "ci_high": 25.39727467550847,
+   "median": 13.35800613616663
+  },
+  "all-ext:SA": {
+   "n": 2,
+   "mean": 0.5054385184586146,
+   "ci_low": 0.0,
+   "ci_high": 1.0108770369172293,
+   "median": 0.5054385184586146
+  },
+  "all-ext:Greedy priority_aware": {
+   "n": 2,
+   "mean": 13.35800613616663,
+   "ci_low": 1.3187375968247885,
+   "ci_high": 25.39727467550847,
+   "median": 13.35800613616663
+  },
+  "all-ext:Multistart LS": {
+   "n": 2,
+   "mean": 12.698637337754235,
+   "ci_low": 0.0,
+   "ci_high": 25.39727467550847,
+   "median": 12.698637337754235
+  },
+  "all-ext:GRASP": {
+   "n": 2,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-ext:MILP (HiGHS)": {
+   "n": 2,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-ext:CP-SAT (1 worker)": {
+   "n": 2,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-ext:Incumbent A0 (arrival greedy)": {
+   "n": 2,
+   "mean": 316.55412235655655,
+   "ci_low": 0.0,
+   "ci_high": 633.1082447131131,
+   "median": 316.55412235655655
+  },
+  "all-ext:Uniform sampling (global)": {
+   "n": 2,
+   "mean": 239.270947818992,
+   "ci_low": 6.094360156199976,
+   "ci_high": 472.44753548178403,
+   "median": 239.270947818992
+  },
+  "all-c1:pipeline": {
+   "n": 1,
+   "mean": 18.19645732689211,
+   "ci_low": 18.19645732689211,
+   "ci_high": 18.19645732689211,
+   "median": 18.19645732689211
+  },
+  "all-c1:pipeline_raw": {
+   "n": 1,
+   "mean": 17.713365539452496,
+   "ci_low": 17.713365539452496,
+   "ci_high": 17.713365539452496,
+   "median": 17.713365539452496
+  },
+  "all-c1:exact_d": {
+   "n": 1,
+   "mean": 18.19645732689211,
+   "ci_low": 18.19645732689211,
+   "ci_high": 18.19645732689211,
+   "median": 18.19645732689211
+  },
+  "all-c1:exact_base": {
+   "n": 1,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-c1:argmin_d": {
+   "n": 1,
+   "mean": 18.19645732689211,
+   "ci_low": 18.19645732689211,
+   "ci_high": 18.19645732689211,
+   "median": 18.19645732689211
+  },
+  "all-c1:unifref": {
+   "n": 1,
+   "mean": 18.19645732689211,
+   "ci_low": 18.19645732689211,
+   "ci_high": 18.19645732689211,
+   "median": 18.19645732689211
+  },
+  "all-c1:unif": {
+   "n": 1,
+   "mean": 24.63768115942029,
+   "ci_low": 24.63768115942029,
+   "ci_high": 24.63768115942029,
+   "median": 24.63768115942029
+  },
+  "all-c1:std": {
+   "n": 1,
+   "mean": 23.349436392914654,
+   "ci_low": 23.349436392914654,
+   "ci_high": 23.349436392914654,
+   "median": 23.349436392914654
+  },
+  "all-c1:warm": {
+   "n": 1,
+   "mean": 21.900161030595815,
+   "ci_low": 21.900161030595815,
+   "ci_high": 21.900161030595815,
+   "median": 21.900161030595815
+  },
+  "all-c1:SA": {
+   "n": 1,
+   "mean": 5.958132045088567,
+   "ci_low": 5.958132045088567,
+   "ci_high": 5.958132045088567,
+   "median": 5.958132045088567
+  },
+  "all-c1:Greedy priority_aware": {
+   "n": 1,
+   "mean": 24.63768115942029,
+   "ci_low": 24.63768115942029,
+   "ci_high": 24.63768115942029,
+   "median": 24.63768115942029
+  },
+  "all-c1:Multistart LS": {
+   "n": 1,
+   "mean": 24.63768115942029,
+   "ci_low": 24.63768115942029,
+   "ci_high": 24.63768115942029,
+   "median": 24.63768115942029
+  },
+  "all-c1:GRASP": {
+   "n": 1,
+   "mean": 23.67149758454106,
+   "ci_low": 23.67149758454106,
+   "ci_high": 23.67149758454106,
+   "median": 23.67149758454106
+  },
+  "all-c1:MILP (HiGHS)": {
+   "n": 1,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-c1:CP-SAT (1 worker)": {
+   "n": 1,
+   "mean": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "median": 0.0
+  },
+  "all-c1:Incumbent A0 (arrival greedy)": {
+   "n": 1,
+   "mean": 66.18357487922705,
+   "ci_low": 66.18357487922705,
+   "ci_high": 66.18357487922705,
+   "median": 66.18357487922705
+  },
+  "all-c1:Uniform sampling (global)": {
+   "n": 1,
+   "mean": 682.3671497584542,
+   "ci_low": 682.3671497584542,
+   "ci_high": 682.3671497584542,
+   "median": 682.3671497584542
+  }
+ },
+ "decomposition_summary": [
+  {
+   "decomp": "base",
+   "group": "all-c1",
+   "n_inst": 1,
+   "selection": 0.0,
+   "selection_ci": [
+    0.0,
+    0.0
+   ],
+   "decomposition": 0.0,
+   "decomposition_ci": [
+    0.0,
+    0.0
+   ],
+   "representation": 0.0,
+   "representation_ci": [
+    0.0,
+    0.0
+   ],
+   "algorithm": 17.713365539452496,
+   "algorithm_ci": [
+    17.713365539452496,
+    17.713365539452496
+   ],
+   "refinement": -17.713365539452496,
+   "refinement_ci": [
+    -17.713365539452496,
+    -17.713365539452496
+   ],
+   "final_raw": 17.713365539452496,
+   "final_raw_ci": [
+    17.713365539452496,
+    17.713365539452496
+   ],
+   "final": 0.0,
+   "final_ci": [
+    0.0,
+    0.0
+   ],
+   "start_gap": 24.63768115942029,
+   "start_gap_ci": [
+    24.63768115942029,
+    24.63768115942029
+   ],
+   "algorithm_standard": null,
+   "algorithm_standard_ci": [
+    null,
+    null
+   ],
+   "algorithm_warm": null,
+   "algorithm_warm_ci": [
+    null,
+    null
+   ],
+   "algorithm_uniform": null,
+   "algorithm_uniform_ci": [
+    null,
+    null
+   ],
+   "algorithm_lr_exactrep": null,
+   "algorithm_lr_exactrep_ci": [
+    null,
+    null
+   ]
+  },
+  {
+   "decomp": "base",
+   "group": "all-ext",
+   "n_inst": 2,
+   "selection": 12.698637337754235,
+   "selection_ci": [
+    0.0,
+    25.39727467550847
+   ],
+   "decomposition": 0.0,
+   "decomposition_ci": [
+    0.0,
+    0.0
+   ],
+   "representation": 0.6593687984123943,
+   "representation_ci": [
+    0.0,
+    1.3187375968247885
+   ],
+   "algorithm": -0.2592663721912817,
+   "algorithm_ci": [
+    -0.5185327443825634,
+    0.0
+   ],
+   "refinement": -0.4001024262211126,
+   "refinement_ci": [
+    -0.8002048524422252,
+    0.0
+   ],
+   "final_raw": 13.098739763975347,
+   "final_raw_ci": [
+    0.8002048524422252,
+    25.39727467550847
+   ],
+   "final": 12.698637337754235,
+   "final_ci": [
+    0.0,
+    25.39727467550847
+   ],
+   "start_gap": 13.35800613616663,
+   "start_gap_ci": [
+    1.3187375968247885,
+    25.39727467550847
+   ],
+   "algorithm_standard": null,
+   "algorithm_standard_ci": [
+    null,
+    null
+   ],
+   "algorithm_warm": null,
+   "algorithm_warm_ci": [
+    null,
+    null
+   ],
+   "algorithm_uniform": null,
+   "algorithm_uniform_ci": [
+    null,
+    null
+   ],
+   "algorithm_lr_exactrep": null,
+   "algorithm_lr_exactrep_ci": [
+    null,
+    null
+   ]
+  },
+  {
+   "decomp": "dstar",
+   "group": "all-c1",
+   "n_inst": 1,
+   "selection": 0.0,
+   "selection_ci": [
+    0.0,
+    0.0
+   ],
+   "decomposition": 18.19645732689211,
+   "decomposition_ci": [
+    18.19645732689211,
+    18.19645732689211
+   ],
+   "representation": 0.0,
+   "representation_ci": [
+    0.0,
+    0.0
+   ],
+   "algorithm": -0.4830917874396121,
+   "algorithm_ci": [
+    -0.4830917874396121,
+    -0.4830917874396121
+   ],
+   "refinement": 0.4830917874396121,
+   "refinement_ci": [
+    0.4830917874396121,
+    0.4830917874396121
+   ],
+   "final_raw": 17.713365539452496,
+   "final_raw_ci": [
+    17.713365539452496,
+    17.713365539452496
+   ],
+   "final": 18.19645732689211,
+   "final_ci": [
+    18.19645732689211,
+    18.19645732689211
+   ],
+   "start_gap": 24.63768115942029,
+   "start_gap_ci": [
+    24.63768115942029,
+    24.63768115942029
+   ],
+   "algorithm_standard": 5.152979066022546,
+   "algorithm_standard_ci": [
+    5.152979066022546,
+    5.152979066022546
+   ],
+   "algorithm_warm": 3.703703703703706,
+   "algorithm_warm_ci": [
+    3.703703703703706,
+    3.703703703703706
+   ],
+   "algorithm_uniform": 6.4412238325281805,
+   "algorithm_uniform_ci": [
+    6.4412238325281805,
+    6.4412238325281805
+   ],
+   "algorithm_lr_exactrep": 2.8985507246376834,
+   "algorithm_lr_exactrep_ci": [
+    2.8985507246376834,
+    2.8985507246376834
+   ]
+  },
+  {
+   "decomp": "dstar",
+   "group": "all-ext",
+   "n_inst": 2,
+   "selection": 12.698637337754235,
+   "selection_ci": [
+    0.0,
+    25.39727467550847
+   ],
+   "decomposition": 0.0,
+   "decomposition_ci": [
+    0.0,
+    0.0
+   ],
+   "representation": 0.6593687984123943,
+   "representation_ci": [
+    0.0,
+    1.3187375968247885
+   ],
+   "algorithm": -0.6593687984123943,
+   "algorithm_ci": [
+    -1.3187375968247885,
+    0.0
+   ],
+   "refinement": 0.0,
+   "refinement_ci": [
+    0.0,
+    0.0
+   ],
+   "final_raw": 12.698637337754235,
+   "final_raw_ci": [
+    0.0,
+    25.39727467550847
+   ],
+   "final": 12.698637337754235,
+   "final_ci": [
+    0.0,
+    25.39727467550847
+   ],
+   "start_gap": 13.35800613616663,
+   "start_gap_ci": [
+    1.3187375968247885,
+    25.39727467550847
+   ],
+   "algorithm_standard": -0.6593687984123943,
+   "algorithm_standard_ci": [
+    -1.3187375968247885,
+    0.0
+   ],
+   "algorithm_warm": 0.0,
+   "algorithm_warm_ci": [
+    0.0,
+    0.0
+   ],
+   "algorithm_uniform": 0.0,
+   "algorithm_uniform_ci": [
+    0.0,
+    0.0
+   ],
+   "algorithm_lr_exactrep": 0.0,
+   "algorithm_lr_exactrep_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "primary_tests": [
+  {
+   "comparison": "H1 decomposition: D* vs base (exact oracle), ext",
+   "n": 2,
+   "mean_diff": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.0,
+   "a_lower": 0,
+   "ties": 2,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H1b equal block budget: D* x2 vs base x4 (exact oracle), ext",
+   "n": 2,
+   "mean_diff": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.0,
+   "a_lower": 0,
+   "ties": 2,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H2 representation: 2-local argmin vs exact oracle (D*), ext",
+   "n": 2,
+   "mean_diff": 0.6593687984123943,
+   "ci95_low": 0.0,
+   "ci95_high": 1.3187375968247885,
+   "a_lower": 0,
+   "ties": 1,
+   "a_higher": 1,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H3 algorithm: LR-QAOA raw vs 2-local argmin (D*), ext",
+   "n": 2,
+   "mean_diff": -0.6593687984123943,
+   "ci95_low": -1.3187375968247885,
+   "ci95_high": 0.0,
+   "a_lower": 1,
+   "ties": 1,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H3 algorithm: LR-QAOA raw vs uniform raw (D*), ext",
+   "n": 2,
+   "mean_diff": -0.6593687984123943,
+   "ci95_low": -1.3187375968247885,
+   "ci95_high": 0.0,
+   "a_lower": 1,
+   "ties": 1,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H3 algorithm: LR-QAOA+ref vs uniform+ref (D*), ext",
+   "n": 2,
+   "mean_diff": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.0,
+   "a_lower": 0,
+   "ties": 2,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H3 algorithm: standard QAOA raw vs LR raw (D*), ext",
+   "n": 2,
+   "mean_diff": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.0,
+   "a_lower": 0,
+   "ties": 2,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H3 algorithm: warm-start QAOA raw vs LR raw (D*), ext",
+   "n": 2,
+   "mean_diff": 0.6593687984123943,
+   "ci95_low": 0.0,
+   "ci95_high": 1.3187375968247885,
+   "a_lower": 0,
+   "ties": 1,
+   "a_higher": 1,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H4 hybrid vs classical: TA-QAOA (LR+ref, D*) vs SA, ext",
+   "n": 2,
+   "mean_diff": 12.19319881929562,
+   "ci95_low": 0.0,
+   "ci95_high": 24.38639763859124,
+   "a_lower": 0,
+   "ties": 1,
+   "a_higher": 1,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H4 hybrid vs classical: TA-QAOA (LR+ref, D*) vs PA greedy, ext",
+   "n": 2,
+   "mean_diff": -0.6593687984123943,
+   "ci95_low": -1.3187375968247885,
+   "ci95_high": 0.0,
+   "a_lower": 1,
+   "ties": 1,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "H4 hybrid vs classical: TA-QAOA (LR+ref, D*) vs exact-oracle LNS (D*), ext",
+   "n": 2,
+   "mean_diff": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.0,
+   "a_lower": 0,
+   "ties": 2,
+   "a_higher": 0,
+   "p_value": 1.0,
+   "p_holm": 1.0
+  }
+ ],
+ "trends": [],
+ "figures_ok": true,
+ "method_names": {
+  "pipeline": "LNS lr+ref Q16 ovl x2",
+  "pipeline_raw": "LNS lr Q16 ovl x2",
+  "exact_d": "LNS exact Q16 ovl x2",
+  "exact_base": "LNS exact Q16 base x2",
+  "exact_base4": "LNS exact Q16 base x4",
+  "argmin_d": "LNS argmin2l Q16 ovl x2",
+  "argmin_base": "LNS argmin2l Q16 base x2",
+  "lr_base": "LNS lr Q16 base x2",
+  "lrref_base": "LNS lr+ref Q16 base x2",
+  "std": "LNS standard Q16 ovl x2",
+  "stdref": "LNS standard+ref Q16 ovl x2",
+  "warm": "LNS warm Q16 ovl x2",
+  "warmref": "LNS warm+ref Q16 ovl x2",
+  "unif": "LNS uniform Q16 ovl x2",
+  "unifref": "LNS uniform+ref Q16 ovl x2",
+  "unif_base": "LNS uniform Q16 base x2",
+  "unifref_base": "LNS uniform+ref Q16 base x2",
+  "lrex": "LNS lr[exact] Q16 ovl x2",
+  "lrexref": "LNS lr+ref[exact] Q16 ovl x2"
+ }
+}

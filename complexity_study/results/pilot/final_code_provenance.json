@@ -1,0 +1,15 @@
+{
+  "updated_utc": "2026-11-08T01:35:42.537223+00:00",
+  "current_source_sha256": {
+    "models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+    "run_study.py": "96a92066536a057340daaaa1139d94ddd5d808ea77d1f389eb85e986f2c0a716",
+    "simulate_coupled.py": "e860533be49f9584cc68679b4a605ca7cf85aa59b3273743d3d20f503480c54b",
+    "stress_frontier.py": "cd691a8510b89c79e359eb31a9469f1e986f34c77bbd67d6e3c53113e4ed1578",
+    "summarize.py": "a7a09e4d5cfead2ae9f441fd5440f8bf6ffe1c79d9db5a5a4d3581d34a6e6a32",
+    "test_models.py": "5ce387b508142bee70becd279c6d5a0365fd1da98a28aa7ffefa644007bdb7f4"
+  },
+  "phases": "Initial main/heterogeneous/scaling and v1 binary pilot retained with execution_sources. V2 binary models and QAOA regenerated with freeing moves; v1 datasets preserved. Source changes also canonicalize ordering and distinguish target-gap from exact optimal termination; initial pilot used gap=0.",
+  "coupled_model_version": 2,
+  "all_18_exported_models_reproduced": true,
+  "tests_passed": 9
+}

@@ -1,0 +1,30 @@
+{
+ "job_id": "dcfufdvamn1s73athiag",
+ "backend": "ibm_fez",
+ "use_fractional_gates": true,
+ "submitted_utc": "2026-12-14T12:57:28Z",
+ "pubs": 401,
+ "main_pubs": 391,
+ "rem_pubs": 10,
+ "shots": 1024,
+ "rem_shots": 4096,
+ "options": {
+  "dynamical_decoupling": false,
+  "twirling_gates": false,
+  "twirling_measure": false
+ },
+ "usage_before": {
+  "consumed_s": 0,
+  "limit_s": 600,
+  "remaining_s": 600,
+  "limit_reached": false,
+  "period": {
+   "start_time": "2026-11-16T12:57:19.463Z",
+   "end_time": "2026-12-14T12:57:19.463Z"
+  },
+  "instance": "sha256:5d04aba25b331d06"
+ },
+ "qpu_estimate_s": 125.7,
+ "qpu_estimate_with_margin_s": 163.4,
+ "circuits_qpy_sha256": "27bc26ffb4b5e38b88d2bbd9a1eec88e74bcf0b30d3bd5017552d1c74cae761b"
+}

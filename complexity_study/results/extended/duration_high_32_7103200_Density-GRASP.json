@@ -1,0 +1,273 @@
+{
+  "case": {
+    "id": "duration_high_32_7103200",
+    "family": "duration",
+    "n": 32,
+    "seed": 7103200,
+    "level": "high"
+  },
+  "solver": "Density-GRASP",
+  "metadata": {
+    "status": "HEURISTIC_BUDGET",
+    "restarts": 100,
+    "runtime_s": 1.6140331999631599
+  },
+  "events": [
+    {
+      "time_s": 0.00023850006982684135,
+      "cost": null,
+      "bound": 233.0,
+      "label": "independent_task_bound"
+    },
+    {
+      "time_s": 0.0008439000230282545,
+      "cost": 1013.5,
+      "bound": 233.0,
+      "label": "density_warm_start"
+    },
+    {
+      "time_s": 0.008302200003527105,
+      "cost": 1013.5,
+      "bound": 733.0,
+      "label": "lp_lower_bound"
+    },
+    {
+      "time_s": 0.016548800049349666,
+      "cost": 987.5,
+      "bound": 733.0,
+      "label": "density_restart"
+    },
+    {
+      "time_s": 0.01685620006173849,
+      "cost": 973.5,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.017114500049501657,
+      "cost": 951.5,
+      "bound": 733.0,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.01780020003207028,
+      "cost": 944.5,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.017938800039701164,
+      "cost": 932.5,
+      "bound": 733.0,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.01836910005658865,
+      "cost": 925.5,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.02011409995611757,
+      "cost": 918.5,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.02041820005979389,
+      "cost": 916.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.021466700010932982,
+      "cost": 911.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.023550600046291947,
+      "cost": 898.5,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.031172599992714822,
+      "cost": 896.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.03130050003528595,
+      "cost": 877.0,
+      "bound": 733.0,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.03431060002185404,
+      "cost": 858.0,
+      "bound": 733.0,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.036823400063440204,
+      "cost": 846.0,
+      "bound": 733.0,
+      "label": "profitable_eviction"
+    },
+    {
+      "time_s": 0.03829389996826649,
+      "cost": 841.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.27453589998185635,
+      "cost": 837.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.27605840004980564,
+      "cost": 832.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    },
+    {
+      "time_s": 0.5708351000212133,
+      "cost": 831.0,
+      "bound": 733.0,
+      "label": "feasible_move"
+    }
+  ],
+  "best_assignment": {
+    "0": [
+      "edge_0",
+      3
+    ],
+    "1": [
+      "local",
+      1
+    ],
+    "2": [
+      "edge_0",
+      4
+    ],
+    "3": [
+      "edge_0",
+      0
+    ],
+    "4": [
+      "local",
+      0
+    ],
+    "5": [
+      "edge_1",
+      2
+    ],
+    "6": [
+      "edge_0",
+      4
+    ],
+    "7": [
+      "local",
+      0
+    ],
+    "8": [
+      "local",
+      1
+    ],
+    "9": [
+      "edge_1",
+      3
+    ],
+    "10": [
+      "local",
+      0
+    ],
+    "11": [
+      "edge_1",
+      4
+    ],
+    "12": [
+      "local",
+      2
+    ],
+    "13": [
+      "local",
+      0
+    ],
+    "14": [
+      "local",
+      2
+    ],
+    "15": [
+      "edge_1",
+      2
+    ],
+    "16": [
+      "edge_0",
+      0
+    ],
+    "17": [
+      "local",
+      3
+    ],
+    "18": [
+      "edge_0",
+      3
+    ],
+    "19": [
+      "local",
+      2
+    ],
+    "20": [
+      "local",
+      0
+    ],
+    "21": [
+      "edge_0",
+      2
+    ],
+    "22": [
+      "edge_0",
+      1
+    ],
+    "23": [
+      "local",
+      0
+    ],
+    "24": [
+      "edge_0",
+      1
+    ],
+    "25": [
+      "edge_1",
+      0
+    ],
+    "26": [
+      "local",
+      0
+    ],
+    "27": [
+      "edge_0",
+      2
+    ],
+    "28": [
+      "local",
+      3
+    ],
+    "29": [
+      "local",
+      2
+    ],
+    "30": [
+      "edge_1",
+      1
+    ],
+    "31": [
+      "edge_1",
+      1
+    ]
+  }
+}

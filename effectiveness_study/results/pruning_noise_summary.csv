@@ -1,0 +1,13 @@
+ansatz,retained_weight,refinement,cases,mean_success_256,cases_probability95,mean_two_qubit_gates
+standard,0.9,local,10,1.0,10,75.2
+standard,0.9,raw,10,0.9999952749792655,10,75.2
+standard,0.95,local,10,1.0,10,101.1
+standard,0.95,raw,10,0.9998944706809338,10,101.1
+standard,0.99,local,10,1.0,10,130.5
+standard,0.99,raw,10,0.999968786757807,10,130.5
+warm,0.9,local,10,0.9999989917222077,10,73.6
+warm,0.9,raw,10,0.9170073697960113,9,73.6
+warm,0.95,local,10,0.9999999999922199,10,98.3
+warm,0.95,raw,10,0.9803108117050187,9,98.3
+warm,0.99,local,10,1.0,10,128.7
+warm,0.99,raw,10,0.9908596695548202,9,128.7

@@ -1,0 +1,17 @@
+{
+  "prepared_utc": "2026-11-08T12:19:58.886097+00:00",
+  "plan_sha256": "d78868aa161763ed0d701feb8eac21cb4e51d849e34855b5117822264b5c8206",
+  "circuits": 6,
+  "qubits": 6,
+  "shots": 12288,
+  "physical_prefix": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "selection": "First spread/6-link seed, smooth snapshot, both ansatzes p=1/2/3, fixed before noise results.",
+  "note": "No circuits submitted by prepare. Snapshot ISA is a preview; submit compiles against current backend target."
+}

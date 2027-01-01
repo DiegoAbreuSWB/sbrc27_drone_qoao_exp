@@ -1,0 +1,12 @@
+{
+  "current_source_sha256": {
+    "models.py": "b01e35d19346e653c38a17a3bd002dbf49a451921f88beb2cc964ff7d23e8003",
+    "run_study.py": "33802be4619a27e1139364536c12fc1832b227d8d0040ae987a13518898e1669",
+    "simulate_coupled.py": "156e12566383b9582296afa4bcc7d995ecc5a334c195b834ff93b60d989df86c",
+    "stress_frontier.py": "cd691a8510b89c79e359eb31a9469f1e986f34c77bbd67d6e3c53113e4ed1578",
+    "summarize.py": "856130886c210ba74a6e1c750113f6ebff22447c3c4d1981312d2c8ce07535ef",
+    "test_models.py": "5ce387b508142bee70becd279c6d5a0365fd1da98a28aa7ffefa644007bdb7f4"
+  },
+  "changes_after_pilot": "Canonical coefficient ordering across processes; distinguish target-gap termination from proven optimum. Pilot used gap=0, so no numerical result changed. Added independent feasibility postprocessing and tests.",
+  "original_models_sha256": "799bdd91909790315715308712a82f1eaf1819dea4a19e5e36f5812e76b4c120"
+}

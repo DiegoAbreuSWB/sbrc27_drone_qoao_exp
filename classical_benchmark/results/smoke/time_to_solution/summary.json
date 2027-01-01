@@ -1,0 +1,17 @@
+{
+  "channel_window_s": 2.0,
+  "offloading_slot_s_hypotheses": [
+    0.1,
+    1.0,
+    10.0,
+    60.0
+  ],
+  "queue_h_min": 0.1024788625,
+  "queue_h_median": 5.681641635833333,
+  "queue_h_max": 20.612558424444444,
+  "qpu_s_total": 103.0,
+  "jobs": 7,
+  "execution_wall_s_min": 13.868062,
+  "any_hw_job_within_channel_window": false,
+  "transpile_checks_all_valid": true
+}

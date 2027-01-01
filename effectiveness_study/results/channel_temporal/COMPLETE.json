@@ -1,0 +1,7 @@
+{
+  "trajectories": 20,
+  "snapshots": 400,
+  "quantum_rows": 8000,
+  "classical_rows": 1600,
+  "completed_utc": "2026-11-08T21:59:49.476464+00:00"
+}

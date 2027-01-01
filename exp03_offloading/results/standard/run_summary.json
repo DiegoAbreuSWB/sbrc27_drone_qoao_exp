@@ -1,0 +1,22 @@
+{
+ "profile": "standard",
+ "tasks": 300,
+ "completed": 300,
+ "wall_s": 10.55988740000248,
+ "summary_keys": [
+  "cpsat_optimal",
+  "decomposition_summary",
+  "figures_ok",
+  "instances",
+  "instances_c1",
+  "instances_ext",
+  "key_gaps",
+  "method_names",
+  "milp_optimal",
+  "milp_time_max_s",
+  "primary_tests",
+  "ref_types",
+  "restricted_not_optimal",
+  "trends"
+ ]
+}

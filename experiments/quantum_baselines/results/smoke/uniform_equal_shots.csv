@@ -1,0 +1,5 @@
+problem,n,instances,n_states,mean_optimal_states,mean_feasible,uniform_equal_shots_N256_p_opt,uniform_equal_shots_N256_p_5pct
+channels,6,2,64,1.0,64.0,1.0,1.0
+channels,10,1,1024,1.0,1024.0,0.9947659250058821,1.0
+channels,12,1,4096,1.0,4096.0,0.7308967767325657,0.999999473450804
+offloading,8,2,256,1.0,54.0,0.9999999992722931,1.0

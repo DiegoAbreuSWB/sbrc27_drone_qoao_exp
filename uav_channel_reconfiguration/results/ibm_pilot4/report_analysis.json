@@ -1,0 +1,37 @@
+{
+  "live_circuits": [
+    {
+      "ansatz": "standard",
+      "compiled_depth": 85,
+      "two_qubit_gates": 24,
+      "operations": {
+        "sx": 58,
+        "rz": 44,
+        "cz": 24,
+        "x": 6,
+        "measure": 4,
+        "barrier": 1
+      }
+    },
+    {
+      "ansatz": "warm",
+      "compiled_depth": 80,
+      "two_qubit_gates": 24,
+      "operations": {
+        "sx": 58,
+        "rz": 41,
+        "cz": 24,
+        "x": 4,
+        "measure": 4,
+        "barrier": 1
+      }
+    }
+  ],
+  "exact_enumeration_median_ms": 0.03899994771927595,
+  "timing_note": "100 local repetitions, four bits, excludes model creation and input generation, no OS isolation",
+  "optimum": 1.8808889672382496,
+  "minimizers": [
+    6,
+    9
+  ]
+}

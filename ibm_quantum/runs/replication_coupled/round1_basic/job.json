@@ -1,0 +1,17 @@
+{
+  "job_id": "dbntbaoou4as73b550n0",
+  "backend": "ibm_fez",
+  "profile": "basic",
+  "round": 1,
+  "submitted_utc": "2026-11-08T01:51:41.176868+00:00",
+  "options": {
+    "max_execution_time": 120,
+    "dynamical_decoupling": {
+      "enable": false
+    },
+    "twirling": {
+      "enable_gates": false,
+      "enable_measure": false
+    }
+  }
+}

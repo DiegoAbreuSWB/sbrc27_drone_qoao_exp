@@ -1,0 +1,113 @@
+{
+  "script": "noise_mitigation/dd_simulation.py",
+  "script_sha256": "307e279e52bb91f94567e45e7b059ed20edae2f554893c1114b2363b7b2a2d2c",
+  "core_sha256": "f414d7ed83c6c5d3b6fed5e86c1de2082b4f108ec00ef5eff6c146f66f6e987e",
+  "args": {
+    "smoke": false,
+    "workers": 2,
+    "analyze_only": false
+  },
+  "seeds": {
+    "transpiler": [
+      9700000,
+      9700001,
+      9700002
+    ]
+  },
+  "packages": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "qiskit": "2.4.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-ibm-runtime": "0.47.0",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "host_cpu_count": 16,
+  "started_utc": "2026-12-14T02:19:01.621943+00:00",
+  "finished_utc": "2026-12-14T02:28:15.463726+00:00",
+  "inputs": {
+    "snapshot_S5": {
+      "path": "effectiveness_study/results/hardware/round1/backend_properties.json",
+      "sha256": "62ba2722a9dcb7fb7758318fb74d454197b8481074dd6511c60a73189e8090ef"
+    },
+    "snapshot_S3": {
+      "path": "ibm_quantum/runs/replication_coupled/round2_basic/backend_properties.json",
+      "sha256": "145eab049edbb5fe94d957d61bee46ec23bb202791d1f21a03d14a77de0654e7"
+    },
+    "hardware_plan": {
+      "path": "effectiveness_study/results/hardware/plan.json",
+      "sha256": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1"
+    },
+    "round1_order": {
+      "path": "effectiveness_study/results/hardware/round1/order.json",
+      "sha256": "05aef117f18e566185d478738d913ae76128c51224b511f2e4d5a30e0917a47c"
+    },
+    "round1_circuits": {
+      "path": "effectiveness_study/results/hardware/round1/circuits.qpy",
+      "sha256": "b7b1066cac6fbf67108e5e32aed1e7d6f87e2c88c3caaf5545b6cc0e7a8fc9de"
+    },
+    "replication_plan": {
+      "path": "ibm_quantum/runs/replication_coupled/plan.json",
+      "sha256": "398eeabbfe115019ece47ec08b6a1031ec79c47c2e70c6171e2fb023faec223d"
+    },
+    "replication_circuits": {
+      "path": "ibm_quantum/runs/replication_coupled/circuits.qpy",
+      "sha256": "dd2777cb14192f09bba4f5162f56ccee77cd6c621980a0de1bbf231e01665b21"
+    },
+    "nisq_common": {
+      "path": "nisq_analysis/common.py",
+      "sha256": "93e9f36565dd803e10dc7e446541894e3d918cae9df436e7d6326c9231467c77"
+    },
+    "hardware_py": {
+      "path": "effectiveness_study/hardware.py",
+      "sha256": "578c1077af728fa35141ae7f5159f8e486f216ee657c549212d06ce67f0f702a"
+    },
+    "algorithms_py": {
+      "path": "uav_channel_reconfiguration/algorithms.py",
+      "sha256": "678aa79ed7f62e482113422c2ec0326abb45e47abecc8084fada2f6cc0e59e9b"
+    },
+    "model_py": {
+      "path": "uav_channel_reconfiguration/model.py",
+      "sha256": "6747887052a797a8bee68a6694e8136a5957b06e7b1114e51262be30afcf31e4"
+    },
+    "noise_mitigation/preregistration.json": {
+      "path": "noise_mitigation/preregistration.json",
+      "sha256": "3fec952b9392d6e165ffd3e5745de8dff7d8167a7872a2b60cc7227c878f0743"
+    },
+    "noise_mitigation/results/full/angles/angles.json": {
+      "path": "noise_mitigation/results/full/angles/angles.json",
+      "sha256": "a47bd02d0cae234ecc680b3e28421d9d5bf6818dddc5e9893aad06af5a61c6d5"
+    }
+  },
+  "note": "Offline study; no IBM contact; no job submission.",
+  "zetas_hz": [
+    0.0,
+    10000.0,
+    30000.0,
+    100000.0,
+    300000.0
+  ],
+  "dd_variants": [
+    "none",
+    "XX",
+    "XY4"
+  ],
+  "noise": {
+    "name": "dd_S5_gates_idle",
+    "dep2q": "complement",
+    "dep1q": "complement",
+    "gate_relax": "thermal",
+    "idle_relax": "thermal",
+    "readout": false,
+    "lam": 1.0,
+    "label": "[SIM-R]"
+  },
+  "summary": {
+    "circuits": 40,
+    "wall_s": 553.806223154068,
+    "tests": 42
+  }
+}

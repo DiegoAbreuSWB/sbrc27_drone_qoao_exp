@@ -1,0 +1,191 @@
+{
+ "task": "T07 / C2 temporal adaptive parameter transfer",
+ "frozen_utc": "2026-12-14T02:07:30.787417+00:00",
+ "primary_endpoint": "per-shot P(within 5% of the window optimum), raw distribution (no refinement), mean over the 20 windows of each VALIDATION trajectory; unit = trajectory (n=20), per ansatz",
+ "hypotheses": {
+  "H1_noninferiority": "[HIP] adaptive_D is non-inferior to always-retrain on the primary endpoint with margin 10% of the always mean (lower bound of the bootstrap 95% CI of mean(adaptive - always) > -margin), per ansatz",
+  "H6_training_free": "[HIP] secondary: the training-free LR-QAOA schedule calibrated on past trajectories is non-inferior to always-retrain at zero circuit evaluations (same margin; reported, not used to pick tau)",
+  "H2_efficiency": "[HIP] adaptive_D uses fewer circuit evaluations than always-retrain on every validation trajectory",
+  "H3_vs_drift20": "[HIP] adaptive_D reaches equal or higher primary quality than drift20pct at lower or equal evaluations",
+  "H4_quantum_value": "[HIP] adaptive_D beats the p0 control (no evolution) on the primary endpoint (paired Wilcoxon, Holm)",
+  "H5_after_refinement": "Reported descriptively: after the common local refinement all policies may tie (as in the audit)."
+ },
+ "design_note": "Before freezing, a smoke run on CALIBRATION trajectories only (seeds 9250000-9251004) showed shot-trained COBYLA below the LR schedule; the FULL-training starts were therefore set to {LR schedule, ramp, random} and the margin made relative. No validation trajectory had been simulated.",
+ "threshold_rule": "(tau1, tau2) from quantile grid [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.01] of the calibration drift distribution; choose the pair minimising total evaluations subject to mean relative primary loss vs always <= 0.1 on CALIBRATION trajectories (both ansatze pooled); ties -> higher quality; if none satisfies, the pair with the highest quality",
+ "budgets": {
+  "depth": 2,
+  "shots": 256,
+  "full_evaluations": 120,
+  "partial_evaluations": 20
+ },
+ "multiple_comparisons": "Holm within each ansatz over the pre-specified comparisons (adaptive vs always, frozen, periodic5, drift20pct, partial, transfer_median, lr_qaoa, p0)",
+ "code_sha256": {
+  "run_temporal_adaptive.py": "ab42b87e622430d31b43484481141b3b2d8d82cab04cc37a766a4fc0aecbdfee"
+ },
+ "trajectories": {
+  "calibration": [
+   [
+    "spread",
+    9250000
+   ],
+   [
+    "spread",
+    9250001
+   ],
+   [
+    "spread",
+    9250002
+   ],
+   [
+    "spread",
+    9250003
+   ],
+   [
+    "spread",
+    9250004
+   ],
+   [
+    "clustered",
+    9251000
+   ],
+   [
+    "clustered",
+    9251001
+   ],
+   [
+    "clustered",
+    9251002
+   ],
+   [
+    "clustered",
+    9251003
+   ],
+   [
+    "clustered",
+    9251004
+   ],
+   [
+    "corridor",
+    9252000
+   ],
+   [
+    "corridor",
+    9252001
+   ],
+   [
+    "corridor",
+    9252002
+   ],
+   [
+    "corridor",
+    9252003
+   ],
+   [
+    "corridor",
+    9252004
+   ],
+   [
+    "crossing",
+    9253000
+   ],
+   [
+    "crossing",
+    9253001
+   ],
+   [
+    "crossing",
+    9253002
+   ],
+   [
+    "crossing",
+    9253003
+   ],
+   [
+    "crossing",
+    9253004
+   ]
+  ],
+  "validation": [
+   [
+    "spread",
+    9200000
+   ],
+   [
+    "spread",
+    9200001
+   ],
+   [
+    "spread",
+    9200002
+   ],
+   [
+    "spread",
+    9200003
+   ],
+   [
+    "spread",
+    9200004
+   ],
+   [
+    "clustered",
+    9201000
+   ],
+   [
+    "clustered",
+    9201001
+   ],
+   [
+    "clustered",
+    9201002
+   ],
+   [
+    "clustered",
+    9201003
+   ],
+   [
+    "clustered",
+    9201004
+   ],
+   [
+    "corridor",
+    9202000
+   ],
+   [
+    "corridor",
+    9202001
+   ],
+   [
+    "corridor",
+    9202002
+   ],
+   [
+    "corridor",
+    9202003
+   ],
+   [
+    "corridor",
+    9202004
+   ],
+   [
+    "crossing",
+    9203000
+   ],
+   [
+    "crossing",
+    9203001
+   ],
+   [
+    "crossing",
+    9203002
+   ],
+   [
+    "crossing",
+    9203003
+   ],
+   [
+    "crossing",
+    9203004
+   ]
+  ]
+ }
+}

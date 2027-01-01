@@ -1,0 +1,145 @@
+{
+  "track": "TA1_qaoa_core",
+  "tasks": [
+    "T06",
+    "T15"
+  ],
+  "mode": "full",
+  "label": "[SIM-ID]",
+  "code_sha256": {
+    "experiments/quantum_baselines/run_baselines.py": "be23d2763b14a3d1c12d20baddb56b9bd74e7e958a9495098719e3527515a1f3",
+    "qaoa_core/__init__.py": "a2f6f27f1c82da0de1c91df980e384d549c8e94546eb90924b1519a51e18aaf9",
+    "qaoa_core/backend.py": "6e47141aeb03b74c8ce19b44fd242a3e204594e0f66d3faa2c9c764d23570501",
+    "qaoa_core/legacy.py": "8ee6ee8089ad8621f85dc327407caa2c934941218adb6914b246d6bd6b7ff882",
+    "qaoa_core/metrics.py": "7add7e9ef82319d46afc9961b803cf0a5639064eb6f50e49d57d16f126fb0b65",
+    "qaoa_core/problem.py": "de34890b5f9b7d59788b707431a1b4fe4f4236018843b5c5d7de9cb3781219d7",
+    "qaoa_core/provenance.py": "ea5ac443c04fe92f48025eee170f8e3f91b97a1e22ab8f6502612f1b62d3bad4",
+    "qaoa_core/reference.py": "8b06f14c8a80346118db26db89ae1d7f6dc39ba226b6b18e70ecf29cfdac8635",
+    "qaoa_core/sim.py": "bea65964a476260b386793663f48a806b78d7bdc1f96b439016ea9768b47156f",
+    "qaoa_core/stats.py": "0987b5fc030a9bdfb485588bd70fb0196ce46c0f577ae4b843a07e3cc401ca87",
+    "qaoa_core/train.py": "960d682d4fd3b8de47ef8b562418b8a98dafba5ae0bb51b633be9a481bb92c4f",
+    "qaoa_core/variants.py": "281e40e301fa08b91d09c123d5c6b36e6037ac5d91bce0907eba3da9945d8ce0",
+    "uav_channel_reconfiguration/model.py": "6747887052a797a8bee68a6694e8136a5957b06e7b1114e51262be30afcf31e4",
+    "uav_channel_reconfiguration/algorithms.py": "678aa79ed7f62e482113422c2ec0326abb45e47abecc8084fada2f6cc0e59e9b",
+    "effectiveness_study/hardware.py": "578c1077af728fa35141ae7f5159f8e486f216ee657c549212d06ce67f0f702a",
+    "effectiveness_study/campaign.py": "19f2a6d4759b5031dc2d99a4f8e583a34e27e1a7c9b40a1b21f3070c661d6ca4",
+    "complexity_study/models.py": "3282d3b5a50edd5344d21ed1c009a723bdf9d8d4eaa1a71a9e93c03169672dd0",
+    "complexity_study/simulate_coupled.py": "e860533be49f9584cc68679b4a605ca7cf85aa59b3273743d3d20f503480c54b",
+    "effectiveness_study/results/hardware/plan.json": "22433b05717e52f6a454c377b2aeff0f5320f09bf9f702950ca6e6f7d768b5d1",
+    "effectiveness_study/results/hardware/cases.json": "b606fe783d5260aa2dce4300fa98ea77d760b70c3434449acb201cb01cc96b98"
+  },
+  "preregistration_sha256": "a4705f335c02d045065cb9b845eabf68ed03b5b50a41db311a540c352de5adf0",
+  "design": {
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "lr_extra_depths": [
+      5,
+      10,
+      20
+    ],
+    "replicates": 3,
+    "shots": 256,
+    "budget": 120,
+    "starts": 3,
+    "sens_shots": [
+      64,
+      1024
+    ],
+    "sens_depth": 2,
+    "test_seeds_per_geometry": 4,
+    "train_seeds_per_family": 3,
+    "offloading_train_seeds": 4,
+    "rqaoa_nc": 3,
+    "rqaoa_budget": 20,
+    "rqaoa_corr_shots": 1024,
+    "lr_grid_gamma": [
+      0.05,
+      0.070199,
+      0.098558,
+      0.138374,
+      0.194275,
+      0.272759,
+      0.382949,
+      0.537653,
+      0.754856,
+      1.059805,
+      1.487948,
+      2.089053,
+      2.932994,
+      4.117873,
+      5.781422,
+      8.117017,
+      11.396152,
+      16.0
+    ],
+    "lr_grid_beta": [
+      -1.5,
+      -0.922729,
+      -0.567619,
+      -0.349172,
+      -0.214794,
+      -0.132131,
+      -0.081281,
+      -0.05,
+      0.05,
+      0.081281,
+      0.132131,
+      0.214794,
+      0.349172,
+      0.567619,
+      0.922729,
+      1.5
+    ],
+    "lr_shots": 256,
+    "budgets_N": [
+      16,
+      64,
+      256
+    ]
+  },
+  "packages": {
+    "python": "3.12.14",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "qiskit": "2.4.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-ibm-runtime": "0.47.0",
+    "pandas": "3.1.1",
+    "highspy": "1.15.1",
+    "matplotlib": "3.11.2"
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "machine": "AMD64",
+    "omp_num_threads": "1"
+  },
+  "git": {
+    "branch": "sbrc2027-ta-qaoa",
+    "commit": "a37fdd039daf689473cf3d9bc01660d18783b9c8"
+  },
+  "runs": [
+    {
+      "start_utc": "2026-12-14T01:33:58.600285+00:00",
+      "end_utc": "2026-12-14T02:08:27.317423+00:00",
+      "wall_s": 2068.7175926999917,
+      "args": {
+        "smoke": false,
+        "full": true,
+        "write_prereg": false,
+        "workers": 2,
+        "analyze_only": false,
+        "out": null,
+        "amend": null
+      },
+      "mode": "full",
+      "workers": 2
+    }
+  ],
+  "seed_scheme": "numpy SeedSequence([981, purpose, problem_code, instance_seed, replicate, depth, arm/mixer code]); no hash()",
+  "n_test_instances": 52,
+  "n_training_instances": 34
+}

@@ -1,0 +1,22 @@
+{
+ "checked_utc": "2026-12-14T13:00:00Z",
+ "status": "DONE",
+ "pubs_returned": 401,
+ "usage_quantum_seconds": 118,
+ "timestamps": {
+  "created": "2026-12-14T12:57:28.019125Z",
+  "finished": "2026-12-14T12:59:38.541394Z",
+  "running": "2026-12-14T12:57:28.953292Z"
+ },
+ "usage_after": {
+  "consumed_s": 118,
+  "limit_s": 600,
+  "remaining_s": 482,
+  "limit_reached": false,
+  "period": {
+   "start_time": "2026-11-16T13:00:03.761Z",
+   "end_time": "2026-12-14T13:00:03.761Z"
+  },
+  "instance": "sha256:5d04aba25b331d06"
+ }
+}

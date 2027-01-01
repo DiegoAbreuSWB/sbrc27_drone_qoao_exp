@@ -1,0 +1,19 @@
+{
+  "job_id": "dbo2gak4148s7391rsg0",
+  "backend": "ibm_fez",
+  "profile": "suppressed",
+  "round": 2,
+  "submitted_utc": "2026-11-08T07:43:41.332600+00:00",
+  "options": {
+    "max_execution_time": 120,
+    "dynamical_decoupling": {
+      "enable": true
+    },
+    "twirling": {
+      "enable_gates": true,
+      "enable_measure": false,
+      "num_randomizations": 32,
+      "shots_per_randomization": 64
+    }
+  }
+}
