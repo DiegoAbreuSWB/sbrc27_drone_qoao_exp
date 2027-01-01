@@ -219,4 +219,4 @@ python reproduzir.py verificar
 
 # LICENSE
 
-A licença deste artefato ainda será definida pelos autores.
+O código e os dados deste artefato são distribuídos sob a licença MIT. O texto completo está em [LICENSE](LICENSE).
